@@ -1,0 +1,10 @@
+export {Canh, ChiaDoi, HoiTuong, Hien} from '../thanh-phan/Canh';
+export {NhanVat as N, TayCan} from '../thanh-phan/NhanVat';
+export {DoVat as D, Ngua, ChimEn, LopPhu} from '../thanh-phan/DoVat';
+export {ChuTo, GhiChu, TheTen, VetCo} from '../thanh-phan/Chu';
+export * from '../thanh-phan/HieuUng';
+export * from '../thanh-phan/DoHoa';
+export * from '../thanh-phan/CayHoa';
+export {Tieng} from '../thanh-phan/Hoi';
+export type {Hoi} from '../lib/gio';
+export {BienKenh, NguoiKe, PhongKe} from '../thanh-phan/NguoiKe';

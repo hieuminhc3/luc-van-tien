@@ -1,0 +1,4459 @@
+##### Lục Vân Tiên (bản Nôm 1916) (bản sửa 101191, 2021-08-13T01:42:55Z)
+{{chọn lọc}}
+{{Phiên bản khác|Lục Vân Tiên}}{{Chất lượng vk|100%}}{{đầu đề
+ | tựa đề     = Lục Vân Tiên
+ | tác giả    = Nguyễn Đình Chiểu
+ | dịch giả   = 
+ | năm        = 1916
+ | phần       = 
+ | trước      = 
+ | sau        = 
+ | ghi chú    = {{ấn bản}}'''Lục Vân Tiên''', bản Nôm của [http://www.nomna.org/du-an-nom/van-ban-chu-nom/Luc-Van-Tien/33-Noi_dung_tac_pham Hội Bảo tồn Di sản chữ Nôm]: [http://lib.nomfoundation.org/collection/1/volume/62/ Vân Tiên cổ tích tân truyện] (雲僊古跡新傳), Liễu Văn Đường tàng bản (柳文堂藏板), khắc in vào mùa thu năm Khải Định thứ 1 (啓定元年秋新刊, 1916). Bản Nôm này có nhiều điểm khác so với bản Quốc ngữ thông dụng gồm 2082 câu (ghi chú dị bản bằng {{tl|khác}}).
+}}
+
+[[Hình:Van Tien co tich tan truyen.jpg|phải|nhỏ|200px|Trang bìa của Vân Tiên cổ tích tân truyện, bản Nôm 1916.]]
+
+==Mục lục==
+* [[/I|I]]
+* [[/II|II]]
+* [[/III|III]]
+* [[/IV|IV]]
+
+==Bản chữ Nôm==
+* [http://nomfoundation.org/nom-project/Luc-Van-Tien/Luc-Van-Tien-Text Vân Tiên Cổ Tích Tân Truyện - 雲僊古跡新傳]
+
+{{PD-old}}
+
+[[Thể loại:Thơ Việt Nam]]
+[[Thể loại:Lục bát]]
+[[Thể loại:Truyện Nôm]]
+
+##### Lục Vân Tiên (bản Nôm 1916)/I (bản sửa 78256, 2019-11-27T15:49:54Z)
+{{Chất lượng vk|100%}}{{đầu đề
+ | tựa đề     = [[../]]
+ | tác giả    = Nguyễn Đình Chiểu
+ | dịch giả   = 
+ | năm        = 
+ | phần       = I
+ | trước      = 
+ | sau        = [[../II|II]]
+ | ghi chú    = 
+}}
+
+{| align="center"
+! Chữ Nôm
+! Tiếng Việt
+|- valign="top"
+|
+<poem>
+畧畑䀡傳西銘
+𡄎唭𠄩𡦂人情喓𠻗
+埃匕𠳺匕麻𦖑
+𡨺噒役畧苓𠽮身𡢐
+𤳆辰忠孝񠮚頭
+𡛔辰節行񠒻 句捞𨉓
+
+固𠊛扵郡東 城
+修仁積񣒬񠊓生昆䝨
+達𠸜񠒻陸雲仙
+歲𣃣𠄩糁芸專斈行
+蹺柴𤍇史𥸷經
+𣎃㝵包񠥶功程劳刀
+文它起鳳滕雲
+武添 叁畧六韜埃皮
+𠫾䀡񠙚 会科詩
+雲仙𠓨謝尊 師񣒋𧗱
+閉𥹰񠙑 圣預掑
+㐌鮮氣象吏吹精神
+񣐯 它及会風雲
+𠊛匕埃拱立身貝尼
+志񡄅𢏑鴈边𩄲
+名碎㐌 𤎜㗂柴屯賖
+񠮚𤳆𥪝𡎝𠊛些
+畧卢報補 𡢐񠒻顕荣
+尊師欺意論盘
+𡄎𥪝𢼂係科塲群賖
+𢵯𢈱񠟜敢呐 𠚢
+吹柴傷伵㤕車𥪝𢚸
+𡢐油訴浽濁冲
+沛朱𠬠法底防񣅧 身
+𣈙昆𠖈准風񠣠
+柴朱𠀧道符神񠟅蹺
+񠟜 埋麻及𠯿𠨪
+𠖈滝供𠊡𨖲񡄆拱安
+尊師𠓨准後堂
+雲仙魚謹𢚸強生񠡳
+񠟜 咍𨉓嗼役之
+񡄇師𠊛𠰺科期群賖
+𠬠񠒻貝񠒘񠡡茄
+𠄩񠒻񣒬泊𠀧񠒻才踈
+闭𥹰񡄈飭詩書
+会尼񠟜及群除会񠆒
+盛衰񠟜別񠮚牢
+之朋哙吏理񠆒朱明
+𠓨䜹朱訢事情
+丕 𡢐𠦳淡登程買安
+尊師񠚭唉咀嘆
+𥄭𠚢畧按𧡊払阻񠀡
+哙浪萬里程途
+昆渚拮挭群񠀡񠡡之
+咍񠒻昆唉胡񠡳
+柴盘𠬠񠡡科期群賖
+云仙𦖑呐連䜹
+小生庄別񢾛湄𠯿 񠆒
+椿萱歲鶴㐌高
+吀柴排訢音毛朱詳
+尊師𦖑呐添傷
+𢩮𢬣񠒽準前堂䀡𦝄
+因机謀事𠴍浪
+񠡡𠊛񠟜恪񠙮𦝄𨕭ˆ
+雖浪㵢 泣尼匕
+欺𤎎欺訢欺潙欺苔
+𡢐昆拱𤎜񠡡𠁀
+呂񠒻柴沛𣴓唎 爫之
+𡢐昆𠄩𡦂科期
+斗星㐌𤎜紫微添和
+嫌爲馭唉群賖
+兎它路俸񣌂它𠰁散
+包徐朱細北方
+包徐﨤𤝞񠒽塘𢧚名
+𡢐油鄧𡦂顕荣
+񠋱唎柴呐前程񠟜差
+汝勾否極泰來
+𡨹𠇮朱援񠡡埃񠟜 񠌣
+雲仙倍且謝恩
+𤾓𠄼吀亘膠山𠬠𠳒
+񠒽𠫾𣃣尽蹎𡗶
+𠿯匕吏𥄭𠓨尼圣堂
+嘆浪天各一方
+柴王段慘伵王段愁
+管包𠇮񣘨解油
+芒帶子路掛瓢刘泠
+㝵񠆒񠝪渃及縁
+朗名昆討匪願碎񢼁
+計自昔淡細񣐯
+痗迷倂㐌闭迡衝霜
+兑𦖻風景添傷
+為匕淡娄裊塘群賖
+丿兜㐌細隣家
+畧񠒻探伴𡢐񠒻񠀢蹎
+
+񠡡之񣔎哭熷𤇊
+調񠟅饒𧼋𠓨棱𨑗𡽫
+仙浪各注拱昆
+񠡡之急足奔匕𧼋𢙇
+民浪小子񠒻昆
+咍񠒻𠬠屡山񠊀蹺些
+仙浪拠事爫牢
+吀柴𡮇㐌仕𢭂𠬠𢈱
+民𦖑㗂呐請台
+呌蹺𨅸吏𤑟𢈱分戈
+䜹浪固党娄񠒻
+𠸜񠒻杜預号񠒻風來
+𥱱饒扵准山񠊀
+𠊛調𢜝奴固才坤當
+悲徐都𠖈本鄕
+𧡊昆𡛔卒戈塘扒𠫾
+𥪝廊񠟜敢呐之
+感傷𠄩婍女兒縸񠝦
+昆埃䏧玉𠇮鐄
+𦟐桃眉񡄎容顔冷㳥
+𠲖欺及党行凶
+枉荘淑女生񠡱匹夫
+崔匕渚呵呐𥹰
+𧼋𠫾朱塊矯敺細񡄏
+雲仙浽陣雷霆
+哙探屡奴群仃尼񠆒
+碎吀𦋦飭英豪
+枚𠊛朱塊劳刀貝尼
+民浪屡奴群低
+戈䀡񠙮倍踈兮㐌仃
+𠲖欺񢿜虎不成
+欺空𠇮吏墫𠇮𠓨𡎟
+雲仙𨅸吏边塘
+𢯏核爫梞[ ? ] 𠦳𧼋無
+呌浪唉党凶徒
+渚涓退与模糊害民
+風來񠙮񣇨𤇊匕
+繩񠆒麻敢礼凌𠓨低
+畧掑񠡡与在眉
+傳軍𦊚費補𡆫񡄐蓬
+云仙左突右衝
+恪񠆒趙子越񠒋当阳
+娄񠒻𦊚費𡲤散
+調挄劍敎𦋦塘𧼋𦖑
+風來庄及阻𢬣
+被仙梞𠖈払𣈙𠇮亡
+折耒屡蜆排螉
+哙埃嘆哭扵冲車尼
+䜹浪碎寔𠊛񢼁
+沙机𢧚買林𢬣凶徒
+冲車質合苦無
+敢䜹埃妬救姑碎񠡱
+云仙𦖑呐動𢚸
+𣈜񠅪些㐌除𣳔娄񠒻
+寬寬𡎢妬渚𦋦
+娘񠒻分𡛔些񠒻分𤳇
+小姐昆𡛔茄埃
+𠫾兜𢧚浽芒灾不期
+񠟜咍𠸜户񠒻之
+閨卿分妬役之細低
+畧𡢐渚旱肔尼
+𠄩娘埃伵埃柴呐𦋦
+䜹浪碎矯月娥
+尼昆婢膝𠸜񠒻金連
+圭茄扵郡西川
+吒爫知府𡎢沔河溪
+差軍񠟅幅书𧗱
+逴碎戈妬定皮宜家
+爫昆兜敢改吒
+񠂎油𠦳淡塘車拱仃
+񠟜咍񠒻事不平
+別𡆫催固上程爫之
+臨危񠟜及解危
+節𤾓񣚑拱補迻𠬠回
+畧車君子暫𡎢
+嗔朱賤妾񠐛耒仕分
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+河溪戈妬拱𧵆
+嗔蹺拱妾𡊰恩朱払
+﨤低当𣅶𡨌塘
+𧵑錢񠟜固泊鐄拱空
+汝句報德酬功
+𥙩之朱匪񠍢𢚸񠡱𤽗
+云仙𦖑呐𠴡唭
+爫恩呵易徐𠊛者恩
+񠅪它𤑟鄧源干
+񠆒埃併寔推欣爫之
+汝句見񠓃不爲
+𠊛𠁀𦍛意是非񠢠雄
+妬它別𡦂始終
+呂񠒻些沛蹺񠡱爫之
+月娥別意񠟜𠫾
+哙戈𠸜户𠬠欺朱詳
+䜹浪便妾𠫾塘
+񠟜咍君子圭鄕尼񠆒
+𦖻𦖑㗂呐請台
+云仙包𦬑𢚸񠆒配波
+東城本寔圭茄
+户񠒻陸氏𠸜񠒻云仙
+月娥本𨅸嬋娟
+𦖻𦖑𢈱呐𢬣連𢭂簪
+䜹浪񠅪﨤知音
+嗔迻𠬠物底扲爫信
+云仙仰񠙮񠟜𥆾
+月娥𥆁𧡊𥆁辰񠠤那
+物之𠬠𡮇哙񠒻
+妾䜹渚一払它爫魚
+𧵑尼񠒻𧵑沕爲
+𢚸吱拱沛񠙮魚牢仃
+云仙苦浽爫清
+𡦂恩񠒻񠓃𡦂情񠒻𦀊
+嘆浪妬窖嘹低
+恩箕㐌買𧵑尼𢭂朗
+当欺﨤𡂂𡨌塘
+𠬠𢈱嗔汝𠦳鐄񠟜差
+汝勾重񠓃輕財
+񠆒埃𠹾𥙩𧵑埃爫之
+䜹浪碎分女兒
+本渚別氏固欺覔𢚸
+埃񠡳𨅸񠙮񠢠雄
+𧡊簪催吏𢢆񠡱丐簪
+嘆浪簪咳񠒻簪
+㐌無縁闭埃扲麻嘛
+迻簪払㐌爫魚
+妾嗔爫𠬠排书謝辞
+云仙𥄭吏𢚸唹
+爫詩朱?𠬠徐渚𥹰
+月娥應㗂吀侯
+𠖈𢬣卞曰糁句𠄼韻
+
+詩浪
+
+前恩思报念徘徊
+爱述一詩爲贈來
+字匕長情新笔寫
+言匕厚意錦雲񣡾
+金簮雖貴輕由葉
+大񠓃深𢙇重萬杯
+從此願君爭甲第
+妾看馬上錦衣囬
+
+詩耒尼妾吀𤼸
+仰񣟘量𢌌文人񠣛񠆒
+云仙䀡𧡊喭敖
+埃咍飭𡛔才髙幅尼
+㐌毛麻吏添咍
+񠟜畨宋玉拱񠡢西詩
+汝句愈出愈奇
+埃咍才𡛔劍夷才𤳆
+如𡆫埃易收埃
+云仙和吏𠬠排𢭂𦋦
+
+詩浪
+
+排徊相別執񠣎盃
+敢曰施恩望報哉
+重񠓃数言髙唱入
+叙情一幅和񠠥來
+币񠷤񠉵𡴯隨享達
+日月長流用去囬
+軫重個中無別語
+天長地久永相𢙇
+
+䀡詩買別𧵆賖
+枚和韻񠛡匕和韻枚
+塘賖審匕興𢙇
+塘賖審匕淡𨱽潙匕
+埃匕拱扵𥪝𡗶
+﨤饒𢈱㐌𣴓𢈱辰傕
+云仙辞謝返囬
+月娥嘆哭情喂񠒻情
+𢪀𠇮麻喭朱𠇮
+浽恩渚呂浽情吏芒
+񠢡泥𠄩𡦂鴛鴦
+叛愁埃窖问王𠓨𢚸
+𠳿񠡱月老絲紅
+𤾓𠄼朱論𡦂從貝安
+有情之闭牛񣅬
+񣠨𢚸娥女爲払麻迎
+傕匕㛪唉金連
+𠖰車朱姉戈沔河溪
+񠢥戈𨁪𤟛塘羝
+𪀄呌猿唿𦊚皮渃𡽫
+拜𡗶吀鄧 񣞊𧷺
+𤾓𠄼朱援𢚸崙񠡱払
+丿兜㐌細府堂
+矯公䀡𧡊𢚸強生񠡳
+哙浪񠆒𥘷过兒
+故牢𢧚浽昆𠫾𠬠𠇮
+月娥踈񠡡前程
+矯公𦖑呐事情񠟝盃
+月娥胣唉嵬匕
+𢪀隊杆吏𣳔涞隊杆
+劳刀淬分之遲
+𣈗񠆒香񠌿功恩朱払
+矯公𦖑呐徬徨
+𠰺浪昆唉暫安府鐄
+𣅶񠆒吒領役官
+曰書戈妬𨑮払鄧低
+畧𡢐񠣛拱񠟝迡
+吒願呂特񠓃尼辰傕
+後塘昆呵暫𨆢
+爫虧胣𥘷朱盃𢚸񣃹
+侈𦖑鼓點郎𠀧
+月娥汝細㤕𢚷分𠇮
+移吀𦋦准梨庭
+䀡𦝄耒吏想情故人
+嘆浪流水清山
+㝵񠆒𦖑鄧㗂弹知音
+𡦂情乾想乾深
+悶分苦辨悶淫苦沛
+潙匕坦𢌌天高
+񠆒埃女底朱埃𠹾煩
+阻𠓨卞𥙩笔硯
+達盘香案祝願神灵
+漏匕𠬠񣠨𢚸誠
+𦘧𦋦幅像𢧚形云仙
+嘆浪𠦳淡山川
+𡦂恩底胣𡦂縁冉牟
+</poem>
+|
+<poem>
+Trước đèn xem {{khác|chuyện|truyện}} Tây minh<ref>Bài văn tự răn nổi tiếng bàn về đạo hiếu và đạo nhân, do Trương Tái làm</ref>,
+{{khác|Ngẫm|Gẫm}} cười hai chữ {{khác|nhân|nhơn}} tình éo le.
+{{khác|Ai|Hỡi}} ai lẳng lặng mà nghe,
+Dữ răn việc trước lành dè thân sau.
+{{số|5}}Trai thời trung hiếu làm đầu,
+Gái thời tiết hạnh là câu trau mình.
+
+Có người ở quận Đông-thành,
+Tu nhân tích đức sớm {{khác|sinh|sanh}} con hiền.
+Đặt tên là Lục Vân Tiên,
+{{số|10}}Tuổi vừa hai tám<ref>''Hai tám'': 16 tuổi</ref> nghề chuyên học hành.
+Theo thầy nấu sử {{khác|sôi|xôi}} kinh,
+Tháng ngày bao quản {{khác|công trình|sân Trình}}<ref>''Sân Trình'': chỉ Trình Chiêu và Trình Di, hai nhà Nho nổi tiếng đời Tống</ref> lao đao.
+Văn đà khởi phụng đằng {{khác|vân|giao}}<ref>Văn đã như phượng trỗi dậy, rồng bay cao, tức văn đã thành tài</ref>,
+Võ thêm {{khác|tam|ba}} lược {{khác|lục|sáu}} thao ai bì.
+{{số|15}}{{khác|Đi xem|Xảy nghe}} mở hội khoa thi,
+Vân Tiên vào tạ tôn sư {{khác|ra|xin}} về:
+"Bấy lâu cửa thánh dựa kề,
+Đã tươi khí tượng lại xuê tinh thần.
+Nay đà gặp hội {{khác|phong|long}} vân,
+{{số|20}}{{khác|Người người ai cũng|Ai ai mà chẳng}} lập thân buổi này.
+Chí lăm bắn nhạn ven mây<ref>Ý nói quyết thi đỗ</ref>,
+Danh tôi {{khác|đã|đặng}} rạng tiếng thầy {{khác|đồn|bay}} xa<ref>''Danh tôi'': danh của kẻ tôi tớ (Vân Tiên nói nhún)</ref>.
+Làm trai trong cõi người ta,
+Trước {{khác|lo|là}} báo bổ sau là hiển {{khác|vinh|vang}}<ref>Báo đáp công ơn cha mẹ và thầy</ref>".
+{{số|35}}Tôn sư khi ấy luận bàn:
+"{{khác|Ngẫm|Gẫm}} trong số hệ khoa {{khác|trường|tràng}} còn xa.
+{{khác|Mấy lời|Máy trời}}<ref>''Máy trời'': thiên cơ (cơ trời huyền bí)</ref> chẳng dám nói ra,
+Xui thầy thương tớ xót xa trong lòng.
+Sau {{khác|dù|dầu}} tỏ nỗi đục trong,
+{{số|30}}Phải {{khác|cho|toan}} một phép để phòng hộ thân.
+Rày con xuống chốn phong trần,
+Thầy cho {{khác|ba|hai}} đạo phù thần<ref>''Phù thần'': bùa hộ mệnh</ref> đem theo.
+Chẳng may mà gặp lúc nghèo<ref>Hiểm nghèo</ref>,
+Xuống sông cũng vững lên đèo cũng an".
+{{số|45}}Tôn sư {{khác|vào chốn|trở lại}} hậu {{khác|đường|đàng}},
+Vân Tiên ngơ ngẩn lòng càng {{khác|sinh|sanh}} nghi:
+"Chẳng hay mình mắc việc chi,
+Tôn sư người dạy khoa kì còn xa?
+{{khác|Một|Hay}} là bối rối việc nhà,
+{{số|40}}{{khác|Hai|Hay}} là đức bạc {{khác|ba|hay}} là tài sơ?
+Bấy lâu {{khác|ra sức thi thư|lòng những ước mơ}},
+Hội này chẳng {{khác|kịp|gặp}} còn chờ hội nao.
+{{khác|Thịnh suy|Nên hư}} chẳng biết làm sao,
+Chi bằng hỏi lại lẽ nào cho minh.
+{{số|45}}{{khác|Vào thưa cho tỏ|Đặng cho rõ nỗi}} sự tình,
+{{khác|Vậy|Ngõ}} sau ngàn dặm đăng trình mới an".
+Tôn sư ngồi hãy thở than,
+Ngó ra trước án thấy chàng trở vô.
+Hỏi rằng: "Vạn lý {{khác|trình|trường}} đồ,
+{{số|50}}{{khác|Con|Sao}} chưa cất gánh {{khác|còn|trở}} vô việc gì?
+Hay là con hãy hồ nghi,
+Thầy bàn một việc khoa kì {{khác|còn xa|ban trưa}}?"
+Vân Tiên nghe nói liền thưa:
+"Tiểu {{khác|sinh|sanh}} chưa biết nắng mưa {{khác|lúc|buổi}} nào.
+{{số|65}}{{khác|Xuân huyên|Song đường}} tuổi hạc đã cao<ref>''Song đường'': xuân đường, huyên đường (cha mẹ). ''Tuổi hạc'': tuổi thọ</ref>,
+Xin thầy {{khác|bày tỏ|nói lại}} âm hao<ref>''Âm hao'': tin tức</ref> {{khác|cho|con}} tường".
+Tôn sư nghe nói thêm thương,
+Dắt tay ra chốn tiền đường {{khác|xem|coi}} trăng.
+Nhân cơ {{khác|mưu|tàng}} sự dặn rằng<ref>Nhân cơ trời đang chứa nhiều bí ẩn (do xem trăng sao mà biết)</ref>:
+{{số|60}}"Việc người chẳng khác {{khác|mặt|việc}} trăng {{khác|lên|trên}} trời.
+Tuy là soi khắp {{khác|nơi|mọi}} nơi,
+Khi mờ khi tỏ khi vơi khi đầy.
+Sau con cũng {{khác|rạng việc đời|rõ lẽ này}},
+Lựa là {{khác|thầy|con}} phải {{khác|cạn lời|hỏi thầy}} làm chi?
+{{số|65}}{{khác|Sau|Số}} con hai chữ khoa kì,
+{{khác|Đẩu|Khôi}} tinh đã rạng Tử-vi thêm lòa<ref>Sao Thiên Khôi (sao văn học, thi cử) và sao Tử Vi (thân mệnh) đều sáng rỡ</ref>.
+Hiềm vì ngựa {{khác|hãy còn|chạy đường}} xa,
+Thỏ {{khác|đà lộ|vừa ló}} bóng gà đà gáy tan<ref>Nhưng gặp năm xung nên chưa thuận (mão xung dậu)</ref>.
+Bao giờ cho tới bắc {{khác|phương|phang}},
+{{số|70}}{{khác|Bao giờ gặp chuột ra đàng|Gặp chuột ra đàng con mới}} nên danh.
+Sau dầu đặng chữ hiển vinh,
+Mấy lời thầy nói tiền trình chẳng sai<ref>''Tiền trình'': con đường phía trước</ref>.
+{{khác|Nhớ câu|Trong cơ}} bĩ cực {{khác|thái|thới}} lai,
+Giữ mình cho vẹn việc ai {{khác|chẳng|chớ}} sờn".
+{{số|75}}Vân Tiên vội vã tạ ơn,
+Trăm năm {{khác|xin hẵng|dốc giữ}} keo sơn {{khác|một|mọi}} lời.
+Ra đi vừa {{khác|tận|rạng}} chân trời,
+Ngùi ngùi {{khác|lại ngó vào|ngó lại nhớ}} nơi {{khác|thánh|học}} đường.
+{{khác|Than|Tiên}} rằng: "Thiên các {{khác|nhất|nhứt}} phương<ref>Mỗi người một phương trời</ref>,
+{{số|80}}Thầy {{khác|vương|đeo}} đoạn thảm tớ vương {{khác|đoạn|mối}} sầu.
+Quản bao {{khác|mình|thân}} trẻ dãi dầu,
+Mang đai Tử-lộ quảy bầu {{khác|Lưu Linh|Nhan Uyên}}<ref>''Tử Lộ'', ''Nhan Uyên'': hai học trò giỏi của Khổng Tử, thuở nhỏ rất nghèo, Tử Lộ chỉ có một dây đai, Nhan Uyên chỉ có một bầu nước</ref>.
+{{khác|Ngày nào|Bao giờ}} cá nước gặp duyên,
+{{khác|Rạng danh|Đặng cho}} con thảo phỉ nguyền tôi ngay<ref>''Tôi ngay'': bề tôi trung thành của vua</ref>".
+{{số|85}}Kể từ {{khác|tách|lướt}} dặm tới nay,
+Mỏi mê {{khác|tính|hầu}} đã {{khác|bấy chầy|mấy ngày}} xông sương.
+Đoái {{khác|tai|nhìn}} phong cảnh thêm thương,
+Vơi vơi dặm cũ nẻo đường còn xa.
+{{khác|Phút đâu đã tới|Chi bằng kiếm chốn}} lân gia,
+{{số|90}}Trước là tìm bạn sau là nghỉ {{khác|chân|chơn}}.
+
+Việc chi {{khác|la|than}} khóc tưng bừng,
+Đều đem nhau chạy vào rừng lên non?
+Tiên rằng: "{{khác|Các|Bớ}} chú {{khác|cùng|cõng}} con!
+Việc chi {{khác|cấp tốc|nên nỗi}} bon bon chạy hoài?"
+{{số|95}}Dân rằng: "Tiểu tử là {{khác|con|ai}},
+Hay là một {{khác|lũ|đảng}} Sơn-đài<ref>''Đảng sơn đài'': đảng cướp núi</ref> theo {{khác|ta|tao}}?"
+Tiên rằng: "Cớ sự làm sao,
+Xin {{khác|thầy chút đã|ngừng vài bước}} sẽ trao một lời".
+Dân nghe tiếng nói {{khác|thảnh thơi|khoan thai}},
+{{số|100}}Kêu nhau {{khác|đứng|dừng}} lại {{khác|rõ|bày}} lời phân qua:
+"{{khác|Thưa rằng|Nhơn rày}} có đảng lâu la,
+Tên {{khác|là|rằng}} Đỗ Dự hiệu là Phong Lai.
+{{khác|Chụm|Nhóm}} nhau ở chốn Sơn-đài,
+Người đều sợ nó có tài khôn đương.
+{{số|105}}Bây giờ {{khác|đua xuống bản|xuống cướp thôn}} hương,
+Thấy con gái tốt qua đường bắt đi.
+{{khác|Trong|Xóm}} làng chẳng dám nói chi,
+Cảm thương hai {{khác|ả|gã}} nữ nhi mắc nàn!
+Con ai {{khác|da|vóc}} ngọc mình vàng,
+{{số|110}}Má đào mày liễu dung nhan lạnh lùng<ref>''Dung nhan lạnh lùng'' (tiếng cổ): sắc đẹp tuyệt vời</ref>.
+E khi {{khác|gặp|mắc}} đảng hành hung,
+Uổng trang thục nữ sánh cùng thất phu<ref>''Thục nữ'': con gái đức hạnh. ''Thất phu'': đàn ông thô bỉ</ref>.
+Thôi thôi {{khác|chưa khá|chẳng dám}} nói lâu,
+Chạy đi cho khỏi kẻo âu<ref>''Âu'' (ưu): lo</ref> tới mình".
+{{số|115}}Vân Tiên nổi {{khác|trận|giận}} lôi đình,
+Hỏi thăm: "Lũ nó còn {{khác|dừng|đình}} nơi nao?
+Tôi xin ra sức anh hào,
+{{khác|May|Cứu}} người cho khỏi lao đao buổi này".
+Dân rằng: "Lũ nó còn đây,
+{{số|120}}Qua xem {{khác|mặt|tướng}} bậu<ref>''Qua'': ta. ''Bậu'': ngươi (bạn, anh bạn)</ref> thơ ngây đã đành.
+E khi {{khác|vẽ|họa}} hổ bất thành<ref>Vẽ hổ không thành: mưu đồ thất bại</ref>,
+Khi không<ref>''Khi không'': không dưng</ref> mình lại {{khác|chôn|xô}} mình {{khác|vào|xuống}} hang".
+Vân Tiên {{khác|đứng|ghé}} lại bên đàng,
+Bẻ cây làm gậy nhắm {{khác|ngàn chạy|làng xông}} vô.
+{{số|125}}Kêu rằng: "{{khác|Hỡi|Bớ}} đảng hung đồ!
+Chớ quen {{khác|thói dữ Mạc Hồ|làm thói hồ đồ}} hại dân".
+Phong Lai mặt đỏ {{khác|bừng bừng|phừng phừng}}:
+"Thằng nào {{khác|mà dám|dám tới}} lẫy lừng vào đây.
+Trước gây việc dữ tại {{khác|mày|mầy}},
+{{số|130}}Truyền quân bốn phía {{khác|bổ|phủ}} vây bịt bùng".
+Vân Tiên tả đột hữu {{khác|xung|xông}},
+Khác nào Triệu tử {{khác|vượt|phá}} vòng Đương-{{khác|dương|dang}}<ref>''Triệu Tử phá vòng Đương Dương'': [[w:Lưu Bị|Lưu Bị]] bị [[w:Tào Tháo|Tào Tháo]] đánh bại ở Tân Dã phải bỏ chạy. Quân Tháo đuổi theo đến Đương Dương, thì Lưu Bị phải bỏ cả vợ con, cướp đường rút về phía Nam, tướng tá lạc nhau. [[w:Triệu Tử Long|Triệu Tử Long]] một mình đánh phá vòng vây trùng điệp của quân Tào, vượt cầu Trường Bản, tìm gặp Lưu Bị</ref>.
+Lâu la bốn phía vỡ tan,
+Đều quăng gươm giáo {{khác|ra đường|tìm đàng}} chạy ngay.
+{{số|135}}Phong Lai {{khác|chẳng kịp trở|trở chẳng kịp}} tay,
+Bị Tiên {{khác|gậy xuống chàng|một gậy thác}} rày {{khác|mình|thân}} vong.
+{{khác|Giết|Dẹp}} rồi lũ kiến {{khác|bầy|chòm}} ong,
+Hỏi: "Ai than khóc ở trong xe {{khác|này|nầy}}?"
+Thưa rằng: "Tôi thiệt người ngay,
+{{số|140}}Sa cơ nên mới {{khác|lâm|lầm}} tay hung đồ.
+Trong xe chật hẹp {{khác|khó vô|khôn phô}},
+{{khác|Dám thưa ai đó|Cúi đầu trăm lạy}} cứu cô tôi cùng".
+Vân Tiên nghe nói động lòng,
+"{{khác|Ngày nay ta|Đáp rằng: Ta}} đã trừ dòng lâu la.
+{{số|145}}Khoan khoan ngồi đó chớ ra,
+Nàng là phận gái ta là phận trai.
+Tiểu {{khác|thư|thơ}} con gái nhà ai,
+Đi đâu nên nỗi mang tai bất kì?
+Chẳng hay tên họ là chi,
+{{số|150}}Khuê {{khác|khanh|môn}} phận {{khác|đó|gái}} việc gì {{khác|tới|đến}} đây?
+Trước sau chưa hãn<ref>''Chưa hãn'': chưa rõ, chưa biết chắc chắn</ref> dạ này,
+Hai nàng ai tớ ai thầy nói ra?".
+Thưa rằng: "Tôi Kiều Nguyệt Nga,
+{{khác|Nay con|Con này}} tì tất tên là Kim Liên.
+{{số|155}}Quê nhà ở quận Tây-xuyên,
+Cha làm tri phủ {{khác|ngồi|ở}} miền Hà-khê.
+Sai quân đem bức {{khác|thư|thơ}} về,
+Rước tôi qua đó định bề nghi gia.
+Làm con đâu dám cãi cha,
+{{số|160}}Ví dầu ngàn dặm đường xa cũng đành!
+Chẳng {{khác|hay|qua}} là sự bất bình,
+{{khác|Biết|Hay}} vầy {{khác|thôi có thượng|cũng chẳng đăng}} trình làm chi.
+Lâm nguy chẳng {{khác|kịp|gặp}} giải nguy,
+Tiết trăm năm cũng bỏ đi một hồi.
+{{số|165}}Trước xe quân tử tạm ngồi,
+Xin cho tiện thiếp lạy rồi sẽ {{khác|phân|thưa}}:
+{{khác 2|''Chút tôi liễu yếu đào thơ,
+''Giữa đường lâm phải bụi dơ đã phần''|Bản Nôm 1916 không có 2 câu này}}.
+Hà-khê qua đó cũng gần,
+{{số|170}}Xin theo cùng thiếp đền {{khác|ơn|ân}} cho chàng.
+Gặp đây đương lúc giữa đàng,
+Của tiền chẳng có bạc vàng cũng không.
+{{khác|Nhớ|Gẫm}} câu báo đức thù công<ref>Báo trả ơn đức, đền đáp công lao</ref>,
+Lấy chi cho phỉ tấm lòng cùng ngươi".
+{{số|175}}Vân Tiên nghe nói {{khác|miệng|liền}} cười:
+"Làm ơn há dễ {{khác|chờ|trông}} người trả ơn?
+Nay đà rõ đặng nguồn cơn,
+Nào ai tính thiệt so hơn làm gì.
+Nhớ câu kiến ngãi bất vi.
+{{số|180}}{{khác|Người đời dường|Làm người thế}} ấy {{khác|thị|cũng}} phi anh hùng<ref>[[w:Luận ngữ|Luận ngữ]]: ''"Kiến nghĩa bất vi vô dũng dã"'', nghĩa là: thấy việc nghĩa không làm là người vô dũng</ref>.
+Đó {{khác|đà|mà}} biết chữ {{khác|thủy|thỉ}} chung,
+Lựa là {{khác|ta|đây}} phải theo cùng làm chi".
+Nguyệt Nga biết ý chẳng đi,
+Hỏi qua tên họ một khi cho tường.
+{{số|185}}Thưa rằng: "Tiện thiếp đi đường
+Chẳng hay quân tử quê hương nơi nào?"
+{{khác|Tai|Phút}} nghe {{khác|tiếng|lời}} nói {{khác|thảnh thơi|thanh tao}},
+Vân Tiên {{khác|bao|há}} nỡ lòng nào phôi pha:
+"Đông-thành vốn thiệt quê {{khác|nhà|ta}},
+{{số|190}}Họ là Lục thị tên là Vân Tiên".
+Nguyệt Nga vốn đấng thuyền quyên,
+Tai nghe lời nói tay liền {{khác|trao|rút}} trâm.
+Thưa rằng: "Nay gặp tri âm,
+Xin đưa một vật để cầm làm tin".
+{{số|195}}Vân Tiên ngơ mặt chẳng nhìn,
+Nguyệt Nga liếc thấy càng thìn<ref>''Thìn'': răn, giữ</ref> nết na:
+"Vật chi một chút gọi là,
+Thiếp thưa chưa dứt chàng đà làm ngơ.
+Của này là của vất vơ<ref>''Của vất vơ'': của quấy quá, không mấy giá trị</ref>,
+{{số|200}}Lòng chê cũng phải mặt ngơ sao đành!".
+Vân Tiên khó nỗi làm thinh,
+Chữ ân {{khác|là nghĩa|buộc lại}} chữ tình {{khác|là đây|lây dây}}<ref>''Lây dây'': lỡ dở không xuôi bề nào</ref>.
+Than rằng: "Đó khéo trêu đây,
+Ơn kia đã mấy của này {{khác|trao|rất}} sang.
+{{số|205}}Đương khi gặp gỡ giữa {{khác|đường|đàng}},
+Một lời {{khác|xin|cũng}} nhớ ngàn vàng chẳng {{khác|sai|phai}}.
+Nhớ câu trọng nghĩa khinh tài,
+Nào ai chịu lấy của ai làm gì".
+Thưa rằng: "{{khác|Tôi|Chút}} phận nữ nhi,
+{{số|210}}Vốn chưa biết {{khác|thị|lẽ}} có khi mích lòng.
+Ai {{khác|ngờ đấng mặt|dè những đấng}} anh hùng,
+Thấy trâm thôi lại thẹn cùng {{khác|cái|cây}} trâm.
+{{khác|Than rằng|Riêng than}}: Trâm hỡi là trâm!
+{{khác|Đã vô duyên|Vô duyên chi}} bấy ai cầm mà mơ?
+{{số|215}}Đưa trâm chàng đã làm ngơ,
+Thiếp xin {{khác|làm|đưa}} một bài thơ {{khác|tạ|giã}} từ".
+Vân Tiên ngó lại {{khác|lòng ưa|rằng ừ}}:
+"Làm thơ cho {{khác|kíp một giờ chưa|kịp bấy chừ chớ}} lâu".
+Nguyệt Nga ứng tiếng xin hầu,
+{{số|220}}Xuống tay {{khác|bèn viết|liền tả}} tám câu năm vần.
+
+{{khác 2|Thi rằng:
+
+"''Tiền ân tư báo niệm bồi hồi
+''Ái thuật nhất thi vi tặng lai
+''Tự tự trường tình tân bút tả
+''Ngôn ngôn hậu ý cẩm vân khai
+''Kim trâm vi quý khinh do diệp
+''Đại nghĩa thâm hoài trọng vạn bôi
+''Tòng thử nguyện quân tranh giáp đệ
+''Thiếp khan mã thượng cẩm y hồi''"|Bản Quốc ngữ của Nguyễn Thạch Giang không có bài thơ này}}
+
+"Thơ rồi này thiếp xin dâng,
+Ngửa trông lượng rộng văn nhân thế nào?"
+Vân Tiên xem thấy {{khác|ngán ngao|ngạt ngào}}<ref>''Ngạt ngào'': mùi thơm nức, đây ý nói thơ hay lắm</ref>,
+Ai {{khác|hay|dè}} sức gái tài cao {{khác|bậc|bực}} này.
+{{số|225}}Đã mau mà lại thêm hay,
+Chẳng phen {{khác|Tống Ngọc cũng|Tạ nữ cùng}} tày {{khác|Tây Thi|Từ phi}}<ref>''Chẳng phen'': chẳng bằng, chẳng sánh kịp. ''Tạ nữ'': tức Tạ Đạo Uẩn đời Tấn nổi tiếng thông minh, giỏi thơ văn. ''Từ phi'': tên Huệ, người đời Đường, tám tuổi đã giỏi việc văn thơ</ref>.
+{{khác|Nhớ câu|Thơ ngâm}} dũ xuất dũ kì<ref>''Dũ xuất dũ kì'': càng đọc càng thấy hay thấy lạ</ref>,
+{{khác|Ai|Cho}} hay tài gái kém gì tài trai.
+Như vầy ai {{khác|dễ|lại}} thua ai,
+{{số|230}}Vân Tiên họa lại một bài trao ra.
+
+{{khác 2|Thi rằng:
+
+"''Bồi hồi tương biệt chấp li bôi
+''Cảm viết thi ân vọng báo tai
+''Trọng nghĩa sổ ngôn cao xướng nhập
+''Tự tình nhất bức hoạ ca lai
+''Tệ mông kí ngất tuỳ hưởng đạt
+''Nhật nguyệt trường lưu dụng khứ hồi
+''Chẩn trọng cá trung vô biệt ngữ
+''Thiên trường địa cửu vĩnh tương hoài''"|Bản Quốc ngữ của Nguyễn Thạch Giang không có bài thơ này}}
+
+Xem thơ {{khác|mới biết|biết ý}} gần xa,
+Mai hòa vận điểu, điểu hòa vận mai<ref>''Mai điểu'': tranh mai và chim đẹp hài hòa. Đây nói thơ xướng họa, tình ý rất xứng hợp nhau</ref>.
+{{khác|Đường xa thăm thẳm|Có câu xúc cảnh}} hứng hoài<ref>''Xúc cảnh hứng hoài'': xúc cảm trước cảnh đẹp mà động lòng thơ</ref>,
+Đường xa {{khác|thăm thẳm|vòi vọi}} dặm dài vơi vơi.
+{{số|235}}Ai ai cũng ở trong trời,
+Gặp nhau lời đã cạn lời {{khác|thì|thời}} thôi.
+Vân Tiên từ {{khác|tạ|giã}} phản hồi,
+Nguyệt Nga than {{khác|khóc|thở}}: "Tình ôi là tình!
+Nghĩ mình mà ngán cho mình,
+{{số|240}}Nỗi ân chưa trả nỗi tình lại {{khác|mang|vương}}.
+Nặng nề hai chữ uyên ương,
+{{khác|Phản|Chuỗi}} sầu ai khéo vấn vương vào lòng.
+{{khác|Vái|Nguyện}} cùng Nguyệt lão {{khác|tơ hồng|hỡi ông}}!
+Trăm năm cho {{khác|chọn|vẹn}} chữ {{khác|tòng|tùng}}<ref>''Vẹn chữ tùng'': trọn đạo làm vợ (theo chồng)</ref> mới an.
+{{số|245}}Hữu tình chi bấy Ngưu-lang<ref>''Ngưu Lang'': nhân vật thần thoại, chồng của Chức Nữ</ref>,
+Tấm lòng {{khác|Nga|Chức}}-nữ vì chàng mà nghiêng.
+Thôi thôi em hỡi Kim Liên!
+{{khác|Dẩy|Đẩy}} xe cho chị qua miền Hà-khê".
+Trải qua dấu thỏ đường dê,
+{{số|250}}Chim kêu vượn {{khác|hót bốn|hú tứ}} bề nước non.
+{{khác|Lạy|Vái}} trời {{khác|xin|cho}} đặng vuông tròn,
+Trăm năm cho {{khác|vẹn|trọn}} lòng son {{khác|cùng|với}} chàng.
+Phút đâu đã tới phủ {{khác|đường|đàng}},
+Kiều công xem thấy lòng càng {{khác|sinh|sanh}} nghi.
+{{số|255}}Hỏi rằng: "Nào trẻ {{khác|quá|tùy}} nhi<ref>''Tùy nhi'': trẻ theo hầu</ref>,
+Cớ sao nên nỗi con đi một mình?"
+Nguyệt Nga thưa việc tiền trình<ref>''Tiền trình'': việc đi đường vừa rồi</ref>,
+Kiều công {{khác|nghe nói|tưởng nỗi}} sự tình chẳng vui.
+Nguyệt Nga dạ hãy ngùi ngùi,
+{{số|260}}Nghĩ {{khác|đòi cơn|mình thôi}} lại {{khác|rụng rời|sụt sùi}} đòi cơn<ref>''Đòi cơn'': nhiều cơn</ref>:
+"Lao đao {{khác|chút phận|phận trẻ}} chi {{khác|chầy|sờn}},
+{{khác|Ngày nào|No nao}}<ref>''No nao'': nỏ biết lúc nào, chừng nào</ref> {{khác|hương lửa|trả đặng}} công ơn cho chàng".
+Kiều công nghe nói {{khác|bàng hoàng|liền can}},
+Dạy rằng: "Con hãy {{khác|tạm|nghỉ}} an {{khác|phủ|mình}} vàng.
+{{số|265}}{{khác|Lúc|Khi}} nào cha {{khác|rãnh|rảnh}} việc quan,
+{{khác|Viết thư|Cho quân}} qua đó mời chàng {{khác|đặng|đến}} đây.
+{{khác|Trước sau|Sao sao}}<ref>''Sao sao'': dù thế nào</ref> {{khác|thế cũng chẳng|chẳng kíp thời}} chầy,
+Cha nguyền trả {{khác|được nghĩa này|đặng ơn nầy}} {{khác|thì|thời}} thôi.
+Hậu đường con {{khác|há|hãy}} tạm lui,
+{{số|270}}Làm khuây dạ trẻ cho vui lòng già".
+{{khác|Xẩy nghe|Tây lầu}} trống điểm sang ba,
+Nguyệt Nga {{khác|nhớ tới|còn hãy}} xót xa phận mình.
+Dời {{khác|xin|chơn}} ra chốn {{khác|lê|hoa}} đình<ref>''Hoa đình'': nhà nhỏ ngồi thưởng hoa</ref>,
+Xem trăng rồi lại {{khác|tưởng|chạnh}} tình cố {{khác|nhân|nhơn}}.
+{{số|275}}Than rằng: "Lưu thủy {{khác|thanh|cao}} sơn,
+Ngày nào nghe đặng tiếng {{khác|đàn|đờn}} tri âm.
+Chữ tình càng tưởng càng thâm<ref>''Thâm'': sâu</ref>,
+Muốn {{khác|phân khổ biện|pha khó lợt}} muốn dầm {{khác|phổ|khôn}} phai.
+{{khác|Vời vời|Vơi vơi}} đất rộng trời {{khác|cao|dài}},
+{{số|280}}{{khác|Nào|Hỡi}} ai nỡ để cho ai {{khác|chịu|đeo}} phiền".
+Trở vào bèn lấy bút nghiên,
+Đặt bàn hương án chúc nguyền thần linh.
+Làu làu một tấm lòng thành,
+{{khác|Vẽ|Họa}} ra {{khác|bức tượng nên|một bức tượng}} hình Vân Tiên.
+{{số|285}}Than rằng: "Ngàn dặm sơn xuyên<ref>''Sơn xuyên'': núi sông, nói sự xa xôi cách trở</ref>,
+Chữ ân để dạ chữ duyên {{khác|nhiễm mầu|nhuốm sầu}}".
+</poem>
+|}
+
+{{chú thích cuối trang}}
+
+[[Thể loại:Lục bát]]
+
+##### Lục Vân Tiên (bản Nôm 1916)/II (bản sửa 78257, 2019-11-27T15:50:01Z)
+{{Chất lượng vk|100%}}{{đầu đề
+ | tựa đề     = [[../]]
+ | tác giả    = Nguyễn Đình Chiểu
+ | dịch giả   = 
+ | năm        = 
+ | phần       = II
+ | trước      = [[../I|I]]
+ | sau        = [[../III|III]]
+ | ghi chú    = 
+}}
+
+{| align="center"
+! Chữ Nôm
+! Tiếng Việt
+|- valign="top"
+|
+<poem>
+𡀯娘𡢐唉群𥹰
+𡀯払吀呐自頭劄𦋦
+云仙自񠙟月娥
+𡧲塘吏﨤𠊛𦋦京畿
+賖䀡񠙮𪖫顛痴
+𠇮高路匕異奇叱凶
+汝句泙水相逢
+񠢠䧺吏﨤񠢠雄𠬠欺
+񠟝咍名姓񠒻之
+𠬠𠇮芒笈麻𠫾役之
+答浪些拱𠖈詩
+漢明姓字水支圭茄
+云仙別理正邪
+係񠒻異相乙񠒻才高
+𡦂浪朋友之交
+情箕㐌﨤理񠆒爫𢗃
+𨑗棱𧯶易𠬠核
+悶朱固妬固低森𡆫
+箕尼庙宇𧵆低
+𠄩些𠓨妬𢬥𢬣卞𡎢
+共饒排户𠸜耒
+謝辞庙宇卞𨆢𦋦塘
+漢明𠫾畧就塲
+云仙群唉囬鄕咏茄
+𢜠浪񣐯𧡊昆些
+吒񣃹仍想媄񠓐仍񣟘
+闭𥹰畑册固功
+昆它𢧚𡦂䘮蓬񠡱庒
+云仙逵񣡯䜹浪
+񠟝欣几古񠡱朋𠊛今
+敢吀父母安心
+鄧昆呂女袄𩚵朱耒
+双親𦖑呐𢚸盃
+吏卢𡽫渃賖吹𠦳重
+朱𠫾𠬠妸小童
+曰书𠬠幅吲񠡱云仙
+畧它定𡦂良縁
+昆官休致扵沔寒江
+昆𠊛񠒻武彩鵉
+歲𣃣𠄩񣠫容顔𠼦麻
+𡦂浪胡越一家
+昆𠫾細妬𢭂戈书尼
+昆油𨀈鄧湯𩄲
+񠢾嗔㐌産固𦀊絲紅
+双親吲保𣃣衝
+云仙񠡱妸小童移蹎
+񣟘澄買淡񠡔山
+𩙌西𣈙㐌迻春創夏
+盆䀡淡柳塘槐
+信蜂魚菫㗂蟡񠢃𠼪
+盆䀡渃奴𡽫尼
+渃滈㳥演𡽫𡆫𥒥高
+𥒅戈買𩈘別񠆒
+𨑗梗𪀄呐𠖈񢀏񠢙唭
+񠢥戈堆森景𠊛
+景撑如𡳒𠊛鮮如񣡜
+寒江丿㐌細耒
+云仙暫住𠬠囬𢭂书
+武公䀡𧡊信书
+𢜠縁琴瑟䋦絲鄧連
+䀡戈相貌云仙
+呵𠸦户陸福䝨生昆
+眉蠶񣀟鳳𠶣崙
+𨑮分骨格𣃱𧷺𨑮分
+仍𠲖几晋𠊛秦
+񠆒咍𡦂񠄘鄧連𡦂佳
+𥄮它𢢲胣和𠄩
+尼妯南澗怒𤳆東麻
+公浪񣐯񠓃񠄘郎
+悶卢役渃沛筭役茄
+仙浪𢘾量岳爺
+大科嗔及小科卢夷
+公浪昆篤𠖈詩
+牢空結伴麻𠫾𠓨塲
+𧵆低固𠬠户王
+𠸜񠒻子񠏑文章捽𠁀
+吒浪差几戈𨑮
+朱昆񠡱妸此制𠬠排
+湿高買別所才
+丕𡢐客竹伴枚買牟
+𠫾兜子񠏑細侯
+武公産達𠬠瓢𨢇唁
+公浪񠗍𩈘𠄩昆
+詩咍爫񣐆𨢇唁賞連
+悶朱񠏑񣌿񠡱仙
+𥙩句泙水有縁爲題
+双離堆妸交掑
+陸王𠄩户都芸𠬠欺
+朱咍奇吏﨤奇
+白函妬易劔夷朱生
+公浪丹桂𠄩梗
+榜鐄𥮋泊㐌仃𤎜𢭂
+如鍾񠟝打牢呌
+𦰟畑鄧𤏣畧挑罷𠇮
+尼莊樑棟㐌仃
+呵𠰙𠄩妸才苓奇𠄩
+񠏑浪仙本高才
+固񠶁鴻鵠񣌿𦢳𠬠排
+情棋麻﨤饒低
+񠏑浪嗔讓仙񠊉爫英
+񣐯它結񠓃弟兄
+嗔𧗱埋仕上程񠡱饒
+𠫾𦖑鼔㐌點頭
+云仙𠓨准書楼𢪀安
+武公阻吏後堂
+店𢇡代𡁹彩鵉每𢈱
+񠊚枚𣃣𤎜蹎𡗶
+彩鵉荘點𦋦尼梨庭
+哙񠒻𡮇񠓃送情
+防𡢐朱塊不平𢚸饒
+񠠟𦝄𣃣格梗橷
+云仙𠓨謝午欧出行
+移蹎𣃣課平明
+彩鵉𨅸畧𡑝庭欽容
+踈浪君子赴京
+説身񡂑要𡦂情㝵𠸗
+񣠨𢚸惨切如湄
+塘賖𠦳淡嗔迻𠬠𢈱
+㝵񣐯圣主治𠁀
+願朱灵鳳及尼梧桐
+管包𡮇分𦟐紅
+𣎃迡 坤掣㝵񣟘苦量
+払油﨤𣅶顯荣
+妾吀汝𡦂糟糠朱仃
+嗔仃貪妬補䔲
+制梨涓㩅制𦝄涓畑
+仙浪如񠌿買燃
+易冲𠬠𤇮麻𢷆𠄩񠌸
+埋縁𦇒女渚哺
+唉吀朱汝𡀯卢買神
+鵉浪史馬經𡑝
+固句正節固韻整躬
+𤾓𢆥𢚸庄差𢚸
+另盆荘子񠏑房王񠁈
+彩鸾倍且𨆢蹎
+云仙拮梗񣟘澄長安
+
+賖匕𣃣𠬠淡塘
+﨤王子񠏑崩𠦳調𠫾
+񠢥戈水秀山岐
+𡶀高񠢙䟢及其𪀄悲
+𠊛咍吏及景咍
+恪񠆒仙子﨤㝵蓬萊
+񠡱饒写𡮇情𢙇
+𠄼𠀧񣕇񠀃𠬠𢽼句詩
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+񠏑浪悶𡮇溇𨱽
+默油鐄𧺀默油制𩄲
+仙浪鴻鵠高񣊿
+𠲖欺麻瘼落排𧗱兜
+莽群盘泊共饒
+񣟘澄京地㐌候細尼
+征匕𣃣熾西𡗶
+𠄩𠊛尋舘񠀢񣓏待期
+丿񠢢﨤伴故知
+調排𠸜户𠬠欺買詳
+𠬠𠊛扵府潘章
+𠸜歆户郑尋常業文
+𠬠𠊛扵府楊春
+户裴𠸜儉索澄堆𨑮
+𠄩𠊛吏﨤𠄩𠊛
+調𠓨𠬠舘盃唭語迎
+儉浪𦖑㗂񠢠仙
+񣐯它及﨤鄧匪願約񢀏
+歆浪渚別湿高
+爫书買𤑟幅񠆒才能
+卞呌翁舘𠰺浪
+呵筭񠖞所物咹朱皮
+舘浪𨢇𦧘𠲖兮
+姑鱗鯺鳯少夷物񠢢
+箕񠒻茦𦲿𨢇橷
+尼䃣白雪怒瓢菊椿
+防欺待客񠢠雄
+待荘䝨右񣌿񠡱的弓
+彼盘茶𨢇𣃣衝
+𦊚𠊛𡎢吏𠬠𣳔爫詩
+儉歆群𢪀菫𠽐
+丿񠶀仙񠏑𠬠徐調衝
+儉歆䀡𧡊𨔍𨓡
+𢴾詳仙񠏑曰從古詩
+񠟜咍翁舘唭之
+撫𢬣摺昭𠬠欺唭𨱽
+仙浪翁舘唭埃
+舘浪唭几不才𠁀𠸗
+唭񠏓孫殯空𩢬
+畧它𧡊買񠟜񠡳龎涓
+񠏑浪𢈱呐有縁
+񠣛冲經史固全񠡱庒
+舘浪經史㐌曾
+䀡耒吏遣𢚸恒㤕車
+哙辰些沛呐𠚢
+爲蒸咍咭罷麻咍傷
+仙浪冲濁渚詳
+񠟝񠀉傷咭匕傷理񠆒
+舘浪咭񠡡尋抛
+咭荄咭𨐸咭𠓨細心
+咭𠁀傑紂多滛
+底民細浽沙𡌢𤇧𧯄
+咭𠁀񠁐厲多端
+遣民𨻫𠹾凛湯񣡽分
+咭𠁀五伯紛紜
+乱臣多僣爫民嗕咽
+咭𠁀叔季分崩
+񠊓頭最打凌絖񠒘民
+傷񠒻傷񣒬圣人
+欺𧗱渃魯傑陳道王
+傷柴顔子񠈜揚
+𠀧𨑮𠬠歳惜塘功名
+傷翁諸葛才苓
+﨤欺漢末㐌仃配波
+傷柴童子高賒
+志皮固志嵬皮空嵬
+傷𤽗元諒嵬匕
+㐌咍𢩾渃吏𨆢𧗱𦓿
+傷翁翰子񠟝埋
+񠊓𤼸𢈱表最苔𠫾賖
+傷柴廉洛㐌񡄈
+被𡗶欧𠲝𧗱茄𠰺民
+䀡戈册𡲈買𨁮
+姅分吏咭姅分吏傷
+񠏑浪厨瀝佛鐄
+埃咍冲舘固藏經綸
+傷民牢񠟝立身
+当欺𣌝夏筭分爫湄
+舘浪堯舜課𠸗
+苦垠巢父坤魚許由
+夷齊񠟝併𢩾周
+𠬠𨉓𠬠𡶀埃候之埃
+翁伊翁傅揞才
+几𦓿𠊛񣉴兑𢙇之饒
+太公𠸗𠬠勤鈎
+񠊓埋𣳔渭墨油盃制
+嚴陵㐌買都排
+袄𥯒񠔸񣠨𩂏𡗶俸橷
+陳平㐌𠇍卢欧
+񣊘𦝄𠬠會公候占包
+𠊛񣐯固恪𠸗񠆒
+悶𠚢埃禁悶𠓨埃垠
+歆浪老舘呐咽
+油朱񠢥񠡡拱繩半𩚵
+񣡯񣁞蹺分񣡯񣁞
+固񠢢񠢾湿麻淡𨖲高
+舘浪𩅀𤎜湄滛
+螠𡎢𦨢汫𧡊包饒𡗶
+滝溇񠢙𣷮請台
+䀡𠄩昆񣀟㐌碍如珠
+拠嘹弹𢭮𦖻񢩘
+渃滈頭𪇴𢪀𥹰𠽋唭
+仙浪翁舘渚唭
+低它𤑟別仍𠊛竹林
+񠡱饒結伴同心
+欺棋欺𨢇欺琴欺詩
+功名富貴爫之
+񠟝朋從且點欺盃𢚸
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+舘浪妬別𧘇低
+𢈱箕㐌罕𨢇尼賞朱
+郑歆񠒻񣖯񠺚都
+𧡊仙𦍛意侵卢冲𢚸
+科尼仙乙𢧚功
+歆油固杜拱空𢧚耒
+
+𠇮群𢪀񠡡細𨆢
+𠫾䀡榜𨴦񠢟傕𠓨塲
+几硯𠊛笈質塘
+潦滈屡罷𣳔𣳔屢𠀧
+云仙𣃣𨀈蹎𦋦
+丿񠶀𠫾﨤信茄񠞤书
+񠣐封䀡幅񣠨书
+𨉓沙𠖈坦𠬠徐𠻨𠽐
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+伴皮埃乃巴潙
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+哙𦋦買別母慈𧗱圭
+񠏑浪񠠩渚𠶑𠲖
+嗔𠓨冲舘定皮񠆯家
+小童咀問嘆𨱽
+𡗶牢女負仍才𠊚𣦍
+񠏑浪㐌細浽尼
+小童𤽗唉爫𢗃渚繁
+񠊛卢𡨹役茦湯
+除些𨅌𣇊𦋦塲𠱊咍
+闭徐急逴署埋
+懺񣕷成服内㝵朱衝
+𦀊篮帽񣀇袄縫
+拠蹺冲礼文公麻爫
+嘆浪媄北昆南
+渃񠟚瀋匕㐌甘𥐧񠀩
+冲𠇮空𦑃空𡆫
+𥙩之㳻淡𥙩夷奔䘮
+尋官麻吏﨤䘮
+𠻨𠽐𠊛扵呂廊𠊛𠫾
+𠬠𠇮𡗶坦禁之
+񢷍移物𠲝群夷麻蒙
+𠄩行渃񣀟𣳔匕
+想包饒吏𤴬𢚸闭饒
+競񣚇包񠔣𩙌漂
+𢪀浪渃沚𠃩朝𦛌𤴬
+傷台九字劬劳
+三年乳哺別包饒情
+舘浪𡗶坦清明
+񣊑湄񠶀丿核梗天香
+埃匕䀡𧡊񠟝傷
+呂皮報孝呂皮立身
+埃咍斫鬼謀神
+񠙽塵埃拱񠙽塵如埃
+喓離埃窖達排
+𡦂才扵貝𡦂災𠬠韻
+塘𠫾𠬠𣎃񠟝𧵆
+欺戈欺吏買路衝波
+𠫾񠶀伴作𣃣񠒽
+񠏑񠡱歆儉合麻迻仙
+歆浪񠢠񠟝㧅煩
+科尼㐌呂些願科𡢐
+𧡊饒折苦貝饒
+𠬠彙巾泊油匕呵傷
+云仙拮挭񣡷塘
+郑歆卞𥄭𠄩行淚沙
+𠫾𣃣𠬠淡賖匕
+𠫾񠶀翁舘奔波蹺񠡱
+舘浪傷等񠢠䧺
+迻𠀧񠙽茦底防񣅧身
+񠟝埋麻﨤𣅶񠆒
+當欺过対咹𠓨拱𩛂
+仙浪𠹾𥙩恩朱
+񣠨𢚸񣀿匕唉卢賖𧵆
+舘浪些拱񠙜傾
+𧡊丕𢧚買避塵除低
+𡽫𣛟渃碧盃𡆫
+𠬠瓢枯酒𠬠潙金񣅬
+隐身蹺准安閒
+渚尼名利另塘是非
+呐耒乖果񠒽𠫾
+云仙䀡𧡊卞񠡳冲𢚸
+񣟘澄淡紫𣦎冬
+𢪀隊干吏𠼦麻隊干
+𢧚庒𡮇分之麻
+汝句養育卢恩生成
+芒句不孝㐌仃
+𢪀𠇮麻𢢆朱𠇮爫昆
+嵬匕𠬠񣠨𢚸崙
+仍啉呂浽渃𡽫朱耒
+񠆒咍渃沚花㵢
+񠆒咍分泊如񣁂񠣛尼
+𠬠𠇮魚菫塘𩄲
+恪񠆒𪀄鴈落排呌霜
+旦񣐯買別訴詳
+䝨之柴𠰺科塲群賖
+小童𧡊丕踈戈
+自低朱細圭茄群𥹰
+񠣛尼񠟝弋胣愁
+𠇮𠫾㐌痗𣳔珠添油
+𠲖欺芒病姅澄
+冲𡽫苦料𡨌棱苦筭
+仙浪枯㭳񠷁肝
+喂傕昆񣀟㐌芒愁愁
+𤻻瘼񠆒𧡊之񠶀
+蹎𠫾㐌痗𠇮𤴬如寅
+固身吏苦貝身
+身喂身別𠇍吝񠟝埋
+童浪𡗶坦固咍
+񣒋𠫾買邒𨑮㝵吏𤴬
+𠬠𠇮񠂓畧񠂓𡢐
+𣛟匕坡񠀒油匕枯核
+本空廊𥯎之低
+嗔吝細畧尋柴茦湯
+
+𣃣埋﨤客戈塘
+𠊚調指裊𠓨廊同文
+𢩮饒欺意哙𠽄
+﨤柴爫茦𠸜浪趙昂
+昂浪唉暫𢪀安
+𤎜㝵䀡脉投湯買仃
+﨤柴辰病乙苓
+泊鐄冲񣆲産爭包饒
+童浪钱泊񠟝饒
+嗔柴𢪀量邒條茦湯
+埋麻病𧘇邒安
+泊群𠄼񠀕𢭂郎朱柴
+昂浪柴扵準尼
+𠀧𠁀񠣨業爫柴奇𠀧
+𠰌 之拱񣇼冲茄
+内經㐌産外科添牟
+畧䀡尋世爫頭
+𡢐䀡医斈次求東医
+𡄎冲銀漢精溦
+拱񠒻綱目收夷青東
+𡄎冲集驗良方
+拱񠒻御製𣥱塘回生
+味之産達君臣
+茦它炮製𨑮分𤑟𤉜
+脉辰讀賦矑山
+達𢬣𠓨病別塘死生
+六君四物湯名
+十全八味産仃内傷
+吏通八陣奇方
+内傷外感投湯五柴
+童浪柴寔固才
+嗔柴䀡脉朱排茦之湯
+昂浪六部調散
+部񣡾边左脉昂浽紅
+拠冲册畧麻通
+𠇮門相火㐌衝𨕭頭
+三焦積热㐌𥹰
+悶朱降火沛投資隂
+黃連黃栢黃苓
+加𠓨朱倍热心買平
+外辰朱點萬灵
+冲辰朱㕵还情買衝
+呵𢭂𠄩月泊𣳔
+補添味茦低防投湯
+񠟝戈爫福朱払
+񠆒埃隊局隊𡊨之埃
+小童卞想固才
+倍鐄񠙚񣆲𥙩潙񠀕𢭂
+𨑮㝵񠟝叭𡮇񠆒
+添𤴬冲胣如炮如𢬗
+童浪𠓨妬柴𥋳
+病牢񠟝叭麻隊泊添
+昂浪𦣰𧡊欺店
+祖師覔保𠬠恬占包
+鬼神𠊚扵𨑗高
+𠲖欺塘詫理񠆒別񠶀
+小童𤽗呵戈求
+拱翁柴𧴤扵頭西
+小童𦖑呐𠫾連
+﨤翁柴𧴤達钱䀡𥋳
+𧴤浪渚邒牢񠌲
+㨿牢𢧚浽達𥋳񠣛尼
+些低񠟝沛各柴
+𧴤爲𧴤曰呐之񠟝𠰃
+温潤經易𠇍𢆥
+𦒹𨑮𦊚卦𠀧𤾓餘爻
+黃金野鶴册高
+六壬六甲𡊲񠆒񠟝咍
+干支調扵冲𢬣
+㐌通天地吏咍񠡡𠁀
+現钱貫𠬠𦊚𨑮
+𣛣蔞񣕇 𨢇朱鮮𢚸誠
+達𨑗𠳿貝神灵
+感𠸜歳𧘇路程莫之
+哙񠒽𠸜戸񠒻之
+朱柴達卦𠬠欺買詳
+童浪𠊚扵東方
+񠒽𠫾奔拌񣐌塘񠟝安
+固茄戸陸񠒻払
+歲𣃣𠄩糁群塘踈񢿬
+扑浪丁卯𢆥񣐯
+䝨之甲子㝵𣈙񠟝安
+𠇮金吏扵宮乾
+歲尼񠒻歲油廊𨑗𠁀
+固񠶀奔半賖𧵆
+牢𤽗窖劎忍𢈱嘹些
+扲钱招𠖈䀡戈
+𠬠交𠄩册麻𠀧爻重
+荘成񠒽卦六衝
+𧡊爻父母克񠡱子孫
+化񠒽爫卦遊𩲉
+吏添世動克屯細官
+㨿 冲卦意麻盘
+歲尼買𠹾母䘮扵𠇮
+吹𢧚芒病声灵
+爲烝麻鬼路程叱千
+悶朱病意邒安
+沛尋柴法渚專朱񠊉
+童浪法扵񠢢低
+扑浪拱扵准尼𨀈戈
+法咍㗂曳吨賖
+𠸜񠒻道士扵茶青村
+小童本񠟝別坤
+𠫾𦖑𢈱呐吏奔墫尋
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+士浪𥙩扵񠶀尋
+咍񠒻㐌莫𥙩恬之低
+童浪𦖑呐吨柴
+除邪掩鬼符柴叱咍
+士浪印㐌高𢬣
+吏添符注𠸗񣐯埃皮
+戈滝񠵢𧡊摄𡆫
+𠓨棱𤜯𧡊調跪𥛉迻
+法咍爫񣊑爫湄
+差𪀄遣猿𠲝𩢬物񢩘
+法咍念咒𠬠句
+總收񠙍物𠓨瓢壼灵
+法咍洒豆成兵
+变形爫相破城阎王
+法咍𠫾道火場
+𡎢劎𠫾教񠙚塘天寬
+固𠀧月泊𢭂郎
+邒柴韯所立𡊨渚專
+童浪碎㐌񠡛欧
+空茄渚別𠓨񠢢悲除
+񣐌塘𠳝語逸徐
+泊仃𠄩月防除卢筭
+專渚病意邒安
+耒辰碎仕𢭂郎朱柴
+士浪𧗱𥙩泊低
+待朱筭料񠊛排𡊨񠒽
+童浪碎㐌卢賖
+卢爲𠊚病扵茄空安
+泊񣐯碎沛迻郎
+吀柴論法卢筭񠣛񠆒
+士浪固苦之牢
+𤽗𦣰些渚符𢭂𧗱耒
+童浪碎本䋲兮
+𤴬之細浽筭皮渚專
+士浪些沛用權
+病南渚北麻痊買才
+小童𦖑律𠓨𦖻
+𢚸𢜠倍𡲤𦣰𨱽吁專
+士浪谷匕呼連
+𨑮翁盘古坐前證明
+𨑮翁大圣񠡢天
+共武后調連細低
+𨑮翁元帥征西
+共妑漂母森𡆫𠬠欺
+𨑮翁佛祖它弥
+共妑故喜調𡆫𠄩房
+𨑮妑公主五竜
+平蛮五虎会同安񠔪
+吏𨑮千將千兵
+𨑮位三府洞廷赤鱗
+𨒒它泣歇鬼神
+񠟅饒񣘉准下塵𠫾制
+朱𤽗𠀧道符𡗶
+㕵𠓨跬孟如𢈱񠟝差
+小童𨻫仍𧼋𢙇
+領符阻吏筭排茦湯
+𠓨茄疎貝趙昂
+法符㐌𨇜柴筭理񠆒
+昂浪冲񣆲群包
+𤽗𠓨񠙚񣆲麻𢭂朱柴
+童浪碎决𢈱尼
+病箕油呵𠇮尼半𠫾
+趙昂別񠟝群之
+劎𢈱到啅吹𠫾塊忘
+扵低廊渃苦𢚸
+𠲖欺湄񣞶埃紅拖𩂏
+童浪冲񣆲咏潙
+罷信𢧚莫罷𦖑𢧚啉
+買卢併歇𠬠𤾓
+𠇮蟡枯蝎𦛌蚕㭳敦
+傷台钱𠅍疾芒
+巴爲坦客鄕村񠣛尼
+傕匕直強塊低
+碎嗔勸教餒񠊉񠡱饒
+云仙之掣浽愁
+小童𢴿𢩮񣐯橋埋滝
+當欺湄𩙌竜冬
+𠊚盆吏﨤景盆添傷
+掣包咹雪𦣰霜
+幔𡗶詔坦塘長劳刀
+油朱才智叱高
+﨤干危𣷷別牢邒常
+嘵嗷𦍛客他鄕
+埃匕訴別空傷包徐
+仙浪𠫾㐌吃𠽐
+尋尼溪𣷮培坡𢪀蹎
+童浪𡮇汝塊棱
+尋尼舘舍仕仃𢪀蹎
+
+𡽫西𣃣格𩈘𡗶
+伵柴񡄀𢩮細尼大堤
+徒詩𠬠屡𦋦𧗱
+郑歆䀡𧡊吏掑哙深
+񠢠𧗱񣐯㐌𠄩𢆥
+故牢莫病群𦣰扵底
+仙浪碎㐌񠟝埋
+񠟝台񠏊伴科尼񠣛񠆒
+歆浪子񠏑杜高
+碎񠡱裴儉調𠓨񠵰人
+𠬠碎𧗱畧省親
+񠏑񠡱裴儉群吝𠫾𥹰
+当欺患难﨤饒
+𠊚苓𦬑補𠊚𤴬牢仃
+自低𧗱旦東城
+𠬠𠇮病重步行牢衝
+吝囬細准江中
+尋船些仕論盘񠡱饒
+仙浪情畧񠓃𡢐
+﨤饒𧯶易補饒畨尼
+歆浪񠢠暫𡎢底
+小童細畧尼񠡱貝些
+𠓨棱𥙩茦外科
+防欺滝𣷷風波不期
+小童倍𡲤𦋦𠫾
+悶朱𢧚役詫夷劳刀
+郑歆扵胣劎刀
+扒𤽗童子񣡎𠓨冲核
+畧朱𤜯𤞻咹眉
+害仙𡢐用謀尼買衝
+云仙仍[?] 待񣟘
+郑歆𧗱呐小童扱咹
+云仙嘆哭我凌
+固񠶀坦呂𡗶崩声灵
+閉𥹰坦客流令
+𠬠柴𠬠伵路程餒饒
+񣐯它𠄩我格饒
+群埃㨢畧拖𡢐朱𨉓
+歆浪񠢠渚񣀿情
+碎嗔迻細東城辰傕
+云仙之掣񠓡洡
+񣚇它蹺𩙌𧼋吹𠬠皮
+小童被񣂭坤𧗱
+哭񠒻仍𧡊𦊚皮棱荒
+分𠇮群𠅍񠟝嘆
+傷台户六𣷮鐄巴爲
+掣包仍浽逸除
+波滝񠆒別培坡񠆒咍
+云仙魂固灵𤍌
+񠟅碎蹺貝拖𢬣񠗋񠡱
+嘵耒淚𡮈𣳔匕
+店𣅘𡎢預桧松𥄭涓
+山君踦吏𠬠边
+哏񡄁񠙚񣂭卞迻𦋦塘
+小童式曳𢠩芒
+䀡戈𧡊坦𠓑𤉜買咍
+姅𢜠姅吏𢜝台
+徒 𦋦准񣅐尋柴云仙
+𩈘𡗶𣃣絡𣛠軒
+𠊚奔几半𢄂畨闰闲
+童浪妑舘𡧲塘
+񠊛戈固𧡊𠊚䘮庒񠒻
+舘浪傕㐌𠚢魔
+欺埋廊𡌽踣它墫𠫾
+童浪別注񠆒𦋦
+舘浪𠫾塊鄕村𧡊𠳒
+𢬣捞渃񣀟񣟘澄
+𠫾𦖑㗂呐頭棱劳嗃
+小童倍𡲤钱𠓨
+麻民調哙񡄂񠆒細低
+童浪碎細尋柴
+񠟝咍𠊚񠢾馬尼񠒻埃
+民浪𧡊几昆𤳆
+扵񠶁񠟝別洛淶細低
+𢬣蹎𩈘𪖫卒咍
+𤴬之𢧚浽渃尼呵傷
+小童񠟝及哙㗍
+𦣰陵边馬哭嘆徘徊
+񠏊民䀡𧡊傷喂
+呌饒博񣉴調𨆢𧗱茄
+小童䀡𧡊㤕車
+𩂏僚𡨺馬𢚸些論񠓃
+𠬠𠇮扵坦大提
+񠊚𠫾勸教最𧗱掛񠞤
+歇𢚸者𦬑襖𩚵
+𤯩卢报補群𦹳名
+
+次尼細𠬠云仙
+𠄼更񠡊預幔船咀嘆
+巾𣓿汔淚渚񠌐
+𢪀傷分伵莫񠝦欺空
+冷丁船𡨌渡東
+感傷𠄩𡦂[辜]蓬菫 𠽐
+店𣅘吝理如詞
+𨒖昂星木𤻻𢠩霜񣊿
+郑歆欺𧘇𠚢𢬣
+云仙被婍堆񢼁𠖈潙
+郑歆𠬠㗂呌𡗶
+朱𠊛式曳𥙩𢈱配波
+冲船埃乃調𦋦
+調傷户六㤕車冲𢚸
+云仙𠇮𠖈𡧲𣳔
+蛟神𢴿𠓨冲滝񠊉拖
+皮埋𡗶㐌𤎜㝵
+翁蕉䀡𧡊𢵼񢼁𨑗坡
+遣昆𡆫񠌿𠬠徐
+翁爐䏾胣妑񣠦𩈘眉
+云仙披𤋾񠗋𢬣
+𠻨𠽐𩲉魄如醝買耒
+語񠒻𠇮沛渃㵢
+咍񠶀群唉邒񠡊陽間
+魚翁欺𧘇哙㗍
+云仙䜹訴每塘𧵆賖
+魚翁𤽗扵񠡱些
+񠊚㝵𤋾供𠬠茄朱盃
+仙浪翁𥙩之餒
+碎񣐯񠟝恪菓味𨑗核
+埋麻㵢浽細低
+𥙩之报答𠇮老猪匕
+魚浪𢚸老񠟝𢠩
+篤񠮚役沛񠆒除呂恩
+老洳浡渃拱欣
+仍句名利񠟝񠌣𢚸低
+𥮉𨱽卷興盃𡆫
+店箕興𩙌最尼制𦝄
+㝵匕通且爫咹
+欺辰紂䋥欺𢬥鈎淫
+僥嗷񣐯𣷷埋潭
+𠬠瓢𡗶坦盃񠢀埃咍
+經綸㐌産冲𢬣
+語迎冲渃盃醝冲𡗶
+船难𠬠隻扵𠁀
+沁湄沚𩙌𡨌񠁎寒江
+仙浪汝細寒江
+武公茄扵𧵆塘低庒
+魚浪户武扵𧵆
+塊𠀧曲咏辰吝細尼
+仙浪𠸗固呵前
+𡢽爺包𦬑対移񠟝傷
+𡟱񣗏񠒻񠓃糟糠
+之朋細妬尋方改𠇮
+林𢆥悶論恩情
+﨤欺患难牢仃補饒
+汝句救死恩溇
+吀迻細妬畧𡢐朱𧷺
+魚浪񠮚分񠄘昆
+恪񠆒𥿥𥿗麻񣈦𠓨針
+𠲖𢒎麻痗𦑃𪀄
+巴爲景񣅐坤尋核𠸗
+𠲖欺踸𨀈細猪
+渚信滝񣅐𣷷𠸗麻啉
+񠋱埃扵特好心
+񣞶亨𢩾笠湄淫𢩾𥯒
+񠋱埃咍𢪀役𠁀
+涓尼危苦𢖵尼郎𢀭
+老𧈧𣦆役奔鈎
+𡄎冲役渃恪񠶀役茄
+
+云仙畧㐌約麻
+魚翁𡢐沛㳻潙迻朗
+𢩮仙𠓨准前堂
+武公䀡𧡊𢚸強虎𤽗
+񠟝戈𢜝世间唭
+񠙚𢈱亘強嘲𠊚㝵𠸗
+鱼翁㐌固功迻
+𧗱𡢐些沛卢𩢬𡊰恩
+鱼浪碎񠟝𥉩恩
+朱𧷺仁񠓃辰欣泊鐄
+𢖵𠸗冲𡶀񠔜山
+固翁鱼父迻払五員
+旦𡢐亭長艤船
+迻翁項羽於沔烏江
+𠸗群񠋱几莫񠝦
+况񣐯包𦬑垃塘姻緣
+鱼浪辞謝𠖈船
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+武公䀡𧡊𢚸煩悶台
+雲仙𤽗唉񠡊低
+朱些阻吏𡢐尼料񠟞
+公浪媒唉瓊荘
+共񠒻愛女彩鵉世񠆒
+默悲񠟞料񠮚牢
+本空押𡞕理񠆒押昆
+鵉浪𨃴񣇨如񣟸
+𠸗񣐯埃𦬑񠟅墫񠢾𡎛
+埃朱蓮𣑁𠬠盆
+埃朱𣔥楔𤯭共榴梨
+他空律𠹾𠬠皮
+𧯶񠟅𨉓玉預㘛武夫
+荘浪官品名儒
+壻񠶀固壻𥊖瞙世尼
+𦖻𦖑𠊛呐会尼
+固王子񠏑杜񠊉首科
+些油悶結𡢽爺
+户王户武𠬠茄買𠰮
+公浪悶論񠡡𨉓
+排񠟞𠬠斫弋情朱衝
+荘浪𦖑𡶀倉松
+固𡎟深匕莂蓬坤𦋦
+東城𠦳淡群賖
+񠟅払捕妬埃麻別񠶀
+񠠟核𦝄㐌拮頭
+雲仙񠡊畧茄求咀嘆
+武公𦋦畧誘払
+𠖈船朱𥙩迻郎東城
+𦋦𠫾皮𣅶散更
+𢩮𠓨𧯄񠀎補仃雲仙
+補耒練匕𨀈連
+𠖈核𢴿桂措㐌賖
+仙浪各注迻些
+功恩吀旦圭茄仕咍
+𢭄𢚸篤論討𣦍
+𠬠畨朱塊𠦳㝵񠟝涓
+咏𦖻㗂呐𠄩边
+冲𡎟沁最𥒥񡄃質重
+雲仙欺𧘇咳䧺
+𢪀𦋦買別武公害𨉓
+𠶗唭昆造詐貞
+𡦂緣到啅𡦂情対𢭂
+計𦋦灾񠝦掣包
+買𨕭塊𣷷吏𠓨冲𧯄
+𦀊愁埃窖同王
+另尼䋥兎﨤塘𣷭橷
+冲𧯄畧乙𡢐囂
+悶𦋦朱塊埃𢴿些𠫾
+寃家埃窖畧排
+喂傕身体群夷麻񠟞
+㐌停賖𡎝人間
+預𠇮𠓨准石盘𦣰孤
+店𣅘𦰟𩙌𠺙񠌸
+霜𢒎洛達𦣰孤冷񣑻
+五更𠹾𣳔匕匕
+如𠀧风茦拖𢚸歆枚
+𨒣神䀡𧡊傷𢙇
+察冲𠇮妸固排符天
+買咍事六雲仙
+共饒𢴿𢩮調連阻𦋦
+塊𧯄𠬠淡㐌賖
+細尼大鹿𡗶它𤑍東
+遊神阻吏山中
+雲仙群唉聀燶迷曼
+老樵粓񣆲産床
+񠊛枚捇鈽𠫾昂𠓨棱
+涓塘大麗񠒻澄
+𦋦𠫾皮𧡊𨁪蹎𨀈𠓨
+喂傕𤜯扒𠊛񠆒
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+𠊛񠆒𤜯扒񠟅𠓨底低
+吁𩲉吁魄老尼
+迻猪𡮇姅扽核𧵆耒
+雲仙𠬠聀𣃣耒
+侈𦖑㗂呐亘𡎢𨱽呌
+老樵𦖑㗂埃呌
+真𨃝񠟝恪如𨅹𨖲核
+𣃣𨁏𣃣𨀺𣃣񣔎
+畨尼莫沛禍魔害񣃹
+仙浪碎本𠊚些
+爲蒸莫񠝦買𦋦世尼
+語𥉩量𢌌高苔
+救碎𠬠𣅶恩񠡢再生
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+老樵欺意歇驚
+吏𧵆連哙事情買咍
+郑𢚸傷細𠊚𣦍
+尼又迻老𢩮𢬣𧗱茄
+仙浪𩛜㐌㤕車
+񣐯它𠯿𣇊庄和味之
+吏添񠃢列四支
+悶𠫾蹺妬麻𠫾坤移
+老樵底仰𥶄𥯒
+嗎𦋦粓񣆲𨑮勸雲仙
+冲𨉓咹㕵㐌安
+老𦋦飭孟񡄄仙𧗱茄
+
+塊棱𦋦細頭塘
+埋񠶀侈﨤𠬠払漢明
+老樵栗達奔呈
+漢明蹺哙事情𠬠欺
+雲仙𦖑㗂故知
+姅𢜠姅𢜝姅衣分𨉓
+明浪񣐯哙人兄
+㨿牢𢧚浽身形世尼
+仙浪庄掣呐之
+身尼񠆒固恪之𣘃㵢
+泠汀񣊘摺㳥洡
+񠊉滝枚𣷷񠋱囬񠢑񠝦
+明浪低苦哙㗍
+𠓨厨些仕論盘񠡱饒
+樵浪庄呵呐𥹰
+𠓨棱扽桧半񠊉𢄂番
+漢明蹺哙𥛉連
+恩翁救鄧 雲仙姅񡄉
+尼𠄩月泊冲𨉓
+碎吀报答񠽋情朱翁
+樵浪些本庄用
+𠬠𨉓嗷喭𧀒松𣋚枚
+沁𢚸庄悶𧵑埃
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+祿𣘃梗博𠄩񠓿񠢡泥
+伴𤿤񠡱貝鹿麋
+𣌋𠫾猿逴最𧗱兎迻
+默油𩛷𩛜𩛷𩛂
+埃垠隊𦬑埃𡐚扒搜
+冲𨉓領񠡡公侯
+𣋚枚𡽫嶺默油盃醝
+雲仙𦖑別𠊛𣦍
+𠳨𠽄𠸜户防𣈗𡊰恩
+老樵阻吏林山
+仙明𠄩𡥚調𧗱庵𩄲
+仙浪㐌﨤科尼
+故牢玉友於低񠮚夷
+明浪𠸗篤𠖈詩
+﨤饒庙宇調𠫾𠬠吝
+英時回貫省親
+㛪芒劄册畧吝𦋦京
+𠫾𣃣細郡鵉灵
+﨤昆知府鄧生񠒻払
+𢀭郎涓退荒堂
+﨤昆𡛔卒񠮚昂庄爲
+碎卞浽陣𠬠欺
+勿払𠖈妬𢯏𠫾𠬠𨃝
+𨉓񠮚𨉓底埃𢗼
+执𢬣𠹾񣡎納朱縣堂
+𣃣苔𦋦郡朔方
+碎卞破獄尋塘𧗱低
+𣃣埋吏﨤厨尼
+埋名隱跡闭迡𤍇𢭗
+雲仙𦖑呐郑傷
+調排各񠡡񠢑񠝦冲𨉓
+漢明𦖑呐動情
+񣀟沙紇淚如瓶渃迎
+仙浪𢖵桧松天
+索高歲𡘯𠹾煩劳刀
+𥉩昆如񠢙𥉩񢷍
+𨉓尼𧯶易方񠆒別񠶀
+𠬠彙巾񣀇𩂏頭
+𠀧𢆥渚論𠬠勾生誠
+顕荣渚𧡊顕荣
+小童畧㐌爲𨉓托寃
+想𦋦如割𦛌肝
+想包饒吏渚滇隊吝
+明浪𠊚於冲񠣠
+固欺富貴固吝񠢑񠝦
+𥰊高鐄別歲鐄
+﨤欺񠌿񣇨牟強添稽
+悲除英渚倍𧗱
+於低𢭗𤍇񠟞皮茦湯
+包除歇𣅶灾񠝦
+񠟅饒些仕立塘功名
+甘來否񠠭吏亨
+𨅸頭士子共荣𠇍𠁀
+𢧚庄固坦固𡗶
+𦋦𢬣康濟役𠁀共衝
+雲仙欺意安𢚸
+於尼奄寺伴񠡱漢明
+
+武公𥙩񠡡詐貞
+𢩮情户六結情户王
+計自𡎟瀋害払
+񠆱鵉仃胣𢚸強添盃
+㝵匕荘点粉𥅦
+防欺﨤񠥑𨅸𡎢朱吹
+丿񠶀子񠏑𣃣𧗱
+𠓨茄户武探皮雲仙
+公浪汝浽雲仙
+奴㐌臨病黄泉賖制
+傷払分泊於𠁀
+共爲月老車𦀊𥿗紅
+𦖑戈子񠏑動𢚸
+𠄩行渃񣀟𣳔匕如湄
+嘆浪񠊉汝灵𠸗
+񠓃它結񠓃情渚訴情
+𡗶牢𦬑害𠊚苓
+榜鐄渚占眉𣛟㐌񠎨
+共㛪渚特񠉳𧷺
+𠊚苓辰𠅍些群爫之
+冲𠁀񠋱幅己知
+񠋱荘同道񠋱񠀩同心
+公浪些共𢢇񠢀
+𢢇緣昆𥘷瑟琴񠈜揚
+崔匕妬渚咀嘆
+低它併特𠬠塘叱咍
+細低辰於吏低
+񠡱𡥵𡛔老森𡆫室家
+防欺񠊛最𠓨𦋦
+𧡊王子񠏑共񠒻雲仙
+񠏑浪񠒻񠓃筆𡥵
+英㛪畧㐌結願񠡱饒
+𡞕仙񠒻񠏑姉妯
+姉妯㛪伴固񠶀𥐧饒
+񠟝咍𠊚񠅋񠀋之
+呐𦋦仍傳異奇苦𦖑
+咍񠒻񠅋𠺙渃񠡢
+𡟱𤽗子紏迻𧗱桓公
+咍񠒻斈𠺙唐宮
+𡟱𤽗剿刺制共世民
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+武公񠙮𪖫暢珍
+𠰘猪如𧍉咹啉沛񣁂
+񠆱鵉冲帳𦋦񠡊
+𠲶嘲柴񠁳新魁買𧗱
+妾㐌񠟜論𠳒誓
+呂皮拖笈呂皮能巾
+惜台𢚸𤟛康匕
+𦀼簾除待񠠟𦝄闭迡
+񠟝應辰拱爫虧
+𦬑񠟅㗂呐爫𡆫񠟝堅
+񠏑浪埃𨔍奉仙
+防筭񠟅𠺙彫船嘹𤽗
+𡏢񣗏𦰟𦹵群鮮
+𢚸񠆒𢚸𦬑񠟅𠳒月花
+𧘇䀡丕拱𠊚些
+推𩑛禽獸񠆒񠒻恪之
+雲仙英唉故知
+𣷮鐄固別役尼朱些
+𢬣捞渃񣀟阻𦋦
+𧗱茄懺所尋戈京城
+武公虎𢢆冲𨉓
+𠄼𣈜𦣰病失情托寃
+񠆱鵉共媒瓊荘
+媄昆凍񠙑底䘮冲茄
+</poem>
+|
+<poem>
+Truyện nàng sau hãy còn lâu,
+Truyện chàng xin {{khác|nói từ|nối thứ}} đầu chép ra<ref>''Thứ đầu'': lớp đầu, phần đầu</ref>.
+Vân Tiên từ cách Nguyệt Nga,
+{{số|290}}Giữa đường lại gặp người ra kinh kì,
+Xa xem mặt mũi đen sì,
+Mình cao {{khác|lồ lộ|sồ sộ}} dị kì rất hung.
+Nhớ câu bình thủy tương phùng<ref>''Bình thủy tương phùng'': bèo nước gặp nhau, tình cờ mà gặp</ref>,
+Anh hùng lại gặp anh hùng một khi:
+{{số|295}}"Chẳng hay danh {{khác|tính|tánh}} là chi,
+Một mình mang {{khác|cặp mà|gói ra}} đi việc gì?"
+Đáp rằng: "Ta cũng xuống thi,
+{{khác|Hán|Hớn}} Minh {{khác|tính|tánh}} tự {{khác|Thủy Chi|Ô-mi}} quê nhà".
+Vân Tiên biết lẽ {{khác|chính|chánh}} tà,
+{{số|300}}Hễ {{khác|là|người}} dị tướng ắt là tài cao.
+Chữ rằng: "Bằng hữu chi giao<ref>''Bằng hữu chi giao'': tình bạn bè</ref>,
+Tình kia đã gặp lẽ nào làm khuây?
+{{khác|Trên|Nên}} rừng há dễ một cây,
+Muốn cho có đó {{khác|có|cùng}} đây {{khác|xum vầy|luôn vần}}.
+{{số|305}}{{khác|Kia|Kìa}} nơi {{khác|miếu vũ gần đây|võ miếu hầu gần}},
+Hai ta vào đó {{khác|giang tay bèn ngồi|nghỉ chơn một hồi}}...".
+Cùng nhau bày họ tên rồi,
+{{khác|Tạ từ miếu vũ bèn|Hai chàng từ tạ đều}} lui ra đường.
+{{khác|Hán|Hớn}} Minh đi trước tựu trường,
+{{số|310}}Vân Tiên còn hãy hồi hương viếng nhà.
+Mừng rằng: "Nay thấy con ta,
+Cha già {{khác|những|hằng}} tưởng mẹ già {{khác|những|luống}} trông.
+Bấy lâu đèn sách {{khác|có|gia}} công,
+Con đà nên chữ tang bồng cùng chăng?"
+{{số|315}}Vân Tiên quỳ {{khác|gối|lạy}} thưa rằng:
+"Chẳng hơn {{khác|kẻ|người}} cổ cũng bằng người kim.
+Dám xin {{khác|phụ mẫu|cha mẹ}} an tâm,
+{{khác|Đặng|Cho}} con trả nợ {{khác|áo cơm|thanh khâm}}<ref>''Thanh khâm'': áo cổ xanh là áo của học trò thời xưa thường bận. Nợ thanh khâm, cũng như nói nợ bút nghiên</ref> cho rồi".
+{{khác|Song thân nghe|Mẹ cha thấy}} nói {{khác|lòng|thêm}} vui,
+{{số|320}}Lại lo non nước xa xôi {{khác|nghìn|ngàn}} trùng.
+Cho {{khác|đi|theo}} một {{khác|gã|đứa}} tiểu đồng,
+{{khác|Viết thư|Thư phong}} một bức dặn cùng Vân Tiên:
+"{{khác|Trước|Xưa}} đà định chữ lương duyên,
+{{khác|Con|Cùng}} quan hưu trí ở miền Hàn-giang,
+{{số|325}}Con người là Võ {{khác|Thái|Thể}} Loan,
+Tuổi vừa hai bảy<ref>''Hai bảy'': mười bốn</ref> dung nhan mặn mà.
+Chữ rằng Hồ Việt {{khác|nhất|nhứt}} gia<ref>''Hồ Việt nhứt gia'': người Hồ (phía Bắc) người Việt (phía Nam) chung một nhà</ref>,
+Con đi {{khác|tới|qua}} đó trao qua {{khác|thư|thơ}} này.
+Con dầu bước đặng thang mây,
+{{số|330}}Dưới {{khác|xin|chơn}} đã sẵn {{khác|có|một}} dây tơ hồng".
+Song thân {{khác|dặn|dạy}} bảo vừa xong,
+Vân Tiên cùng gã tiểu đồng dời {{khác|chân|chơn}}.
+{{khác|Trông chừng mấy dặm quan sơn|Ra đi tách dặm băng chừng}},
+Gió {{khác|tây|nam}} rày đã đưa xuân {{khác|sang|qua}} hè.
+{{số|335}}{{khác|Buồn|Lại}} xem dặm liễu đường hòe,
+Tin ong ngơ {{khác|ngẩn|ngáo}} tiếng ve vang dầy.
+{{khác|Buồn|Vui}} xem nước nọ non {{khác|này|nầy}},
+Nước xao sóng dợn non vầy đá cao.
+{{khác|Trải qua mấy mặt|Màn trời gấm trải}} biết {{khác|nào|bao}},
+{{số|340}}Trên {{khác|cành|nhành}} chim nói {{khác|xuống|dưới}} ao cá cười.
+{{khác|Trải qua đồi rậm cảnh|Quận thành nhắm kiểng coi}} người,
+{{khác|Cảnh|Kiểng}} xinh như vẽ người tươi như {{khác|giồi|dồi}}<ref>''Dồi'': trau dồi son phấn</ref>.
+Hàn-giang phút đã tới {{khác|rồi|nơi}},
+Vân Tiên {{khác|tạm trú|ra mắt}} một hồi {{khác|trao thư|trình thơ}}.
+{{số|345}}Võ công {{khác|xem thấy tin thư|lấy đọc bấy giờ}},
+Mừng duyên cầm sắt<ref>''Duyên cầm sắt'': duyên vợ chồng hòa thuận êm ấm (như tiếng đàn sắt, đàn cầm hòa nhau)</ref> mối tơ đặng liền.
+{{khác|Xem qua|Liếc coi}} tướng mạo Vân Tiên,
+Khá khen họ Lục phước hiền {{khác|sinh|sanh}} con.
+Mày tằm mắt phụng môi son,
+{{số|350}}Mười phân cốt cách vuông tròn mười phân.
+Những e kẻ Tấn người Tần<ref>Kẻ ở nước Tấn (phía Đông) người ở nước Tần (phía Tây), chỉ sự xa cách mỗi người một ngả</ref>,
+Nào hay chữ {{khác|rể|ngẫu}} đặng {{khác|liền|gần}} chữ giai<ref>Tức giai ngẫu (một đôi tốt đẹp), chỉ vợ chồng tốt đôi</ref>.
+{{khác|Nhắm|Xem}} đà đẹp {{khác|dạ|đẽ}} hòa hai,
+Này dâu nam giản nọ trai đông sàng<ref>''Dâu nam giản'': người con dâu trung hậu, đảm đang, lấy ý từ [[w:Kinh Thi|Kinh Thi]]: ''"Hái rau tần từ bờ suối phía Nam"'', là thơ khen người vợ trẻ đảm đang lo việc nội trợ. ''Trai đông sàng'': chỉ chàng rể tốt</ref>.
+{{số|355}}Công rằng: "{{khác|Nay nghĩa|Ngãi tế}}<ref>''Ngãi tế'': con rể</ref> {{khác|rể sang|mới sang}},
+Muốn lo việc nước {{khác|phải|hãy}} toan việc nhà".
+Tiên rằng: "Nhờ lượng nhạc gia,
+Đại khoa {{khác|xin kịp|dầu đặng}} tiểu khoa<ref>''Đại khoa'': là thi đỗ. ''Tiểu khoa'': là cưới vợ</ref> lo gì".
+Công rằng: "Con dốc xuống thi,
+{{số|360}}Sao không kết bạn mà đi {{khác|vào|tựu}} trường?
+Gần đây có một họ Vương,
+Tên là Tử Trực văn chương tót đời<ref>''Tót đời'': hơn đời, hơn hết mọi người</ref>.
+Cha {{khác|rằng|đà}} sai {{khác|kẻ|trẻ}} qua mời,
+{{khác|Cho|Đặng}} con cùng gã thử chơi một bài.
+{{số|365}}Thấp cao {{khác|mới biết sở|cao thấp biết}} tài,
+Vầy sau {{khác|khách trúc bạn|trước bạn cùng}} mai mới {{khác|màu|mầu}}<ref>''Trước'': là trúc. Đây ý nói hai người kết bạn thân với nhau là rất tốt, như trúc, mai</ref>".
+{{khác|Đi|Xảy}} đâu Tử Trực tới hầu,
+Võ Công sẵn đặt một bầu rượu ngon.
+Công rằng: "{{khác|Đủ mặt|Nầy bớ}} hai con!
+{{số|370}}Thơ hay làm {{khác|xuống|đặng}} rượu ngon thưởng liền.
+Muốn cho Trực sánh cùng Tiên,
+Lấy câu ''bình thủy hữu duyên''<ref>''Bình thủy hữu duyên'': bèo nước có duyên</ref> {{khác|vì|làm}} đề".
+Song {{khác|li đôi|song hai}} gã giao kề<ref>''Giao kề'': sánh ngồi gần kề bên nhau</ref>,
+Lục Vương hai họ đua nghề một khi.
+{{số|375}}Cho hay kì lại gặp kì<ref>''Kì'': chỉ người tài giỏi khác thường</ref>,
+Bạch Hàm {{khác|đó|há}} dễ kém {{khác|gì Châu Sinh|chi Như Hoành}}<ref>''Bạch Hàm'', ''Như Hoành'': hai nhân vật nổi tiếng thơ văn, tài hoa trong truyện ''Bình Sơn Lãnh Yến''</ref>.
+Công rằng: "Đơn quế {{khác|hai cành|đôi nhành}},
+Bảng vàng thẻ bạc đã đành {{khác|rạng trao|danh nêu}}.
+Như chuông chẳng đánh {{khác|sao|chẳng}} kêu,
+{{số|380}}Ngọn đèn {{khác|đặng tỏ|tỏ rõ}} trước khêu bởi mình.
+{{khác|Nay|Thiệt}} trang lương đống<ref>''Lương đống'': rường cột, chỉ người có tài đức lớn giúp nổi việc nước</ref> đã đành,
+Khá khen hai {{khác|gã|họ}} tài lành {{khác|cả|hòa}} hai".
+Trực rằng: "Tiên vốn cao tài,
+Có đâu {{khác|hồng|én}} hộc<ref>''Én hộc'': ý nói chim én không sánh được với chim hộc (Trực nói nhún)</ref> sánh vai một bầy.
+{{số|385}}Tình cờ mà gặp nhau đây,
+Trực {{khác|rằng|rày}} xin nhượng Tiên {{khác|rày|này}} làm anh.
+Nay đà {{khác|kết|nên}} nghĩa đệ huynh,
+Xin về mai sẽ thượng trình<ref>''Thượng trình'': lên đường</ref> cùng nhau".
+{{khác|Đi nghe trống đã điểm|Phút xem trăng đã đứng}} đầu,
+{{số|390}}Vân Tiên vào chốn {{khác|thư|thơ}} lầu nghỉ an.
+Võ công trở lại hậu {{khác|đường|đàng}},
+Đêm khuya dạy dỗ {{khác|Thái|Thể}} Loan mọi lời:
+"{{khác|Sớm|Ngày}} mai vừa rạng {{khác|chân|chơn}} trời,
+{{khác|Thái Loan|Tiểu nhi}} trang điểm ra nơi lê đình<ref>''Tiểu nhi'': con trẻ, tiếng cha mẹ gọi con. ''Lê đình'': sân có trồng lê</ref>.
+{{số|395}}Gọi là chút nghĩa tống tình<ref>''Tống tình'': tiễn nhau trong tình cảm</ref>,
+Phòng sau cho khỏi bất bình {{khác|lòng|cùng}} nhau".
+Bóng trăng vừa {{khác|cách cành|lộ nhành}} dâu,
+Vân Tiên vào tạ {{khác|ngõ âu|giây lâu}} xuất hành.
+{{khác|Dời chân|Ra đi}} vừa thuở bình minh,
+{{số|400}}Thể Loan đứng trước {{khác|sân|lê}} đình {{khác|khâm|liễm}} dung<ref>''Liễm dung'': nghiêm chỉnh dáng điệu để tỏ ý tôn trọng</ref>.
+Thưa rằng: "Quân tử phó {{khác|kinh|công}}<ref>''Phó công'': đi thi lập công danh</ref>,
+{{khác|Thoát thân liễu yếu|Xin thương bồ liễu}} chữ {{khác|tình ngày xưa|tùng ngây thơ}}.
+Tấm lòng {{khác|thảm thiết như|thương gió nhớ}} mưa<ref>Nôn nao không yên, như mưa, như gió luôn xao động</ref>,
+Đường xa ngàn dặm xin đưa một lời:
+{{số|405}}Ngày nay thánh chúa trị đời,
+Nguyền cho linh phụng gặp nơi ngô đồng<ref>Chim phượng thiêng đậu đúng cây ngô đồng, ví người hiền tài được ở vị trí xứng đáng</ref>.
+Quản bao chút phận má hồng,
+{{khác|Tháng chầy khôn xiết ngày|Phòng khuya vò võ đợi}} trông {{khác|khó|khôn}} lường.
+Chàng dầu {{khác|gặp lúc hiển vinh|cung quế xuyên dương}}<ref>''Cung quế xuyên dương'': ví việc thi đỗ, công thành danh đạt</ref>,
+{{số|410}}Thiếp xin {{khác|nhớ|hai}} chữ {{khác|tao khang|tào khương}}<ref>''Tào khương'': tấm cám, vợ chồng lấy nhau từ lúc còn nghèo hèn</ref> cho {{khác|đành|bằng}}.
+Xin đừng tham đó bỏ đăng<ref>Nói lòng dạ đổi thay, tham mới bỏ cũ. Đó và đăng là hai dụng cụ đan bằng tre để bắt cá</ref>,
+Chơi lê quên lựu chơi trăng quên đèn".
+Tiên rằng: "Như lửa mới nhen,
+Dễ trong một bếp mà chen {{khác|hai|mấy}} lò.
+{{số|415}}May duyên rủi nợ {{khác|chưa|dễ}} phô<ref>May thì gặp duyên, rủi thì gặp nợ, lẽ đó bày ra rành rành</ref>,
+{{khác|Ai xin cho nhớ chuyện|Chớ nghi Ngô Khởi hãy}} lo Mãi Thần<ref>Để được làm quan to, [[w:Ngô Khởi|Ngô Khởi]] đã giết vợ. Chu Mãi Thần vì nghèo nên vợ bỏ đi lấy chồng khác. Sau Mãi Thần làm đến chức thái thú</ref>".
+{{khác 2|Loan rằng: "Sử mã kinh lân,
+Có câu chính tiết có vần chỉnh cung,
+Trăm năm lòng chẳng sai lòng.
+Lánh buồn Trang tử trực phòng Vương Ngưng".|Bản Quốc ngữ của Nguyễn Thạch Giang không có 4 câu này}}.
+Thể Loan vội vã lui {{khác|chân|chơn}},
+Vân Tiên {{khác|cất gánh|từ biệt}} trông chừng Trường-an.
+
+Xa xa vừa {{khác|một|mấy}} dặm {{khác|đường|đàng}},
+{{số|420}}Gặp Vương Tử Trực {{khác|băng nghìn|vầy đoàn}} đều đi.
+Trải qua thủy tú sơn kì<ref>Sông đẹp núi lạ, nói cảnh đẹp</ref>,
+{{khác|Núi cao|Phỉ lòng}} cá nhảy gặp {{khác|kì chim|thì rồng}} bay<ref>Gặp thời, thỏa lòng đua sức đua tài</ref>.
+Người hay lại gặp {{khác|cảnh|kiểng}} hay,
+Khác nào tiên tử {{khác|gặp ngày|chơi rày}} Bồng-lai.
+{{số|425}}Cùng nhau tả chút tình hoài<ref>''Tình hoài'': tâm tình cảm xúc ở trong lòng</ref>,
+Năm ba chén rượu một vài câu thơ.
+{{khác 2|''Công danh ai chẳng ước mơ,
+''Ba tầng cửa Võ<ref>''Cửa Võ'': mỏm núi đá hình cái cửa có sóng dữ, tục truyền hàng năm vào tiết tháng ba, cá chép khắp nơi kéo về vượt Vũ môn, con nào nhảy qua được thì hóa rồng. Nhân đó, cửa Vũ chỉ trường thi, và thi đỗ gọi là vượt qua Vũ môn</ref> một giờ nhảy qua.
+''Cùng nhau bàn bạc gần xa,
+{{số|430}}''Chữ tài chữ mạng xưa hòa ghét nhau''|Bản Nôm 1916 không có 4 câu này}}.
+Trực rằng: "{{khác|Muốn chút lâu dài|Rồng xuống vực sâu}},
+Mặc dầu {{khác|vàng thắm|giỡn sóng}} mặc dầu chơi mây<ref>Trực nói phen này mặc sức vẫy vùng</ref>".
+Tiên rằng: "Hồng hộc {{khác|cao|đều}} bay,
+E khi {{khác|mà mỏi|mỏi cánh}} lạc bầy về {{khác|đâu|sau}}<ref>Vân Tiên e ngại lần này không theo kịp chúng bạn</ref>".
+{{số|435}}Mảng còn {{khác|bàn bạc cùng|trò chuyện với}} nhau,
+Trông chừng kinh địa<ref>''Kinh địa'': đất kinh đô</ref> đã hầu tới nơi.
+Chênh chênh vừa xế {{khác|tây|mặt}} trời,
+Hai người tìm quán nghỉ ngơi đợi kì.
+Phút đâu gặp bạn cố tri,
+{{số|440}}Đều bày tên họ một khi mới tường.
+Một người ở {{khác|phủ|quận}} Phan-{{khác|chương|dương}},
+Tên Hâm họ Trịnh tầm thường nghề văn.
+Một người ở phủ Dương-xuân,
+Họ Bùi tên Kiệm tác chừng<ref>''Tác chừng'': tuổi tác chừng vào khoảng</ref> đôi mươi.
+{{số|445}}Hai người lại gặp hai người,
+Đều vào một quán vui cười {{khác|ngửa|ngả}} nghiêng.
+Kiệm rằng: "Nghe tiếng anh Tiên,
+Nay đã {{khác|gặp đặng|thấy mặt}} phỉ nguyền ước ao".
+Hâm rằng: "Chưa biết thấp cao,
+{{số|450}}Làm thơ mới {{khác|rõ|biết}} bậc nào tài năng".
+Bèn kêu ông quán {{khác|dạy|nói}} rằng:
+"{{khác|Há|Khá}} toan sắm sửa {{khác|vật|đồ}} ăn cho bề<ref>''Cho bề'': cho nhiều, như nói bề bộn, bề bề</ref>".
+Quán rằng: "{{khác|Rượu thịt|Thịt cá}} ê hề,
+{{khác|Cô|Khô}} lân chả {{khác|phượng thiếu gì vật|phụng bộn bề thiếu}} đâu.
+{{số|455}}Kìa là thuốc lá {{khác|rượu dâu|ướp ngâu}}<ref>''Ướp ngâu'': ướp hoa ngâu vàng rất thơm</ref>,
+{{khác|Này vò bạch tuyết nọ|Trà ve tuyết điểm rượu}} bầu cúc {{khác|xuân|hương}}<ref>''Trà ve'': chè đựng trong chai, lọ nhỏ. ''Điểm tuyết'': lấm tấm màu tuyết, nói trà ngon ''Cúc hương'': hương hoa cúc</ref>.
+{{khác|Phòng|Để}} khi đãi khách {{khác|anh hùng|giàu sang}},
+Đãi {{khác|trang hiền hữu sánh cùng đích cung|người văn vật đãi trang anh hùng}}".
+{{khác|Bẽ|Bĩ}} bàng<ref>''Bĩ bàng'': đầy đủ, tươm tất</ref> trà rượu {{khác|vừa|đã}} xong,
+{{số|460}}Bốn người ngồi lại một {{khác|dòng|vòng}} làm thơ.
+Kiệm Hâm còn {{khác|nghĩ|hãy}} ngẩn ngơ,
+Phút {{khác|đâu|thơ}} Tiên Trực một giờ đều xong.
+Kiệm Hâm xem thấy lạ lùng,
+{{khác|Bày tường|Gẫm nghi}} Tiên Trực viết tùng cổ thi<ref>''Viết tùng cổ thi'': viết dựa dẫm theo thơ cũ có sẵn</ref>.
+{{số|475}}Chẳng hay ông quán cười chi,
+Vỗ tay {{khác|đập|xuống}} chiếu một khi cười dài.
+Tiên rằng: "Ông quán cười ai?"
+Quán rằng: "Cười kẻ bất tài {{khác|đời xưa|đồ thơ}}<ref>''Bất tài đồ thơ'': không có tài năng về sách vở, tức là nói người học tồi, sức học kém cỏi</ref>,
+Cười người Tôn Tẫn không lừa.
+{{số|470}}Trước đà thấy {{khác|mới|máy}} chẳng ngừa Bàng Quyên<ref>Tôn Tẫn là bạn học binh pháp với Bàng Quyên, sau bị Quyên hại, chặt hai chân, để ghìm tài. Thầy học Quỷ Cốc Tử đã bảo trước cho Tôn Tẫn nhưng ông không đề phòng (không lừa, không lực chọn)</ref>".
+Trực rằng: "Lời nói hữu duyên,
+Thế trong kinh sử có tuyền cùng chăng<ref>''Tuyền'': trọn đủ cả. Ý cả câu: ông có thông thuộc cả kinh sử hay không?</ref>?"
+Quán rằng: "Kinh sử đã từng,
+{{khác|Xem|Coi}} rồi lại khiến lòng hằng xót xa.
+{{số|475}}Hỏi {{khác|thì|thời}} ta phải nói ra,
+Vì chưng hay ghét {{khác|bởi mà|cũng là}} hay thương<ref>''Hay ghét hay thương'': biết ghét và ghét thương</ref>"
+Tiên rằng: "Trong đục chưa tường,
+Chẳng hay thương ghét ghét thương lẽ nào?"
+Quán rằng: "Ghét việc tầm phào<ref>''Tầm phào'': vu vơ, hão huyền</ref>,
+{{số|480}}Ghét cay ghét đắng ghét vào tới tâm.
+Ghét đời Kiệt Trụ {{khác|đa|mê}} dâm<ref>''Kiệt Trụ'': vua Kiệt nhà Hạ, vua Trụ nhà Thương, cả hai đều bạo ngược, vô đạo, hoang dâm</ref>,
+Để dân {{khác|tới|đến}} nỗi sa hầm {{khác|sảy|sẩy}} hang.
+Ghét đời U Lệ đa đoan<ref>''U Lệ'': U Vương và Lệ Vương thời nhà Chu làm nhiều việc bạo ngược, vô đạo. ''Đa đoan'': lắm chuyện rắc rối</ref>,
+Khiến dân luống chịu lầm than muôn phần.
+{{số|485}}Ghét đời ngũ bá phân vân<ref>''Ngũ bá'': cuối đời nhà Chu, năm vua chư hầu kế tiếp nhau nổi lên làm chủ một thời, nhân dân phải lầm than điêu đứng. ''Phân vân'': lộn xộn bối rối như cảnh loạn</ref>,
+{{khác|Loạn thần đa tiếm|Chuộng bề dối trá}} làm dân nhọc nhằn.
+Ghét đời thúc quí phân băng<ref>''Đời thúc quí'': đời suy loạn sắp bị diệt vong. ''Phân băng'': chia lìa</ref>,
+Sớm đầu tối đánh<ref>''Sơm đầu tối đánh'': sớm đầu hàng, tối lại đánh</ref> {{khác|lăng quàng|lằng nhằng}} rối dân.
+Thương là thương đức thánh nhân,
+{{số|490}}Khi {{khác|về nước Lỗ Kiệt|nơi Tống Vệ lúc}} Trần {{khác|đạo vương|lúc Khuông}}<ref>''Thánh nhân'': chỉ [[w:Khổng Tử|Khổng Tử]], không được dùng, từng đi khắp các nước Tống, Vệ, Trần, Khuông tìm cách hành đạo của mình mà không được. Về sau ông trở về nước Lỗ mở trường dạy học</ref>.
+Thương thầy Nhan tử<ref>''Nhan tử'': tức Nhan Uyên, học trò giỏi của Khổng Tử</ref> dở dang,
+Ba mươi mốt tuổi {{khác|tiếc đường|tách đàng}} công danh.
+Thương ông {{khác|Chư|Gia}}-cát tài lành,
+Gặp {{khác|khi Hán|cơn Hớn}} mạt đã đành phôi pha<ref>''Gia Cát'': tức [[w:Gia Cát Lượng|Gia Cát Lượng]], tự Khổng Minh, giúp Lưu Bị đánh bại Tào Tháo, dựng nước ở đất Thục, hết sức lo việc trung hưng nhà Hán, nhưng không thành</ref>.
+{{số|495}}Thương thầy Đồng tử<ref>''Đổng Tử'': tức [[w:Đổng Trọng Thư|Đổng Trọng Thư]], danh nho đời Hán</ref>cao xa,
+Chí {{khác|vừa|thời}} có chí ngôi {{khác|vừa|mà}} không ngôi.
+Thương {{khác|ngươi|người}} Nguyên-lượng<ref>''Nguyên Lượng'': tức [[w:Đào Tiềm|Đào Tiềm]] đời Tấn, tính tình cao thượng, không cầu danh lợi, giỏi thơ văn</ref> ngùi ngùi,
+{{khác|Đã hay|Lỡ bề}} giúp nước lại lui về cày.
+Thương ông Hàn {{khác|Tử|Dũ}}<ref>''Hàn Dũ'': đời Đường, tinh thông lục kinh, bách gia chư tử, đỗ tiến sĩ làm quan ở triều. Vua mê tín đạo Phật, rước xương Phật vào cung, ông dâng sớ cực lực ngăn cản. Vì thế ông bị đổi ra làm quan ở đất Triều Châu</ref> chẳng may,
+{{số|500}}Sớm {{khác|dâng|dưng}} lời biểu tối {{khác|đầy|đày}} đi xa.
+Thương thầy Liêm Lạc<ref>''Liêm'', ''Lạc'': chỉ Chu Đôn Di ở Liêm Khê và hai anh em họ Trình ở Lạc Dương. Cả ba đều là những nhà triết học đời Tống, có ra làm quan nhưng không được đắc dụng, lại trở về dạy học</ref> đã ra,
+Bị {{khác|trời|lời}} xua đuổi về nhà {{khác|dạy|giáo}} dân.
+Xem qua {{khác|sách vấn|kinh sử}} mấy lần,
+Nửa phần lại ghét nửa phần lại thương".
+{{số|505}}Trực rằng: "Chùa rách phật vàng<ref>Nói nhân tài ở chỗ nghèo hèn</ref>,
+Ai hay trong quán {{khác|có|ẩn}} tàng kinh luân<ref>''Kinh luân'': tài sắp đặt tổ chức việc nước</ref>.
+Thương dân sao chẳng lập thân,
+{{khác|Đương|Để}} khi nắng hạ toan phần làm mưa?"
+Quán rằng: "Nghiêu Thuấn<ref>''Nghiêu Thuấn'': hai vua truyền thuyết được nhà nho coi là mẫu mực, đã theo được đạo trời mà trị dân</ref> thuở xưa,
+{{số|510}}Khó ngăn Sào Phủ khôn ngừa Hứa Do<ref>''Sào Phủ Hứa Do'': hai ẩn sĩ nổi tiếng đời Nghiêu</ref>.
+Di Tề chẳng {{khác|tính|khứng}} giúp Châu<ref>Bá Di và Thúc Tề, hai người lấy việc nước mất làm xấu hổ, bỏ lên núi Thú Dương hái rau vi mà ăn, không chịu ăn thóc nhà Chu. ''Chăng khứng'': không chịu</ref>,
+Một mình một núi ai hầu chi ai<ref>''Ai hầu chi ai'': không ai chịu hầu hạ, phục dịch cho ai cả</ref>.
+Ông Y ông Phó<ref>Hai đại công thần nhà Thương</ref> ôm tài,
+Kẻ cày người cuốc đoái hoài chi {{khác|nhau|đâu}}.
+{{số|515}}Thái công xưa một cần câu<ref>''Thái công'': [[w:Khương Tử Nha|Khương Tử Nha]], già hơn 70 tuổi vẫn ngồi câu cá ở bờ sông Vị. Chu Văn Vương nhân đi săn gặp ông, bèn đón ông về kinh, tôn làm thầy. Ông giúp Văn Vương và con là Vũ Vương dựng nghiệp nhà Chu</ref>,
+{{khác|Sớm|Hôm}} mai {{khác|dòng|sông}} Vị mặc dầu vui chơi.
+Nghiêm Lăng<ref>''Nghiêm Lăng'': ẩn sĩ đời vua Quang Vũ</ref> đã mấy đua {{khác|bày|bơi}},
+{{khác|Áo tơi một tấm che trời bóng dâu|Cày mây câu nguyệt tả tơi áo cầu}}<ref>''Cày mây câu nguyệt'': cày trong mây, câu dưới trăng là nói cảnh thanh tao ẩn dật. ''Áo cầu'': áo cừu, áo may bằng da thú. Nghiêm Lăng ngồi lâu năm áo cừu đã rách nát</ref>.
+Trần {{khác|Bình đã mấy|Đoàn<ref>''Trần Đoàn'': học rộng, tinh thông Kinh Dịch, ẩn ở núi Vũ Dương, tu luyện đạo tiên</ref> chẳng chút}} lo âu,
+{{số|520}}Gió trăng một {{khác|hội|túi}} công hầu chiêm bao<ref>Túi thơ ngâm phong vịnh nguyệt, coi công danh phú quý như giấc chiêm bao</ref>.
+Người nay có khác xưa nào?
+Muốn ra ai cấm muốn vào ai ngăn".
+Hâm rằng: "Lão quán nói nhăng,
+{{khác|Dẫu|Dầu}} cho trải việc cũng thằng bán cơm.
+{{số|525}}Gối rơm theo phận gối rơm,
+Có đâu {{khác|dưới|ở}} thấp mà {{khác|đầm|chồm}} lên cao".
+Quán rằng: "{{khác|Chớp rạng|Sấm chớp}} mưa rào,
+Ếch ngồi đáy giếng thấy bao {{khác|nhiêu|lăm}} trời.
+Sông {{khác|sâu|trong}} cá lội thảnh thơi,
+{{số|530}}Xem hai con mắt {{khác|đã|sáng}} ngời như châu.
+{{khác|Cứ liều đàn|Uổng thay đờn}} gảy tai trâu,
+Nước xao đầu vịt {{khác|nghĩ lâu|gẫm âu}} nực cười".
+Tiên rằng: "Ông quán chớ cười,
+Đây đà {{khác|rõ biết những|nhớ lại bảy}} người {{khác|Trúc|Trước}}-lâm<ref>Bảy người đời Tấn, tính tình phóng đạt, thường họp nhau vui chơi nơi rừng Trúc (Trúc Lâm thất hiền)</ref>.
+{{số|535}}Cùng nhau kết bạn đồng tâm,
+Khi cờ khi rượu khi cầm khi thi.
+Công danh phú quí {{khác|làm|màng}} chi,
+{{khác|Chẳng|Sao}} bằng thong thả {{khác|điểm|mặc}} khi vui lòng.
+{{khác 2|''Rừng nhu biển thánh<ref>''Rừng nhu biển thánh'': đạo Nho dày như rừng, rộng như biển</ref> minh mông,
+{{số|540}}''Dù ai lặn lội cho cùng vậy vay''|Bản Nôm 1916 không có 2 câu này}}".
+Quán rằng: "Đó biết ý đây,
+Lời kia đã {{khác|hãn|cạn}} rượu này thưởng cho".
+{{khác|Trịnh|Kiệm}} Hâm là đứa so đo,
+Thấy Tiên dường ấy {{khác|xâm|âu}} lo trong lòng.
+{{số|545}}Khoa này Tiên ắt {{khác|nên|đầu}} công,
+Hâm dầu có {{khác|đỗ|đậu}} cũng không {{khác|nên|xong}} rồi.
+
+{{khác|Mình|Mảng}} còn nghĩ việc tới lui,
+{{khác|Đi xem bảng cửa trống|Xảy nghe trống đã giục}} thôi vào trường.
+Kẻ {{khác|nghiên|thùng}} người {{khác|cặp chất|tráp đầy}} đường,
+{{số|550}}Lao xao {{khác|lũ|đoàn}} bảy {{khác|ròng ròng|chàng ràng}} lũ ba.
+Vân Tiên vừa bước {{khác|chân|chơn}} ra,
+{{khác|Phút đâu đi|Bỗng đâu xảy}} gặp tin nhà {{khác|đem thư|gởi thơ}}.
+{{khác|Mở|Khai}} phong {{khác|xem bức tâm thư|mới tỏ sự cơ}}<ref>''Khai phong'': mở phong thư. ''Sự cơ'': sự tình, nông nỗi</ref>,
+Mình {{khác|sa|gieo}} xuống đất {{khác|một giờ ngẩn ngơ|dật dờ hồn hoa}}.
+{{số|555}}{{khác 2|''Hai hàng lụy ngọc nhỏ sa,
+''Trời nam đất bắc xót xa đoạn trường''|Bản Nôm 1916 không có 2 câu này}}.
+{{khác|Bạn bè|Anh em}} ai nấy {{khác|bơ vơ|đều thương}},
+{{khác 2|''Trời ơi há nỡ lấp đường công danh!
+''Những lăm công toại danh thành''|Bản Nôm 1916 không có 2 câu này}},
+{{số|560}}{{khác|Hỏi ra mới biết mẫu từ về quê|Nào hay từ mẫu u minh sớm dời}}.
+{{khác|Trực rằng: "Anh chớ ủ ê|Gắng vào trong quán an nơi}},
+{{khác|Xin vào trong quán định bề|Tớ thầy than thở liệu lời}} qui {{khác|gia|lai}}<ref>''Qui lai'': trở về, quay về (vì mẹ chết)</ref>.
+Tiểu đồng than vắn than dài,
+Trời sao {{khác|nỡ phụ những|trời nỡ phụ}} tài người ngay!
+{{số|565}}Trực rằng: "Đã {{khác|tới|đến}} nỗi này,
+Tiểu đồng {{khác|ngươi|bậu}} hãy làm khuây {{khác|chớ|giải}} phiền.
+Sớm {{khác|lo giữ việc thuốc thang|hôm thang thuốc giữ gìn}},
+Chờ ta vài bữa ra trường sẽ hay,
+Bây giờ kíp rước thợ may,
+{{số|570}}Sắm đồ {{khác|thành|tang}} phục nội ngày cho xong.
+Dây rơm mũ {{khác|trắng|bạc}} áo {{khác|phùng|thùng}},
+Cứ theo trong {{khác|lễ|sách}} Văn công<ref>''Sách Văn công'': sách quy định nghi lễ về tang ma cưới xin</ref> mà làm".
+{{khác|Than|Tiên}} rằng: "{{khác|Mẹ|Con}} bắc {{khác|con|mẹ}} nam,
+Nước non {{khác|thăm thẳm|vòi vọi}} đã cam lỗi nghì!
+{{số|575}}Trong mình không cánh không {{khác|vây|vi}},
+Lấy chi {{khác|tách|lướt}} dặm lấy {{khác|gì bôn tang|chi bớt đàng}}.
+{{khác|Tìm quan mà|Vào tràng phút}} lại gặp tang,
+Ngẩn ngơ {{khác|người|kẻ}} ở lỡ làng người đi.
+{{khác|Một mình|Việc trong}} trời đất {{khác|cấm|biết}} chi,
+{{số|580}}Sao dời vật đổi còn gì mà {{khác|mong|trông}}!"
+Hai hàng {{khác|nước mắt|lụy ngọc}} ròng ròng,
+Tưởng bao nhiêu lại đau lòng bấy nhiêu.
+Cánh buồm bao quản gió xiêu,
+{{khác|Nghĩ rằng nước chảy|Ngàn trùng biển rộng}} chín {{khác|chiều|chìu}} ruột đau!
+{{số|585}}Thương thay chín chữ cù lao<ref>''Chín chữ cù lao'': công lao khó nhọc của cha mẹ nuôi dạy con</ref>.
+{{khác|Tam niên|Ba năm}} nhũ bộ<ref>''Nhũ bộ'': bú sữa, mớm cơm</ref> biết bao nhiêu tình.
+Quán rằng: "Trời đất {{khác|thanh minh|thình lình}},
+Gió mưa đâu phút gãy {{khác|cành|nhành}} thiên hương<ref>''Thiên hương'': hương trời, đây dùng chỉ tài năng lỗi lạc của Vân Tiên</ref>.
+Ai ai {{khác|xem|trông}} thấy {{khác|chẳng|cũng}} thương,
+{{số|590}}Lỡ bề báo hiếu lỡ {{khác|bề|đường}} lập thân.
+{{khác|Ai hay|Dầu cho}} chước quỷ mưu thần,
+Phong trần ai cũng phong trần như ai.
+Éo le ai khéo đặt bày,
+Chữ tài {{khác|ở|liền}} với chữ tai một vần.
+{{số|595}}Đường đi {{khác|một|hơn}} tháng chẳng gần,
+Khi qua khi lại mấy lần xông pha".
+{{khác|Đi|Xảy}} đâu bạc tác<ref>''Bạn tác'': bạn cùng tuổi, cùng lứa</ref> vừa ra,
+Trực cùng Hâm Kiệm {{khác|hợp|xúm}} mà đưa Tiên.
+Hâm rằng: "Anh {{khác|chẳng đeo|chớ ưu}} phiền,
+{{số|600}}Khoa này {{khác|đã lỡ|chẳng gặp}} ta nguyền khoa sau.
+Thấy nhau {{khác|triết khổ với|khó nổi giúp}} nhau,
+Một vừng {{khác|khăn|mây}} bạc {{khác|dầu dầu|dàu dàu}} khá thương".
+Vân Tiên cất gánh lên đường,
+Trịnh Hâm {{khác|bèn ngó hai|ngó lại đôi}} hàng {{khác|lệ|nhỏ}} sa.
+{{số|605}}Đi vừa một dặm xa xa,
+{{khác|Đi đâu|Phút nghe}} ông quán bôn ba theo cùng.
+Quán rằng: "Thương đấng anh hùng,
+Đưa ba {{khác|phong|hườn}} thuốc để phòng hộ thân.
+Chẳng may {{khác|mà gặp lúc nào|gặp lúc gian truân}},
+{{số|610}}Đương khi quá đói {{khác|ăn vào|thuốc thần}} cũng no".
+Tiên rằng: "{{khác|Chịu lấy|Cúi đội}} ơn cho,
+Tấm lòng ngài ngại hãy lo xa gần<ref>Lòng còn lo ngại về đường xa nỗi gần chưa biết rồi sẽ ra sao</ref>".
+Quán rằng: "Ta cũng bâng khuâng,
+Thấy vầy nên mới tị trần<ref>''Tị trần'': tránh bụi, xa lánh cuộc đời loạn lạc mà đi ở ẩn</ref> {{khác|chờ|đến}} đây.
+{{số|615}}Non xanh nước {{khác|biếc|bích}} vui vầy,
+{{khác|Một bầu khô tửu một vời kim|Khi đêm rượu cúc khi ngày trà}} lan.
+{{khác|Ẩn|Dấn}} thân {{khác|theo|vào}} chốn an nhàn,
+{{khác|Chớ nề|Thoát vòng}} danh lợi lánh đàng thị phi".
+Nói rồi quày {{khác|quả|quã}}<ref>''Quày quã'': vội quay phắt ngay đi</ref> ra đi,
+{{số|620}}Vân Tiên xem thấy {{khác|bèn|càng}} nghi trong lòng.
+Trông chừng dặm {{khác|tử|cũ}} thẳng {{khác|dong|xông}},
+Nghĩ đòi cơn lại {{khác|mặn mà|não nồng}} đòi cơn:
+"Nên {{khác|chăng|hư}} chút phận chi {{khác|mà|sờn}},
+Nhớ câu dưỡng dục lo ơn {{khác|sinh|sanh}} thành<ref>''Dưỡng dục'': nuôi nấng, dạy dỗ. ''Sinh thành'': sinh ra và gây dựng nên người</ref>.
+{{số|625}}Mang câu bất hiếu đã đành,
+Nghĩ mình mà thẹn cho mình làm con.
+{{khác|Ngôi ngôi|Trọn đời}} một tấm lòng son,
+{{khác|Những|Chí}} lăm trả nợ nước non cho rồi.
+Nào hay nước chảy hoa trôi,
+{{số|630}}Nào hay phận bạc như vôi thế này.
+Một mình ngơ ngẩn đường mây,
+Khác nào {{khác|chim|chiếc}} nhạn lạc bầy kêu sương.
+Đến nay {{khác|mới biết tỏ|lâm việc mới}} tường,
+Hèn chi thầy dạy khoa trường còn xa".
+{{số|635}}Tiểu đồng thấy vậy thưa qua:
+"{{khác|Từ|Gẫm}} đây cho {{khác|tới|đến}} quê nhà còn lâu.
+{{khác|Thế này|Thầy sao}} chẳng {{khác|giấc dạ|ngớt cơn}} sầu,
+Mình đi đã mỏi dòng châu thêm {{khác|rầu|nhuần}}.
+E khi mang {{khác|bệnh|bịnh}} nửa chừng,
+{{số|640}}Trong non khó liệu giữa rừng {{khác|khó|khôn}} toan".
+Tiên rằng: "Khô héo lá gan,
+Ôi thôi con mắt đã mang {{khác|sầu|lấy}} sầu!
+Mịt mù nào thấy chi đâu<ref>Vân Tiên thấy mắt bỗng tối mù</ref>,
+{{khác|Chân|Chơn}} đi đã mỏi mình đau như dần.
+{{số|645}}Có thân {{khác|lại|phải}} khổ với thân,
+Thân ôi thân biết mấy lần chẳng may!"
+Đồng rằng: "Trời đất có hay,
+Ra đi {{khác|mới|vừa}} đặng {{khác|mươi|mười}} ngày lại đau.
+Một mình {{khác|cầu|nhắm}} trước {{khác|cầu|nhắm}} sau,
+{{số|650}}Xanh xanh bờ {{khác|bụi|cõi}} {{khác|dàu dàu|dào dào}} cỏ cây.
+Vốn không làng xóm chi đây,
+Xin lần tới {{khác|trước|đó}} tìm thầy thuốc thang".
+
+Vừa may gặp khách qua {{khác|đường|đàng}},
+Người {{khác|đều chỉ nẻo|người đều chỉ}} vào làng Đồng-văn.
+{{số|655}}Dắt nhau khi ấy hỏi {{khác|thăm|phăn}}<ref>''Hỏi phăn'': hỏi lần cho ra manh mối</ref>,
+Gặp thầy làm thuốc tên rằng Triệu Ngang.
+Ngang rằng: "{{khác|Hãy|Khá}} tạm nghỉ an,
+Rạng ngày {{khác|xem|coi}} mạch đầu thang<ref>''Đầu thang'': bốc thuốc</ref> mới {{khác|dành|đành}}.
+Gặp {{khác|thầy thì bệnh|ta bịnh ấy}} ắt lành,
+{{số|660}}Bạc {{khác|vàng|tiền}} trong gói sẵn {{khác|dàng|dành}} bao nhiêu?"
+Đồng rằng: "Tiền bạc chẳng nhiều,
+Xin thầy nghĩ lượng đặng điều thuốc thang.
+May mà {{khác|bệnh|bịnh}} ấy đặng an,
+Bạc còn {{khác|năm|hai}} lượng trao sang cho thầy".
+{{số|665}}Ngang rằng: "{{khác|Thầy|Ta}} ở chốn {{khác|này|nầy}},
+Ba đời nối nghiệp làm thầy {{khác|cả|vừa}} ba.
+{{khác|Mùi|Sách}} chi cũng đủ trong nhà,
+Nội kinh đã sẵn ngoại khoa thêm mầu.
+Trước xem {{khác|Tầm thế|Y học}} làm đầu,
+{{số|670}}Sau {{khác|xem Y học|coi Thọ thế}} thứ cầu Đông y<ref>''Y học'', ''Thọ thế'', ''Đông y'' là các bộ sách y học cổ truyền</ref>.
+{{khác|Ngẫm|Gẫm}} trong Ngân {{khác|hán|hải}} tinh vi<ref>''Ngân hải tinh vi'': sách thuốc về cách chữa mắt</ref>,
+Cùng là {{khác|Cương|Cang}} mục thua gì Thanh {{khác|đông|nang}}<ref>''Cang mục'': sách nói về tính chất các vị thuốc. ''Thanh nang'': chỉ sách chép các phương thuốc chưa hề truyền cho ai</ref>.
+{{khác|Ngẫm|Gẫm}} trong Tập nghiệm lương {{khác|phương|phang}}<ref>Sách tập hợp các phương thuốc hay đã được dùng</ref>,
+Cùng là Ngự {{khác|Chế|Toản}} trải {{khác|đường|đàng}} Hồi {{khác|sinh|xuân}}<ref>''Ngự Toản'', ''Hồi xuân'': các sách thuốc cổ</ref>.
+{{số|675}}Vị chi sẵn đặt quân thần<ref>''Quân thần'': vị chính vị phụ trong một thang thuốc đông y</ref>,
+Thuốc {{khác|đà|thời}} bào chế mười {{khác|phân rõ ràng|phần nỏ nan}}<ref>''Nỏ nan'': nói thuốc sao khô cẩn thận</ref>.
+Mạch thời đọc phú Lư-{{khác|sơn|san}}<ref>''Lư san'': bài phú dạy phép xem mạch</ref>,
+Đặt vào tay {{khác|bệnh|bịnh}} biết {{khác|đường|đàng}} tử sinh.
+Lục quân Tứ vật thang danh<ref>''Lục quân'', ''Tứ vật'': tên hai thang thuốc căn bản chữa khí, huyết</ref>.
+{{số|680}}Thập toàn Bát vị<ref>''Thập toàn'', ''Bát vị'': hai bài thuốc bổ chữa bệnh tạng phủ suy</ref> sẵn dành nội thương.
+Lại thông Bát trận {{khác|kì|tân}} phương<ref>''Bát trận tân phương'': sách thuốc do danh y Trương Giới Tân đời Minh soạn</ref>,
+{{khác|Nội thương|Lâm nhằm}} ngoại cảm đầu thang Ngũ sài<ref>Khi bị cảm thường uống thang Ngũ sài</ref>".
+Đồng rằng: "Thầy {{khác|thực|thiệt}} có tài,
+Xin {{khác|thầy xem|vào coi}} mạch {{khác|cho|luận}} bài thuốc {{khác|thang|chi}}".
+{{số|685}}Ngang rằng: "Lục bộ<ref>''Lục bộ'': sáu bộ mạch</ref> đều {{khác|tan|suy}},
+Bộ {{khác|khai|quan}} bên tả mạch {{khác|ngang nổi|đi phù}} hồng<ref>''Phù hồng'': mạch nổi</ref>.
+Cứ trong {{khác|sách lược|Kinh lạc}}<ref>''Kinh lạc'': các đường truyền dẫn khí huyết trong thân người</ref> mà thông,
+{{khác|Mệnh|Mạng}} môn tướng hỏa đã xông lên đầu<ref>''Mạng môn'': huyệt ở giữa hai quả thận. ''Tướng hỏa'': dương khí (thận hỏa)</ref>.
+Tam tiêu tích nhiệt đã lâu,
+{{số|690}}Muốn cho giáng hỏa phải đầu tư âm<ref>Cơ thể tích nhiệt đã lâu, cần hạ nhiệt (giáng hỏa). ''Tư âm'': làm vượng âm lên</ref>.
+{{khác|Hoàng|Huỳnh}} liên {{khác|hoàng|huỳnh}} bá {{khác|hoàng linh|huỳnh cầm}}<ref>''Huỳnh liên'', ''huỳnh bá'', ''huỳnh cầm'': ba vị thuốc chữa nóng</ref>,
+Gia vào cho bội nhiệt tâm mới bình<ref>Phải thêm gấp bội ba vị này vào, thì nóng ở tim mới bình thường trở lại</ref>.
+Ngoài thời cho điểm vạn linh<ref>''Vạn linh'': thuốc chữa mắt đau</ref>,
+Trong thời cho uống hoàn tình<ref>''Hoàn tình'': thuốc uống cho mắt thêm sáng ra</ref> mới xong.
+{{số|695}}{{khác|Há|Khá}} trao hai lượng bạc ròng,
+Bổ thêm vị thuốc {{khác|đề|để}} phòng đầu thang.
+Chẳng qua làm phúc cho chàng,
+Nào ai đòi cuộc đòi đàn<ref>''Đòi cuộc đòi đàn'': đòi người bệnh phải đặt tiền cược trước</ref> chi ai".
+Tiểu đồng {{khác|bèn tưởng có|những ngỡ thiệt}} tài,
+{{số|700}}Vội vàng mở gói {{khác|lấy vài lượng|chẳng nài liền}} trao.
+Mười ngày chẳng bớt chút nào,
+Thêm đau trong dạ như bào như {{khác|soi|xoi}}.
+Đồng rằng: "Vào đó thầy coi,
+Bịnh {{khác|sao chẳng bớt mà|thời không giảm thầy}} đòi {{khác|bạc|tiền}} thêm".
+{{số|705}}Ngang rằng: "Nằm thấy khi đêm,
+{{khác|Tổ|Tiên}} sư<ref>''Tiên sư'': đây nói tiên sư nghề làm thuốc</ref> mách bảo một điềm chiêm bao.
+Quỉ thần người ở trên cao,
+E khi đường sá lẽ nào biết đâu<ref>E khi đi đường, Vân Tiên có làm điều gì phạm đến quỷ thần nên bị quỷ thần phạt</ref>?
+Tiểu đồng người {{khác|há|khá}} qua cầu<ref>''Cầu'': cầu xin giúp</ref>,
+{{số|710}}Cùng ông thầy bói ở đầu Tây-viên".
+Tiểu đồng nghe nói đi liền,
+Gặp ông thầy bói đặt tiền {{khác|xem|mà}} coi.
+Bói rằng: "{{khác|Chớ đặng sao|Ta bói hẳn}} hoi,
+{{khác|Cớ sao nên nỗi đặt|Bói hay đã dậy người}} coi {{khác|thế này|đã đầy}}.
+{{số|715}}Ta đây {{khác|chẳng|nào}} phải các thầy,
+{{khác|Bói|Bá}} vơ {{khác|bói|bá}} vất nói {{khác|chi chẳng nhầm|nhây không nhằm}}.
+Ôn nhuần {{khác|Kinh Dịch|Châu Diệc}} mấy năm,
+Sáu mươi bốn quẻ ba trăm dư hào<ref>''Châu Diệc'': Kinh Dịch đời Chu. Sách có 64 quẻ, 384 hào. Thời xưa sách dùng vào việc bói toán</ref>.
+{{khác|Hoàng|Huỳnh}} kim Dã hạc sách cao<ref>''Huỳnh kim'', ''Dã hạc'': hai sách nói về thuật bói toán</ref>,
+{{số|720}}Lục nhâm Lục giáp<ref>''Lục nhâm'', ''Lục giáp'': hai môn thuật số bói toán</ref> chỗ nào chẳng hay.
+Can chi<ref>''Can'', ''chi'': trong khoa lý số</ref> đều ở trong tay,
+Đã thông {{khác|thiên địa|trời đất}} lại hay việc {{khác|đời|người}}.
+{{khác|Hiện|Đặt}} tiền quan mốt bốn mươi,
+{{khác|Khơi|Khay}} trầu chén rượu cho tươi {{khác|lòng|mới}} thành.
+{{số|725}}{{khác|Đặt trên vái với thần|Thầy bèn gieo đặng quẻ}} linh,
+{{khác|Cảm|Chiêm}} tên tuổi ấy lộ trình mắc chi<ref>''Chiêm'': bói. ''Lộ trình'': nói việc đi đường</ref>?
+{{khác|Hỏi ra tên họ là gì?|Ứng vào rùa với cỏ thi}}<ref>Mai rùa, cỏ thi là hai thứ dùng để bói</ref>,
+{{khác|Cho|Rồi}} thầy {{khác|đặt|coi}} quẻ một khi mới tường".
+Đồng rằng: "Người ở đông phương,
+{{số|730}}{{khác|Ra|Nhơn}} đi buôn bán giữa đường chẳng an.
+{{khác|Có|Con}} nhà họ Lục là chàng,
+Tuổi vừa hai tám còn {{khác|đường|đàng}} thơ ngây"
+Bói rằng: "Đinh mão năm may,
+Hèn chi Giáp tí ngày {{khác|rầy|rày}} chẳng an.
+{{số|735}}Mạng kim lại ở cung càn,
+Tuổi này là tuổi giàu sang {{khác|trên|trong}} đời.
+{{khác|Có đâu buôn bán|Cầu tài quẻ ấy}} xa {{khác|gần|vời}},
+{{khác|Sao ngươi|Khen người}} khéo {{khác|kiếm|nói}} những lời trêu ta".
+Cầm tiền gieo xuống xem qua,
+{{số|740}}Một giao hai sách {{khác|mà|lại}} ba hào trùng<ref>''Giao'', ''sách'', ''trùng'': cách bói dùng ba đồng tiền gieo sáu lần xuống đĩa</ref>.
+Trang thành {{khác|ra|là}} quẻ lục xung<ref>''Trang'': trang quẻ. ''Lục xung'': sáu hào trong quẻ xung khắc nhau</ref>,
+Thấy hào phụ mẫu khắc cùng tử tôn.
+Hóa ra làm quẻ du hồn<ref>''Quẻ du hồn'': quẻ nói việc hồn đi chơi vơ vẩn, ứng vào việc Vân Tiên bị long đong nơi đường xa đất khách</ref>,
+Lại thêm thế động khắc dồn {{khác|tới|hào}} quan<ref>Đời Vân Tiên bị xáo động, công danh trắc trở</ref>.
+{{số|745}}Cứ trong quẻ ấy mà bàn:
+"Tuổi này mới chịu mẫu tang {{khác|ở|trong}} mình.
+Xui nên {{khác|mang bệnh|phát bịnh}} thình lình,
+Vì chưng ma quỉ lộ trình rất thiêng.
+Muốn cho {{khác|bệnh|bịnh}} ấy đặng {{khác|an|yên}},
+{{số|750}}Phải tìm thầy pháp chữa chuyên {{khác|cho rày|ít ngày}}".
+Đồng rằng: "{{khác|Pháp ở|Thầy pháp}} đâu đây?"
+Bói rằng: "Cũng ở chốn này bước {{khác|qua|ra}},
+{{khác|Pháp|Phép}} hay tiếng dậy đồn xa,
+Tên là Đạo sĩ ở Trà-{{khác|thanh|hương}} thôn".
+{{số|755}}Tiểu đồng {{khác|vốn chẳng biết khôn|mới chạy bôn bôn}},
+{{khác|Đi nghe lời nói lại bôn chôn tìm|Hỏi thăm Đạo sĩ hương thôn chốn nào}}.
+{{khác 2|''Chợ đông buôn bán lao xao,
+''Người ta liền chỉ nơi vào chẳng xa''|Bản Nôm 1916 không có 2 câu này}}.
+{{khác|Sĩ rằng: "Lấy ở đâu tìm|Đồng đi một buổi tới nhà}},
+{{số|760}}{{khác|Hay là đã mắc lấy điềm chi đây?"|Đạo sĩ xem thấy lòng mà mừng thay!}}
+Đồng rằng: "Nghe {{khác|nói đồn thầy|tiếng thầy đây}},
+Trừ {{khác|tà yểm|ma ếm}} quỷ {{khác|bùa|phép}} thầy rất hay".
+{{khác|Sĩ|Pháp}} rằng: "Ấn<ref>''Ấn'': phù phép trừ tà của thầy pháp</ref> đã cao tay,
+Lại thêm {{khác|bùa|phù}} chú<ref>''Phù chú'': lá bùa và câu thần chú</ref> xưa nay ai bì.
+{{số|765}}Qua sông cá thấy xếp {{khác|vây|vi}},
+Vào rừng cọp thấy {{khác|đều|phải}} quì lạy đưa.
+Pháp hay {{khác|làm|hú}} gió {{khác|làm|kêu}} mưa,
+Sai chim khiến vượn đuổi lừa vật trâu.
+Pháp hay {{khác|niệm chú|miệng niệm}} một câu,
+{{số|770}}Tóm thâu muôn vật vào bầu hồ linh<ref>''Hồ linh'': bầu thiêng, có thể thu chứa cả trời đất</ref>.
+{{khác|Phép|Pháp}} hay sái đậu thành binh<ref>''Sái đậu thành binh'': rảy hạt đậu mà hóa thành binh lính</ref>,
+{{khác|Biến|Bện}} hình làm tướng phá thành Diêm Vương.
+{{khác|Phép|Pháp}} hay {{khác|đi đạo hỏa trường|đạo hỏa phó thang}}<ref>''Đạo hỏa'': giẫm lên lửa. ''Phó thang'': dấn mình vào nước sôi</ref>,
+Ngồi gươm {{khác|đi|đứng}} giáo mở {{khác|đường|đàng}} thiên {{khác|khoan|hoang}}<ref>''Mở đàng thiên hoang'': mở đường trời đất</ref>.
+{{số|775}}Có ba lượng bạc trao sang,
+Đặng thầy sắm sửa lập đàn chữa {{khác|chuyên|cho}}".
+Đồng rằng: "Tôi {{khác|đã sớm âu|chẳng so đo}},
+{{khác|Không nhà chưa biết vào đâu bây giờ|Khuyên thầy gắng sức chớ lo khó giàu}}.
+{{khác|Giữa đường bỡ ngỡ dật dờ|Bấy lâu thầy tớ theo nhau}},
+{{số|780}}Bạc dành hai lượng phòng {{khác|chờ lo toan|sau đi đàng}}.
+{{khác|Chuyên chữa|Chữa chuyên}} bệnh ấy đặng an,
+Rồi {{khác|thì tôi sẽ trao|tôi sẽ lấy đem}} sang cho thầy".
+{{khác|Sĩ|Pháp}} rằng: "Về lấy {{khác|bạc|sang}} đây,
+{{khác|Được cho|Cho thầy}} toan liệu {{khác|sớm|lập}} bày đàn ra".
+{{số|785}}Đồng rằng: "Tôi đã lo xa,
+{{khác|Lo|Cực}} vì người {{khác|bệnh|bịnh}} ở nhà {{khác|không|chẳng}} yên.
+{{khác|Bạc này tôi phải đưa sang|Xin thầy gắng sức chịu phiền}},
+{{khác|Xin thầy luận phép lo toan thế|Ra công bùa chú chữa chuyên cách}} nào".
+{{khác|Sĩ|Pháp}} rằng: "Có khó chi sao,
+{{số|790}}{{khác|Ngươi|Người}} nằm ta chữa rồi trao phù về".
+Đồng rằng: "Tôi vốn thằng hề<ref>''Hề'': hề đồng</ref>,
+{{khác|Đau|Bịnh}} chi {{khác|tới nỗi toan|mà khiến chịu}} bề chữa chuyên?"
+{{khác|Sĩ|Pháp}} rằng: "Ta {{khác|phải dùng|biết kinh}} quyền,
+{{khác|Bệnh|Đau}} nam chữa bắc mà thuyên mới tài".
+{{số|795}}Tiểu đồng nghe lọt vào tai,
+Lòng mừng vội vã nằm dài {{khác|vo|chữa}} chuyên.
+{{khác|Sĩ rằng: "Cốc cốc hô|Pháp bèn cất tiếng hét}} lên:
+"Mời ông Bàn Cổ<ref>''Bàn Cổ'': ông tổ của trời đất, vạn vật. ''Tọa tiền chứng miêng'': trước bàn thờ chứng minh cho</ref> tọa tiền chứng {{khác|minh|miêng}}.
+{{khác|Mời|Thỉnh}} ông đại thánh Tề thiên<ref>[[w:Tôn Ngộ Không|Tôn Ngộ Không]]</ref>,
+{{số|800}}{{khác|Cùng|Thỉnh}} bà {{khác|Vũ|Võ}} hậu<ref>''Võ hậu'': tên một vị thần thường đi lại trên đại dương</ref> đều liền {{khác|tới|đến}} đây.
+{{khác|Mời|Thỉnh}} ông Nguyên soái chinh tây<ref>Vị tướng đời Đường</ref>,
+Cùng bà {{khác|Phiêu|Vương}} mẫu<ref>Bà tiên cai quản tiên nữ</ref> sum vầy một khi.
+{{khác|Mời|Thỉnh}} ông Phật tổ {{khác|Đà|A}}-di,
+{{khác|Cùng bà Cố hỉ đều vây hai phòng|Thập phương chư Phật phù trì giúp công}}.
+{{số|805}}{{khác|Mời bà|Lại mời}} công chúa Ngũ-long<ref>''Công chúa Ngũ Long'': năm công chúa của Long vương</ref>,
+Bình {{khác|man|nam}} ngũ hổ hội đồng an {{khác|doanh|dinh}}<ref>''Bình nam ngũ hổ'': năm tướng dũng mãnh đánh chiếm phương Nam. ''An dinh'': đóng yên doanh trại</ref>.
+{{khác|Lại mời|Thỉnh trong}} thiên tướng thiên binh,
+{{khác|Mời vị|Cùng là}} tam phủ Động-đình Xích-lân<ref>Chỉ chung các vị thần ở trên trời, dưới âm phủ, và trong lòng sông ở Động Đình và Xích Lân</ref>.
+{{khác|Mời đà|Thỉnh trong}} khắp hết quỉ thần,
+{{số|810}}{{khác|Đem nhau|Cùng đều}} xuống chốn {{khác|hạ|dương}} trần {{khác|đi|vui}} chơi.
+Cho {{khác|ngươi|người}} ba đạo {{khác|bùa|phù}} trời,
+Uống vào khỏe mạnh như lời chẳng sai".
+Tiểu đồng {{khác|luống những chạy hoài|vâng lĩnh theo lời}},
+{{khác|Lĩnh bùa|Lấy phù}} trở lại toan bài thuốc thang.
+{{số|815}}Vào nhà thưa với {{khác|Triệu|thầy}} Ngang:
+"{{khác|Phép bùa|Pháp phù}} đã đủ thầy toan {{khác|lẽ|phương}} nào?"
+Ngang rằng: "{{khác|Trong gói còn|Còn bạc trong}} bao,
+{{khác|Ngươi vào mở gói|Thời người khá lấy}} mà trao cho thầy".
+Đồng rằng: "Tôi {{khác|quyết lời này|hãy ở đây}},
+{{số|820}}{{khác|Bệnh|Bịnh}} kia dầu khá mình này bán đi".
+Triệu Ngang biết chẳng còn chi,
+Kiếm {{khác|lời|đường}} tráo {{khác|trác|chác}}<ref>''Tráo chác'': lừa dối, trở mặt</ref> {{khác|xua|đuổi}} đi khỏi vòng:
+"Ở đây làng {{khác|nước|xóm}} khó lòng,
+E khi mưa nắng ai {{khác|hòng|cùng}} đỡ che".
+{{số|825}}Đồng rằng: "Trong gói vắng {{khác|vơi|hoe}},
+Bởi tin nên mắc bởi nghe nên lầm.
+{{khác|Mới|Những}} lo {{khác|tính|chạy}} hết một trăm,
+Mình ve khô {{khác|xác|xép}} ruột tằm héo don.
+Thương thay tiền mất tật {{khác|mang|còn}},
+{{số|830}}Bơ vơ đất khách {{khác|hương thôn|thon von}}<ref>''Thon von'': cô đơn sa sút gian nguy</ref> thế này.
+Thôi thôi {{khác|trực|gắng}} gượng khỏi đây,
+Tôi đi khuyên giáo<ref>''Khuyên giáo'': đi xin của bố thi</ref> {{khác|nỗi rày cùng nhau|đỡ ngày gạo rau}}".
+Vân Tiên chi xiết nỗi sầu,
+Tiểu đồng {{khác|chèo|dìu}} dắt {{khác|nay|gần}} cầu {{khác|mai sông|Lá-buôn}}<ref>Cầu bắc qua rạch Lá Buôn (Biên Hòa)</ref>.
+{{số|835}}Đương khi mưa gió {{khác|long đong|luông tuồng}},
+Nguời buồn lại gặp {{khác|cảnh|kiểng}} buồn {{khác|thêm|khá}} thương!
+Xiết bao ăn tuyết nằm sương,
+Màn trời chiếu đất {{khác|đường|dặm}} trường lao đao!
+{{khác|Dẫu|Dầu}} cho tài trí {{khác|rất cao|bực nào}},
+{{số|840}}Gặp cơn nguy {{khác|biến|hiểm}} biết sao {{khác|đặng thường|mà nhờ}}.
+{{khác 2|Nghêu ngao dường khách tha hương,
+Ai ai tỏ biết không thương bao giờ|Bản Quốc ngữ của Nguyễn Thạch Giang không có 2 câu này}}.
+Tiên rằng: "Đi đã ngất ngơ,
+Tìm nơi {{khác|khe suối|cây cối}} bụi bờ nghỉ {{khác|chân|chơn}}".
+Đồng rằng: "{{khác|Chút|Chốc}} nữa khỏi rừng,
+Tìm nơi quán xá sẽ dừng nghỉ ngơi".
+
+{{số|845}}Non tây vừa {{khác|cách|khuất}} mặt trời,
+Tớ thầy dìu dắt tới nơi Đại-đề.
+{{khác|Trò|Trường}} thi một lũ {{khác|ra|vừa}} về,
+Trịnh Hâm xem thấy lại kề hỏi thăm:
+"Anh về nay đã hai {{khác|năm|rằm}}<ref>''Hai rằm'': hai ngày rằm, tức hai tháng</ref>,
+{{số|850}}Cớ sao {{khác|mắc bệnh|mang bịnh}} còn nằm {{khác|ở|nơi}} đây".
+Tiên rằng: "Tôi {{khác|đã|vốn}} chẳng may,
+Chẳng hay {{khác|chúng bạn|chư hữu}} khoa này thế nao?"
+Hâm rằng: "Tử Trực {{khác|đỗ|đậu}} cao,
+Tôi cùng Bùi Kiệm đều vào cử nhân.
+{{số|855}}Một {{khác|tôi|mình}} về trước {{khác|tỉnh|viếng}} thân,
+{{khác|Trực cùng Bùi Kiệm|Hai người trở việc}} còn lần đi {{khác|lâu|sau}}.
+Đương {{khác|khi|cơn}} hoạn nạn gặp nhau,
+Người lành nỡ bỏ người đau sao đành.
+Từ đây {{khác|về đến|tới quận}} Đông-thành,
+{{số|860}}{{khác|Một mình bệnh trọng|Trong mình có bịnh}} bộ hành sao xong.
+Lần hồi {{khác|tới|đến}} chốn giang trung,
+Tìm thuyền ta sẽ {{khác|luận bàn cùng|tháp tùng với}} nhau".
+Tiên rằng: "Tình trước {{khác|nghĩa|ngãi}} sau,
+{{khác|Gặp nhau há dễ bỏ|Có thương xin khá giúp}} nhau phen này".
+{{số|865}}Hâm rằng: "Anh tạm ngồi đây,
+Tiểu đồng {{khác|tới trước nơi cùng với|người tới trước này cùng}} ta.
+Vào rừng {{khác|lấy|kiếm}} thuốc ngoại khoa,
+Phòng khi sông biển phong ba bất kì".
+Tiểu đồng vội vã ra đi,
+{{số|870}}Muốn cho {{khác|nên|đặng}} việc {{khác|xá|quản}} gì lao đao.
+Trịnh Hâm {{khác|ở|trong}} dạ gươm {{khác|đao|dao}},
+Bắt người đồng tử {{khác|buộc|trói}} vào {{khác|trong|gốc}} cây:
+"Trước cho {{khác|cọp hùm|hùm cọp}} ăn mày,
+Hại Tiên {{khác|sau|phải}} dụng mưu này mới xong".
+{{số|875}}Vân Tiên {{khác|những|ngồi}} {{khác|?|những}} đợi trông,
+Trịnh Hâm về nói tiểu đồng cọp ăn.
+Vân Tiên than khóc {{khác|ngã|nằm}} lăn:
+"Có đâu {{khác|đất lỡ trời|địa hãm thiên}} băng thình lình<ref>Đất sụt trời sập, chỉ tai biến lớn</ref>!
+Bấy lâu đất khách lưu linh,
+{{số|880}}Một thầy một tớ lộ trình nuôi nhau.
+{{khác|Này|Nay}} đà hai {{khác|ngã cách|ngả phân}} nhau.
+Còn ai {{khác|nâng trước đỡ|nưng đỡ trước}} sau cho mình!".
+Hâm rằng: "Anh chớ ngại tình,
+Tôi xin đưa tới Đông-thành {{khác|thì|thời}} thôi".
+{{số|885}}Vân Tiên chi xiết {{khác|lệ|lụy}} rơi,
+Buồm đà theo gió chạy xuôi một bề.
+Tiểu đồng bị trói khôn về,
+{{khác|Khóc|Kêu}} la {{khác|những|chẳng}} thấu bốn bề rừng hoang:
+"Phận mình {{khác|còn mất chẳng than|đã mắc tai nàn}},
+{{số|890}}{{khác|Thương thay|Cám thương}} họ Lục suối vàng bơ vơ.
+Xiết bao {{khác|nhưng|những}} nỗi dật dờ,
+{{khác|Ba sông|Đò giang}} nào biết bụi bờ nào hay.
+Vân Tiên hồn có linh {{khác|thiêng|rày}},
+Đem tôi theo với đỡ tay {{khác|chân|chơn}} cùng!".
+{{số|895}}{{khác|Hiêu|Vái}} rồi lụy nhỏ ròng ròng,
+Đêm khuya ngồi dựa cội {{khác|tùng|tòng}} ngủ quên.
+Sơn quân<ref>''Sơn quân'': vua núi, chỉ con hổ</ref> ghé lại một bên,
+Cắn dây mở trói {{khác|bèn đưa|cõng lên}} ra {{khác|đường|đàng}}.
+Tiểu đồng thức dậy mơ màng,
+{{số|900}}Xem qua {{khác|thấy|dấu}} đất {{khác|rõ|ràng}} ràng<ref>''Ràng ràng'': rành rành</ref> mới hay.
+Nửa mừng nửa lại sợ thay,
+{{khác|Dò|Chạy}} ra chốn cũ {{khác|tìm|kiếm}} thầy Vân Tiên.
+Mặt trời vừa {{khác|lạc|khỏi}} mái hiên,
+Người buôn kẻ bán chợ phiên nhộn nhàng.
+{{số|905}}{{khác|Đồng rằng: "|Hỏi thăm}} bà quán giữa {{khác|đường|đàng}}:
+"{{khác|Sớm|Bữa}} qua có thấy người tang<ref>''Người tang'': người bận áo tang</ref> chăng là?"
+Quán rằng: "Thôi đã ra ma,
+Khi {{khác|may|mai}} làng xóm {{khác|vội|người}} đà {{khác|chôn đi|đi chôn}}".
+{{khác|Đồng rằng: "Biết chốn nào ra?"|Tiểu đồng nghe nói kinh hồn}},
+{{số|910}}{{khác|Quán|Hỏi}} rằng: "{{khác|Đi khỏi hương thôn thấy lời|Biết chỗ nào chôn chỉ chừng}}".
+Tay lau nước mắt {{khác|trông chừng|rưng rưng}},
+{{khác|Đi|Xảy}} nghe tiếng nói đầu rừng lao xao.
+Tiểu đồng vội vã {{khác|tiến|bước}} vào,
+{{khác|Mà dân đều|Xóm làng mới}} hỏi: "Thằng nào tới đây?"
+{{số|915}}Đồng rằng: "{{khác|Tôi|Tớ}} tới {{khác|tìm|kiếm}} thầy,
+Chẳng hay người {{khác|dưới|thác}} mả này là ai?"
+{{khác|Dân|Người}} rằng: "{{khác|Thấy kẻ|Một gã}} con trai,
+Ở đâu {{khác|chẳng|không}} biết lạc {{khác|rời tới|loài đến}} đây.
+{{khác|Tay chân|Chơn tay}} mặt mũi tốt thay,
+{{số|920}}Đau chi nên nỗi nước này khá thương".
+Tiểu đồng chẳng kịp hỏi han,
+Nằm lăn bên mả khóc than {{khác|bồi|một}} hồi.
+{{khác|Chúng dân|Người đều}} xem thấy thương ôi!
+Kêu nhau vác cuốc đều lui {{khác|về nhà|ra đàng}}.
+{{số|925}}Tiểu đồng {{khác|xem thấy xót xa|nằm giữa rừng hoang}},
+Che {{khác|lều|chòi}} giữ mả lòng {{khác|ta chọn nghì|toan trọn bề}}.
+Một mình ở đất Đại-đề,
+Sớm đi khuyên giáo tối về {{khác|quảy đem|quải đơm}}<ref>''Quảy đơm'': cúng lễ</ref>.
+{{khác|Hết|Dốc}} lòng trả nợ áo cơm,
+{{số|930}}Sống {{khác|lo báo bổ|mà trọn nghĩa}} thác {{khác|còn thơm danh|thơm danh hiền}}.
+
+Thứ này {{khác|tới một|đến thứ}} Vân Tiên,
+Năm canh ngồi dựa {{khác|mạn|be}} thuyền thở than.
+{{khác|Khăn lau ngật lệ|Trong khăn lụy nhỏ}} chứa chan,
+{{khác|Nghĩ|Cám}} thương phận tớ mắc nàn khi không.
+{{số|935}}Lênh đênh thuyền giữa {{khác|đò|biển}} đông,
+{{khác|Cảm thương hai chữ|Riêng than một tấm}} cô bồng<ref>''Cô bồng'': con thuyền lẻ loi</ref> ngẩn ngơ.
+Đêm khuya lặng lẽ như tờ,
+{{khác|Nghênh|Nghinh}} ngang {{khác|tinh|sao}} mọc<ref>Sao mọc nhiều không theo hàng lối nào</ref> mịt mờ sương bay.
+Trịnh Hâm khi ấy ra tay,
+{{số|940}}Vân Tiên bị gã {{khác|đôi|xô}} ngay xuống vời<ref>''Vời'': khoảng nước rộng, lòng sông</ref>.
+Trịnh Hâm {{khác|một|giả}} tiếng kêu trời,
+Cho người thức dậy lấy lời phôi pha<ref>''Phôi pha'': qua quýt cho xong chuyện</ref>.
+Trong thuyền ai nấy {{khác|đều ra|kêu la}},
+Đều thương họ Lục xót xa {{khác|trong|tấm}} lòng.
+{{số|945}}Vân Tiên mình {{khác|xuống|lụy}} giữa dòng,
+Giao {{khác|thần chèo|long dìu}} đỡ vào trong {{khác|luống|bãi}} rày.
+Vừa may trời đã sáng ngày,
+Ông {{khác|tiêu|chài}} xem thấy vớt ngay lên bờ.
+{{khác|Khiến|Hối}} con vầy lửa một giờ<ref>''Hối'': giục. ''Vầy lửa'': nhóm lửa</ref>.
+{{số|950}}Ông {{khác|lô|hơ}} bụng dạ {{khác|bà|mụ}} hơ mặt mày.
+Vân Tiên vừa ấm {{khác|chân|chơn}} tay,
+Ngẩn ngơ hồn phách như say mới rồi.
+Ngỡ {{khác|là|thân}} mình phải nước trôi,
+Hay đâu còn hãy đặng ngồi dương gian.
+{{số|955}}Ngư ông khi ấy hỏi han,
+Vân Tiên thưa {{khác|tỏ|hết}} mọi {{khác|đường|đàng}} gần xa.
+Ngư {{khác|ông|rằng}}: "{{khác|Ngươi|Người}} ở cùng ta.
+{{khác|Sớm ngày ấm cúng một nhà|Hôm mai hẩm hút<ref>Hẩm hút chỉ thứ gạo xấu, thức ăn người nghèo</ref> với già}} cho vui".
+Tiên rằng: "Ông lấy chi nuôi,
+{{số|960}}{{khác|Tôi nay chẳng khác quả|Thân tôi như thể trái}} mùi<ref>''Trái mùi'': trái chín nục</ref> trên cây.
+May {{khác|mà|đà}} trôi nổi {{khác|tới|đến}} đây,
+{{khác|Lấy|Không}} chi báo đáp mình {{khác|làu|này}} trơ trơ".
+Ngư rằng: "Lòng lão chẳng mơ,
+Dốc {{khác|làm việc phải nào|lòng nhơn nghĩa há}} chờ trả ơn?
+{{số|965}}{{khác|Làu ngư bột nước cũng hơn|Nước trong rửa ruột sạch trơn}},
+{{khác|Những|Một}} câu danh lợi {{khác|chẳng|chi}} sờn lòng đây.
+{{khác|Bồ dài cuộn hứng|Rày doi<ref>''Doi'': dải đất ở cửa sông hay dọc sông</ref> mai vịnh}} vui vầy,
+{{khác|Đêm|Ngày}} kia hứng gió {{khác|tối|đêm}} này chơi trăng.
+{{khác|Ngày ngày|Một mình}} thong thả làm ăn,
+{{số|970}}{{khác|Khi thì|Khỏe quơ}} chài {{khác|lưới|kéo}} {{khác|khi giăng|mệt quăng}} câu dầm.
+Nghêu ngao nay {{khác|bến|chích}} mai đầm<ref>''Chích'', ''đầm'': ao hồ</ref>,
+Một bầu trời đất vui thầm ai hay.
+Kinh luân đã sẵn trong tay,
+{{khác|Ngữ nghênh trong nước|Thung dung dưới thế}} vui say trong trời.
+{{số|975}}Thuyền nan một chiếc ở đời,
+Tắm mưa chải gió {{khác|giữa|trong}} vời Hàn-giang."
+Tiên rằng: "{{khác|Nhờ tới Hàn-giang|Vậy cũng một làng}},
+Võ công {{khác|nhà|người}} ở gần {{khác|đường|đàng}} đây chăng?"
+Ngư rằng: "{{khác|Họ Võ ở|Nhà ở cũng}} gần,
+{{số|980}}{{khác|Khỏi|Khói}} ba khúc vịnh {{khác|thời|thì}} lần {{khác|tới|đến}} nơi."
+Tiên rằng: "Xưa {{khác|có|đã}} gá {{khác|tiền|lời}},
+Sui gia bao nỡ đổi dời chẳng thương.
+Vợ chồng là {{khác|nghĩa|đạo}} tào {{khác|khang|khương}},
+Chi bằng tới đó tìm phương {{khác|gửi|gởi}} mình.
+{{số|985}}Trăm năm muốn trọn ân tình,
+{{khác|Gặp|Đương}} khi hoạn nạn {{khác|sao|ai}} đành bỏ nhau.
+{{khác|Nhớ câu|Chút nhờ}} cứu tử<ref>''Cứu tử'': cứu cho khỏi chết</ref> ơn sâu,
+Xin {{khác|đưa|đem}} tới đó trước sau cho tròn."
+Ngư rằng: "Làm {{khác|phận|đạo}} rể con,
+{{số|990}}{{khác|Khác nào|Cũng như}} sợi chỉ mà lòn {{khác|vào|trôn}} kim.
+{{khác|E|Sợ}} bay mà mỏi {{khác|cánh|sức}} chim,
+Bơ vơ cảnh {{khác|cũ|lạ}} khôn tìm cây xưa.
+E khi chậm bước tới trưa,
+Chớ tin sông cũ bến xưa mà lầm.
+{{số|995}}Mấy ai ở {{khác|được|đặng}} hảo tâm,
+Nắng {{khác|hanh chóp lợp|toan giúp nón}} mưa dầm {{khác|chóp|giúp}} tơi.
+Mấy ai hay nghĩ việc đời,
+{{khác|Quen|Nhớ}} nơi {{khác|nguy khó nhớ|nghèo khổ quên}} nơi sang giàu.
+{{khác|Lão càng trải việc buông câu|Đã ba thứ tóc trên đầu}},
+{{số|1000}}{{khác|Ngẫm|Gẫm}} trong {{khác|việc nước khác đâu việc nhà|sự thế thêm âu cho đời}}".
+
+Vân Tiên {{khác|trước|thưa}} đã {{khác|ước mà|hết lời}},
+Ngư ông {{khác|sau phải thác|chẳng đã<ref>''Chẳng đã'': cực chẳng đã</ref> tách}} vời đưa sang.
+Dắt Tiên vào chốn {{khác|tiền đường|hậu đàng}},
+Võ công xem thấy lòng càng hổ ngươi.
+{{số|1005}}Chẳng qua sợ thế gian cười,
+{{khác|Mở|Một}} lời {{khác|gắng gượng|gượng gạo}}: "Chào người ngày xưa!
+Ngư ông đã có công đưa,
+{{khác|Về sau ta phải|Tới ngày sau sẽ}} lo lừa đền ơn".
+Ngư rằng: "Tôi chẳng {{khác|trông ơn|lòng sờn}},
+{{số|1010}}{{khác|Cho|Xin}} tròn {{khác|nhân nghĩa thì|nhơn ngãi còn}} hơn bạc vàng.
+Nhớ xưa trong núi Lư-{{khác|sơn|san}},
+Có ông ngư {{khác|phụ|phủ}} đưa chàng Ngũ Viên<ref>Ngũ Viên ([[w:Ngũ Tử Tư|Ngũ Tử Tư]]) một lần bị đuổi rất nguy, may được ông chài đưa thoát qua sông</ref>.
+{{khác|Đến|Tới}} sau đình trưởng đỗ thuyền,
+{{khác|Đưa ông|Giúp người}} Hạng {{khác|Vũ ở|Võ qua}} miền Ô-giang<ref>[[w:Hạng Vũ|Hạng Vũ]] lúc bị mấy ngàn kị binh Hán đuổi gấp tới sông Ô giang có ông đình trưởng mời qua sông (nhưng Hạng Vũ từ chối, ở lại quyết chiến và tự sát</ref>.
+{{số|1015}}Xưa còn {{khác|mấy|thương}} kẻ mắc {{khác|nan|nàn}},
+Huống nay {{khác|bao nợ khắp đường nhân duyên|ai nỡ quên đàng ngãi nhơn}}".
+{{khác|Ngư rằng từ tạ xuống thuyền|Một lời gắng giúp keo sơn}},
+{{khác 2|''Ngư ông từ giã lui chơn xuống thuyền. 
+''Võ công khôn ngớt lòng phiền''|Bản Nôm 1916 không có 2 câu này}},
+{{số|1020}}{{khác|Võ công xem thấy lòng phiền muộn thay|Ân tình thế lợi khó tuyền đặng vay}}.
+{{khác|Vân|Dạy}} Tiên: "Ngươi hãy ngồi đây,
+Cho ta trở lại sau này liệu toan".
+Công rằng: "{{khác|Mụ hỡi|Hỡi mụ}} Quỳnh Trang,
+{{khác|Cũng là|Dò lòng}} ái nữ Thể Loan thế nào?
+{{số|1025}}Mặc {{khác|bay|con}} toan liệu làm sao,
+Vốn không ép vợ lẽ nào ép con".
+Loan rằng: "Gót đỏ như son,
+Xưa nay ai nỡ đem chôn {{khác|dưới|xuống}} bùn?
+Ai cho sen {{khác|súng|muống}} một bồn,
+{{số|1030}}Ai {{khác|cho|từng}} chanh khế sánh {{khác|cùng|phồn}}<ref>''Phồn'': giống, thứ hạng</ref> lựu lê?
+Thà không trót chịu một bề,
+{{khác|Há|Nỡ}} đem mình ngọc dựa kề {{khác|vũ|thất}} phu.
+{{khác|Trang rằng: "Quan phẩm|Dốc lòng chờ đợi}} danh {{khác|nho|nhu}},
+Rể đâu có rể đui mù {{khác|thế nay|thể ni}}.
+{{số|1035}}{{khác|Tai|Đã}} nghe người nói hội này,
+{{khác|Có|Rằng}} Vương Tử Trực {{khác|đậu|chiếm}} rày thủ khoa.
+Ta dầu muốn kết sui gia,
+Họ Vương họ Võ một nhà mới xinh".
+Công rằng: "Muốn trọn việc mình,
+{{số|1040}}{{khác|Bày|Phải}} toan một chước dứt tình {{khác|cho|mới}} xong.
+{{khác|Trang|Nghe}} rằng: {{khác|"Nghe|trong}} núi Thương-{{khác|tùng|tòng}},
+Có hang thăm thẳm bịt bùng khôn ra.
+Đông-thành ngàn dặm còn xa,
+Đem chàng bỏ đó ai mà biết đâu".
+{{số|1045}}{{khác|Bóng cây|Phút vừa}} trăng đã {{khác|cất|đứng}} đầu,
+Vân Tiên ngồi trước nhà cầu<ref>''Nhà cầu'': nhà phụ làm lối đi thông nối hai nhà chính</ref> thở than.
+Võ công ra trước dỗ chàng:
+"Xuống thuyền {{khác|cho lấy|rồi sẽ}} đưa sang Đông-thành".
+Ra đi {{khác|vừa|đương}} lúc tam canh,
+{{số|1050}}Dắt vào hang {{khác|ấy|tối}} bỏ đành Vân Tiên.
+Bỏ rồi {{khác|lén lén|rón rén}} bước liền,
+Xuống {{khác|cây|gay}}<ref>''Gay'': vặn quai chèo chặt cọc chèo</ref> chèo quế {{khác|tách|dời}} thuyền {{khác|đã|tách}} xa.
+Tiên rằng: "Các chú đưa ta,
+{{khác|Công ơn xin đến|Xin đưa cho tới}} quê nhà sẽ hay.
+{{số|1055}}{{khác|Cậy|Ghi}} lòng dốc trọn thảo ngay,
+Một phen {{khác|cho|mà}} khỏi ngàn ngày chẳng quên".
+{{khác|Vẳng tai tiếng nói|Lặng nghe vẳng tiếng}} hai bên,
+Trong hang tăm tối đá {{khác|phên chất|trên chập}} chồng.
+Vân Tiên khi ấy hãi hùng,
+{{số|1060}}Nghĩ ra mới biết Võ công hại mình.
+Nực cười con tạo trớ {{khác|trênh|trinh}}<ref>''Trớ trinh'': trớ trêu</ref>,
+Chữ duyên tráo chác chữ tình {{khác|đổi trao|lãng xao}}.
+{{khác|Kể ra|Ngẫm mình}} tai nạn {{khác|xiết|biết}} bao,
+Mới lên khỏi biển lại vào trong hang.
+{{số|1065}}Dây sầu ai khéo {{khác|đồng vương|vương mang}},
+{{khác|Lánh|Tránh}} nơi lưới thỏ gặp {{khác|đường bể dâu|đàng bẫy cheo}}<ref>''Cheo'': loài nai xạ hương</ref>.
+Trong hang {{khác|trước hắt sau hiêu|sau trước quạnh hiu}},
+Muốn ra cho khỏi ai dìu {{khác|ta|dắt}} đi.
+Oan gia {{khác|ai trước|nợ đã}} khéo {{khác|bày|gây}},
+{{số|1070}}Ôi thôi thân thể còn gì mà toan.
+Đã đành xa cõi {{khác|nhân|nhơn}} gian,
+Dựa mình vào chốn thạch bàn nằm co.
+Đêm khuya ngọn gió thổi lò,
+Sương {{khác|bay|sa}} lác đác {{khác|nằm co|mưa tro}} lạnh lùng<ref>''Thổi lò'': thổi lùa mạnh vào một nơi. ''Mưa tro'': mưa bụi, mưa phùn</ref>.
+{{số|1075}}{{khác|Ngũ canh|Năm ngày}} chịu {{khác|khát ròng|đói khát}} ròng,
+Nhờ ba {{khác|phong|huờn}} thuốc đỡ lòng hôm mai.
+Du thần<ref>''Du thần'': thần đi xem xét chốn dân gian</ref> xem thấy {{khác|thương|ai}} hoài,
+Xét trong mình gã có bài phù {{khác|thiên|tiên}}.
+Mới hay {{khác|sự|là}} Lục Vân Tiên.
+{{số|1080}}Cùng nhau dìu dắt đều liền {{khác|trở|đem}} ra.
+Khỏi hang một dặm {{khác|đã|vừa}} xa,
+{{khác|Tới|Đến}} nơi đại {{khác|lộc|lộ}} trời đà {{khác|hửng|hừng}} đông.
+Du thần trở lại sơn trung,
+Vân Tiên còn hãy giấc nồng mê man.
+{{số|1085}}Lão tiều cơm gói sẵn sàng,
+Sớm mai xách búa đi ngang vào rừng.
+{{khác|Quen|Tới}} đường đại {{khác|lệ|lộ}} là chừng,
+{{khác|Ra đi vừa thấy dấu chân bước vào|Xảy nghe có tiếng trong rừng thở than}}. 
+{{khác|Ôi thôi cọp bắt người nào|Hay là yêu quái tà gian}}, 
+{{số|1090}}{{khác 2|''Rung cây nhát lão làm đuờng hại nhân.
+''Lão tiều liền bước lại gần,''|Bản Nôm 1916 không có 2 câu này}}
+{{khác|Người nào cọp bắt đem vào để đây|Thiệt là một gã văn nhân mắc nàn}}.
+{{khác|Hú hồn hú phách lão này,|Chi bằng lên tiếng hỏi han:}}
+{{khác|Đi chưa chút nửa đốn cây gần rồi.|Nhơn sao mắc việc tai nàn thế nay?}}
+{{số|1095}}Vân Tiên {{khác|một giấc vừa rồi|nghe tiếng mừng thay}},
+{{khác|Xẩy nghe tiếng nói gắng ngồi dậy kêu|Vội vàng gượng dậy trình bày trước sau}}. 
+Lão tiều nghe {{khác|tiếng ai kêu|nói giờ lâu}}, 
+{{khác|Chân dò chẳng khác như trèo lên cây,|Gẫm trong thế sự gật đầu thở than:}}
+{{khác|Vừa bò vừa lết vừa la|Ít người trong tuyết đưa than}}<ref>''Trong tuyết đưa than'': gặp trời giá tuyết đưa giúp người than sưởi</ref>,
+{{số|1100}}{{khác|Phen này mắc phải họa ma hại già|Khó ngồi giữa chợ ai màng đoái thương}}".
+{{khác|Tiên rằng: "Tôi vốn người ta|Vân Tiên nghe nói mới tường}},
+{{khác|Vì chưng mắc nạn mới ra thế này.|Cũng trang ẩn dật biết đường thảo ngay:}}
+Ngửa trông lượng {{khác|rộng|cả}} cao dày,
+Cứu {{khác|tôi|trong}} một {{khác|lúc|buổi}} ơn tày tái {{khác|sinh|sanh}}.
+{{số|1105}}{{khác|''Mai sau về tới Đông-thành,
+''Đền ơn cứu khổ mới đành dạ tôi''"|Bản Nôm 1916 không có 2 câu này}}.
+Lão tiều {{khác|khi ấy hết kinh|mới nói: Thôi thôi}},
+{{khác|Lại gần liền gọi sự tình mới hay,|Làm ơn mà lại trông người sao hay?}}
+{{khác|Trạnh lòng|Già hay}} thương {{khác|tới người|kẻ thảo}} ngay,
+{{số|1110}}Này {{khác|này đưa|thôi để}} lão dắt {{khác|tay|ngay}} về nhà".
+Tiên rằng. "{{khác|Đói đã|Trong dạ}} xót xa,
+Nay đà sáu bữa {{khác|chẳng|không}} hòa mùi chi<ref>''Không hòa mùi chi'': không ăn uống gì</ref>.
+Lại thêm {{khác|lũ lượt|rũ liệt}} tứ chi,
+Muốn đi theo đó mà đi khôn {{khác|dời|rồi}}".
+{{số|1115}}Lão tiều {{khác|đây|vội}} ngửa {{khác|nón|áo}} tơi,
+Mở {{khác|ra cơm|cơm trong}} gói {{khác|mời khuyên|miệng mời}} Vân Tiên:
+"{{khác|Trong mình|Gắng mà}} ăn uống {{khác|đã|cho}} yên,
+Lão ra sức {{khác|mạnh|lão}} cõng Tiên về nhà".
+
+Khỏi rừng ra tới {{khác|đầu đường|ngã ba}},
+{{số|1120}}May đâu {{khác|xẩy gặp một chàng|gặp một chàng là}} Hớn Minh.
+Lão tiều lật đật bôn trình<ref>''Bôn trình'': lên đường</ref>,
+Hớn Minh theo hỏi sự tình một khi.
+Vân Tiên nghe tiếng cố tri,
+{{khác|Nửa|Vội}} mừng {{khác|nửa sợ nửa e phận|bạn cũ còn nghi nỗi}} mình.
+{{số|1125}}Minh rằng: "{{khác|Nay|Dám}} hỏi {{khác|nhân|nhơn}} huynh<ref>''Nhơn huynh'': người anh tốt</ref>,
+Cớ sao nên nỗi thân hình {{khác|thế|thể}} ni?"
+Tiên ràng: "Chẳng xiết nói chi,
+Thân này nào có khác gì cây trôi.
+{{khác|Lênh đênh|Linh đinh}} gió dập sóng dồi,
+{{số|1130}}Rày {{khác|sông|đây}} mai {{khác|biển|đó}} {{khác|mấy hồi|khôn rồi}} gian nan."
+Minh rằng: "Đây khó hỏi han,
+{{khác|Vào chùa ta|Xin vào chùa}} sẽ luận bàn cùng nhau."
+Tiều rằng: "Chẳng {{khác|há nói|dám ngồi}} lâu.
+Vào rừng đốn củi bán {{khác|rày|chầu}} chợ phiên."
+{{số|1135}}Hớn Minh quỳ {{khác|gọi|gối}} lạy liền:
+"Ơn ông cứu đặng Vân Tiên bạn lành.
+Này hai {{khác|lạng|lượng}} bạc trong mình,
+Tôi xin báo đáp chút tình cho ông".
+Tiều rằng: "{{khác|Ta vốn chẳng dung|Vốn lão tình không}},
+{{số|1140}}Một mình {{khác|ngao ngán|ngơ ngẩn}} non {{khác|tùng|tòng}} hôm mai.
+Tấm lòng chẳng muốn của ai,
+{{khác 2|''Lánh nơi danh lợi chông gai cực lòng.
+''Kìa non nọ nước thong dong,
+''Trăng thanh gió mát bạn cùng hươu nai.
+{{số|1145}}''Công hầu phú quý mặc ai,|Bản Nôm 1916 không có 4 câu này}}
+Lộc {{khác|cây|rừng}} gánh vác hai vai {{khác|nặng nề|tháng ngày}}".
+{{khác 2|Bạn bè cùng với lộc mê,
+Sớm đi vượn rước tối về thỏ đưa.
+Mặc dầu bữa đói bữa no,
+Ai ngăn đòi nỡ ai ngừa bắt sưu.
+Trong mình lĩnh việc công hầu,
+Hôm mai non lĩnh mặc dầu bữa say|Bản Quốc ngữ của Nguyễn Thạch Giang không có 6 câu này}}.
+Vân Tiên nghe biết người ngay,
+Hỏi thăm tên họ phòng ngày đền ơn.
+Lão tiều trở lại lâm sơn,
+{{số|1150}}Tiên Minh hai gã đều {{khác|về|hoàn}} am mây<ref>''Hoàn'': trở về. ''Am mây'': chùa nhỏ hẻo lánh</ref>.
+Tiên rằng: "Đã gặp khoa này,
+Cớ sao ngọc hữu ở đây làm gì?"
+Minh rằng: "Xưa dốc xuống thi,
+Gặp {{khác|nhau|nơi}} miếu {{khác|vũ|võ}} đều đi một lần.
+{{số|1155}}Anh {{khác|thì|thời}} {{khác|hồi quán|về trước}} tỉnh thân<ref>''Tỉnh thân'': thăm nom cha mẹ</ref>.
+{{khác|Em mang tráp sách trước|Tôi thời mang gói sau}} lần ra kinh.
+Đi vừa tới {{khác|quận|huyện}} Loan-{{khác|linh|minh}},
+Gặp con {{khác|tri phủ|quan huyện}} Đặng Sinh là chàng.
+Giàu sang {{khác|quen thói hoang đường|ỷ thế nghinh ngang}},
+{{số|1160}}Gặp con gái tốt {{khác|làm ngang chẳng vì|cưỡng gian không nghì}}<ref>Cưỡng bức phụ nữ, bất chấp đạo nghĩa</ref>.
+Tôi bèn nổi giận một khi,
+Vật chàng xuống đó bẻ đi một giò.
+Mình làm {{khác|mình|nỡ}} để ai lo,
+{{khác|Chấp|Bó}} tay chịu {{khác|buộc nạp|trói nộp}} cho huyện {{khác|đường|đàng}}.
+{{số|1165}}{{khác|Vừa|Án}} đày ra quận Sóc-{{khác|phương|phang}},
+Tôi bèn {{khác|phá|vượt}} ngục {{khác|tìm đường về|lánh đàng đến}} đây.
+Vừa may {{khác|lại|mà}} gặp chùa này,
+Mai danh ẩn tích bấy chầy náu nương".
+Vân Tiên nghe nói {{khác|trạnh|thảm}} thương,
+{{số|1170}}{{khác|Đều|Lại}} bày {{khác|các việc gian nan trong|một khúc tai ương phận}} mình.
+{{khác|Hớn Minh nghe|Minh nghe Tiên}} nói động tình,
+{{khác|Mắt sa hạt lệ|Hai hàng châu lụy}} như bình nước nghiêng.
+Tiên rằng: "{{khác|Nhớ|Thương}} cội {{khác|tùng thiên|xuân huyên}}<ref>''Xuân huyên'': cha mẹ</ref>,
+{{khác|Xác|Tuổi}} cao {{khác|tuổi|tác}} lớn chịu phiền lao đao.
+{{số|1175}}Trông con như {{khác|cá|hạn}} trông {{khác|sao|dào}},
+Mình này {{khác|há dễ|trôi nổi}} phương nào biết đâu.
+{{khác|Một vầng khăn trắng che|Vầng mây giăng bạc trên}} đầu,
+Ba năm chưa trọn một câu {{khác|sinh|sanh}} thành<ref>Để tang ba năm cũng chưa đủ để báo đáp công sinh thành của cha mẹ</ref>.
+{{khác|Hiển vinh chưa thấy hiển vinh|Hữu tam bất hiếu đã đành}}<ref>''Hữu tam bất hiếu'': ba điều bất hiếu</ref>,
+{{số|1180}}Tiểu đồng trước đã vì mình thác oan.
+Tưởng {{khác|ra|thôi}} như cắt ruột gan,
+{{khác|Tưởng bao nhiêu lại|Quặn đau chín khúc}} chứa chan {{khác|đôi|mấy}} lần".
+Minh rằng: "Người ở trong trần,
+Có khi phú quí có lần gian nan.
+{{số|1185}}Thấp cao vàng biết tuổi vàng,
+Gặp khi lửa đỏ màu càng thêm {{khác|ghê|xuê}}.
+{{khác|Bây giờ|Thôi thôi}} anh chớ vội về,
+Ở đây nương náu toan bề thuốc thang.
+Bao giờ hết lúc tai {{khác|nan|nàn}},
+{{số|1190}}Đem nhau ta sẽ lập {{khác|đường|đàng}} công danh.
+Cam {{khác|Lai|La}}<ref>''Cam La'': mưu sĩ thời Chiến Quốc</ref> {{khác|bĩ cực lại hanh|sớm gặp cũng xinh}},
+{{khác|Đứng đầu sĩ|Muộn mà Khương}} tử<ref>[[w:Khương Tử Nha|Khương Tử Nha]]</ref> cũng vinh {{khác|mấy|một}} đời.
+Nên {{khác|chăng|hư}} có {{khác|đất có|số ở}} trời,
+{{khác|Ra tay|Bôn chôn}}<ref>''Bôn chôn'': nôn vội</ref> {{khác|khang tế việc đời cũng|sao khỏi đổi dời sao}} xong".
+{{số|1195}}Vân Tiên khi ấy an lòng,
+Ở nơi am tự bạn cùng Hớn Minh.
+
+Võ công {{khác|lấy|làm}} việc trớ {{khác|trênh|trinh}}<ref>Lừa dối</ref>,
+Dứt tình họ Lục {{khác|kết|mến}} tình họ Vương.
+Kể từ {{khác|hang thẳm|định chước}} hại chàng,
+{{số|1200}}{{khác|Thái|Thể}} Loan {{khác|đành dạ|hớn hở}} lòng càng thêm vui.
+Ngày ngày trang điểm phấn {{khác|mày|dồi}},
+Phòng khi gặp gỡ đứng ngồi cho {{khác|xuôi|xuê}}.
+{{khác|Phút|Xảy}} đâu Tử Trực vừa về,
+Vào nhà họ Võ thăm bề Vân Tiên.
+{{số|1205}}Công rằng: "{{khác|Nhớ nỗi Vân Tiên|Chớ hỏi thêm phiền}},
+{{khác|Nó|Chàng}} đà lâm {{khác|bệnh hoàng|bịnh huỳnh}} tuyền<ref>''Huỳnh tuyền'': suối vàng</ref> xa chơi.
+Thương chàng phận bạc {{khác|ở|trong}} đời,
+Cũng vì Nguyệt lão xe {{khác|dây chỉ|lơi mối}} hồng".
+Nghe qua Tử Trực {{khác|động|chạnh}} lòng,
+{{số|1210}}Hai hàng nước mắt ròng ròng như mưa.
+Than rằng: "{{khác|Rày|Chạnh}} nhớ linh xưa,
+Nghĩa đà kết nghĩa tình chưa {{khác|tỏ|phỉ}} tình.
+Trời sao nỡ {{khác|hại người|phụ tài}} lành,
+Bảng vàng chưa {{khác|chiếm mày|thấy ngày}} xanh đã mòn.
+{{số|1215}}Cùng {{khác|em|nhau}} chưa {{khác|được|đặng}} vuông tròn.
+Người {{khác|lành thì mất|đà sớm thác}} ta còn làm chi?
+Trong đời mấy {{khác|bậc kỉ|bực cố}} tri,
+Mấy trang đồng đạo mấy {{khác|nghì|người}} đồng tâm?".
+Công rằng: "Ta cũng {{khác|tủi|thương}} thầm,
+{{số|1220}}Tủi duyên con trẻ sắt cầm<ref>''Sắt cầm'': tình duyên</ref> dở dang.
+Thôi thôi {{khác|đó|khuyên}} chớ thở than,
+{{khác|Để|Đây}} đà tính {{khác|được|đặng}} một đàng rất hay.
+Tới đây {{khác|thì|thời}} ở lại đây,
+Cùng con gái lão sum vầy thất gia<ref>''Thất gia'': chỉ vợ chồng</ref>.
+{{số|1225}}Phòng khi {{khác|sớm tối|hôm sớm}} vào ra,
+Thấy Vương Tử Trực cũng là {{khác|Vân|thấy}} Tiên".
+Trực rằng: "{{khác|Là nghĩa bút con|Ngòi bút dĩa nghiên}}<ref>Nhắc lại chuyện làm thơ tỏ tình gắn bó</ref>,
+Anh em {{khác|trước đã kết|xưa có thề}} nguyền cùng nhau.
+Vợ Tiên là Trực chị dâu,
+{{số|1230}}Chị dâu em bạn {{khác|có|dám}} đâu lỗi {{khác|nhiều|nghì}}.
+Chẳng hay người học sách chi,
+Nói {{khác|ra|sao}} những {{khác|chuyện|tiếng}} dị kì khó nghe?
+Hay là học thói nước Tề,
+Vợ người tử Củ đưa về Hoàn công<ref>Hoàn Công sai người nói với vua Lỗ giết Tử Củ, chiếm vợ của em</ref>.
+{{số|1235}}Hay là học thói Đường cung<ref>''Đường cung'': cung vua Đường</ref>,
+Vợ người Tiều {{khác|Thích chơi|Lạc sánh}} cùng Thế Dân?
+{{khác 2|''Người nay nào phải nhà Tần,
+''Bất Vi gả vợ Dị Nhân lấy lầm<ref>[[w:Lã Bất Vi|Bất Vi]] kén trong số vợ mình, một người tuyệt đẹp đã có mang, dâng cho Tử Sở làm vợ. Thái tử Sở lên làm vua, tức Trang Tương vương. Ba năm sau chết, con Sở (thực chất là con Bất Vi) lên ngôi Tần vương ([[w:Tần Thủy Hoàng|Tần Thủy Hoàng]])</ref>.
+''Nói sao chẳng biết hổ thầm,
+{{số|1240}}''Người ta há phải là cầm thú sao?"''|Bản Nôm 1916 không có 4 câu này}}
+Võ công {{khác|mặt mũi sướng trân|hổ thẹn xiết bao}},
+{{khác|Miệng trơ như đỉa ăn lầm phải vôi|Ngồi trân khôn cãi lẽ nào cho qua}}.
+{{khác|Thái|Thể}} Loan trong {{khác|trướng ra ngồi|cửa bước ra}},
+Miệng chào: "Thầy cử tân {{khác|khôi|khoa}} mới về.
+{{số|1245}}Thiếp đà chẳng trọn lời thề,
+Lỡ bề sửa {{khác|cặp|trắp}} lỡ bề {{khác|nâng|nưng}} khăn.
+Tiếc thay {{khác|lòng|dạ}} thỏ {{khác|khăng khăng|nằng nằng}}<ref>Tục truyền thơ trông bóng trăng mà chửa. ''Nằng nằng'': quyết một bề không đổi</ref>,
+{{khác|Nối rèm|Đêm thu}} chờ đợi bóng trăng bấy chầy.
+Chẳng ưng {{khác|thì|thời}} cũng làm khuây,
+{{số|1250}}Nỡ {{khác|đem tiếng|buông lời}} nói {{khác|làm vầy|chẳng vì}} chẳng kiêng?".
+Trực rằng: "{{khác|Ai lạ|Ái Lữ}} Phụng-tiên,
+Phòng toan đem thói Điêu Thuyền trêu ngươi<ref>[[w:Điêu Thuyền|Điêu Thuyền]] dùng mĩ nhân kế quyến rũ [[w:Lã Bố|Lã Bố]] và [[w:Đổng Trác|Đổng Trác]], khiến Bố giết Trác</ref>?
+{{khác|Mả|Mồ}} chồng ngọn cỏ còn tươi,
+Lòng nào {{khác|lòng|mà}} nỡ {{khác|đem|buông}} lời nguyệt hoa?
+{{số|1255}}{{khác|Ấy xem|Hổ hang}} vậy cũng người ta,
+So loài cầm thú {{khác|nào là|vậy mà}} khác chi?
+Vân Tiên anh hỡi cố tri,
+Suối vàng có biết {{khác|việc này cho ta|sự ni chăng là}}?"
+Tay lau nước mắt trở ra,
+{{số|1260}}Về nhà sắm sửa tìm qua {{khác|Kinh|Đông}}-thành.
+Võ công hổ thẹn trong mình,
+Năm ngày {{khác|nằm bệnh|nhuốm bịnh}} thất tình {{khác|thác|chết}} oan<ref>Có điều trái với ý mình mà đâm ra uất ức phiền muộn</ref>.
+{{khác|Thái|Thể}} Loan cùng mụ Quỳnh Trang,
+Mẹ con đóng cửa {{khác|để|cư}} tang trong nhà.
+</poem>
+|}
+
+{{chú thích cuối trang}}
+
+[[Thể loại:Lục bát]]
+
+##### Lục Vân Tiên (bản Nôm 1916)/III (bản sửa 78258, 2019-11-27T15:50:09Z)
+{{Chất lượng vk|100%}}{{đầu đề
+ | tựa đề     = [[../]]
+ | tác giả    = Nguyễn Đình Chiểu
+ | dịch giả   = 
+ | năm        = 
+ | phần       = III
+ | trước      = [[../II|II]]
+ | sau        = [[../IV|IV]]
+ | ghi chú    = 
+}}
+
+{| align="center"
+! Chữ Nôm
+! Tiếng Việt
+|- valign="top"
+|
+<poem>
+次尼細次月娥
+河溪府意蹺吒斈行
+矯公𨖲聀太卿
+差𦋦񠡊郡東城治民
+𦋦詞隊泣𦊚方
+𠳨𠽄户六源干於𠁀
+𠰺軍񠟅幅书𠶆
+六公񠂌令細尼营前
+矯公哙傳雲仙
+六公𢖵細俸連哭嘆
+闭𥹰𦖑㗂吨񠢃
+昆碎染病𡧲塘補屍
+別信自意旦񣐯
+丿𦖑𠳒呐𣈗񠊉吏傷
+矯公冲胣惨傷
+阻𠓨呐傳񠡱娘月娥
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+娥浪𢖵𣅶塘賖
+嗔𠸼户六񠟅𦋦役堂
+矯浪𠲖𢜝㗂娘
+六翁𠓨准役堂񠡊衝
+月娥𨅸預边房
+𢬣揞幅像哭𣳔如湄
+公浪幅像𠊚𠸗
+月娥昆呵񠟅迻𠊚𥆾
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+矯公各役𢧚印
+六公欺𧘇買信事情
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+公浪役񣅾宁宁
+𢖵涓𠄩𡦂恩情課𠸗
+泊鐄礼𨳒嗔迻
+𧵑尼爫񠓃𡊰𠸗恩払
+六浪恩𧘇語喭
+碎񠶀监𠹾泊鐄爫之
+𡂂񠒻昆𥘷𠅍𠫾
+咍񠶀񠥶格群𥱬像尼
+񣐯它𧡊特昆低
+񣠨𢚸傷𢖵拱虧特耒
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+六翁辞謝𨆢蹎
+矯公差几迻回𧵑朱
+月娥染病𦣰孤
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+冲𨉓𤾓䋦㐌卢吏愁
+碎㐌除待闭𥹰
+㐌空朱﨤𣇜頭辰傕
+別饒渚待񠋱囬
+几群𠊚𠅍𡗶喂唉𡗶
+課𠸗渚者񠋱𢈱
+呵𠸦君子別𠁀񠆒派
+傷爲𠊚等英才
+芸文業武񠆒埃񣌿񠡱
+傷爲畑񠀋固功
+𦊚方渚特桑蓬񠝧勾
+傷爲𠄩糝歳頭
+𠊚𠁀如俸蜉蝣呂廊
+傷爲渚特顕荣
+㵢㵢花񡄊񠊛残功名
+傷爲堆呂渚成
+[V]香鉢渃唉仃㝵𡢐
+𠄼更񠟝𠯪紇珠
+兑𥆾幅像𦛌𤴬如񣡜
+嘆浪渚特񠋱回
+㝵𡢐別固﨤堆庒񠒻
+矯公冲帳𨀈𦋦
+𦖑昆嘆咀㤕車𢚸鐄
+勸昆辰渚多芒
+錦皮群𠅍񠒻常𠸗񣐯
+恩情強想強苔
+񠟝戈𣛠造𨒻𡏦庄常
+娥浪空掣浽傷
+欺空𢭮挭𡧲塘񠆒咍
+񣐯㐌鵉鳳落排
+捻迎񣆲隻分尼㐌應
+別包饒浽風塵
+滝湘迻伴梂銀迻𠊚
+身昆群𨅸𡧲𡗶
+嗔蜍幅像論𠁀辰催
+矯公𢚸叱񠟝盃
+昆它守節群吹理񠆒
+固𠊚聀奇嵬高
+太師聀𠹾冲朝敕封
+𦖑吨昆𡛔矯公
+買𨑮𦊚歳𥿗紅渚筭
+太師用礼物𨖅
+𠼦𠋦容呐結塘通家
+矯公坤押月娥
+礼迻呂吏𧗱茄太師
+太師񠟝別𢌌推
+񠟅調怨恨吏𥱬𠓨𢚸
+丿񠶀潘國交鋒
+烏戈渃意兵戎曳乱
+打𠓨細隘同񠡔
+楚王𢚸𢜝𠳨㗍群臣
+牢朱安渃安民
+朝中埃固法神奏戈
+太師因役於茄
+倍鐄跪񣡯奏戈每𠳒
+爲𠸗賊浽倍又
+共爲貪色於𠁀中華
+悶񣐯塊曳干戈
+迻昆𡛔卒交和辰衝
+月娥񠒻𡛔矯公
+買𨑮𦊚歳𦟐紅当𣛟
+娘添國色頃城
+吏添𠄩𡦂才苓叱頑
+冲朝固𠬠𨉓娘
+妸朱潘國乙安每塘
+楚王𦖑𢢲𢚸鐄
+硃批遣使񠟅郎東城
+敕差户矯太卿
+役冲茄渃㐌仃朱𤽗
+月娥娘𧘇𢧚𠊚
+選㝵𣎃𠃩𠄩𨑮貢胡
+矯公񠂌旨貢胡
+𢚸𦖑񠆒敢呐孤理񠆒
+月娥冲胣如炮
+更迡񠟝𥄭仍韜式𢙇
+失情情拱变拱
+預幔咀񣀸咀𨱽񠡊𢗼
+昭君𠸗拱貢胡
+𤳄𤽗延壽񢿜񣕷朱畨
+杏元𠸗拱貢胡
+𤳄𤽗盧起񣅐讎群𥱬
+𠄩娘畧㐌沛𠫾
+񠝧爲𣦍主𠄩爲討吒
+昭君񣡰𠖈江河
+傷𢚸渃漢沛𦋦料𨉓
+杏元񣡰𠖈池灵
+傷𠊚良玉論𨉓特他
+細񣐯泊分񠒻些
+願񠡱幅像㗂它終身
+情夫婦义君臣
+情麻񠟝論朱陳字𢧚
+𠄩边使奇𠄩边
+悶񢼁共主𦬑涓恩成
+沙机񠝧𡮇辰񠣦
+以𨉓𢩾主以𢚸蜍𤤰
+矯公𢭗񣡯当愁
+𦖑昆咀哭񠋱句添煩
+呌𠓨外預帳前
+𥙩𡗶𠰺訪朱全身名
+񠟝戈񠒻役朝廷
+񠆒吒固悶押情之昆
+娘浪昆詫之昆
+巴潙另分𠅍群񠥶包
+傷吒歲鶴㐌高
+𠲖欺䕃冷𣅶񠆒別񠶀
+񠆒冲辰運添愁
+񠊛啉最永埃侯共吒
+公浪񠟝𢪀役茄
+唉安胣𥘷麻戈渃𠊚
+最񣐯㐌細夢𨑮
+沛񠟞韯所𠄩𨒒出行
+娘浪役𧘇㐌仃
+群卢𠄩𡦂恩情渚衝
+昆嗔戈𥛉六翁
+爫斎񣠫𩛷論共雲仙
+嗔朱恩񠓃援全
+防欺𠖈准黄泉及饒
+矯公別𢪀畧𡢐
+頒朱钱泊給侯迻𠫾
+六翁𦋦逴𠬠欺
+月娥𠓨達礼񠀩産床
+㝵苓沁浍連𡊨
+咹𧗱񡄒坦朱払雲仙
+񣉽𦋦幅像撩𨖲
+冲茄朱細𡌽廊調傷
+月娥奔㗂哭払
+雲仙払於񠌈鐄固咍
+񣠫㝵耒񠡡爫齋
+吏񠟅钱泊討񠊉六公
+񣟘񣗏麻񠟝﨤񣗏
+㐌仃𠬠分侍紅無緣
+自񠊉令嫁𧗱潘
+决𢚸𠖈准黄泉﨤饒
+񠟝之拱哙㗂妯
+悶卢役渃沛欧役茄
+𠬠㝵𠬠񠙟𠬠車
+𧵑尼底吏朱吒养񣃹
+𥛉耒渃񣀟乳沙
+𠿯匕辞謝𨀈𦋦阻𧗱
+各官車駕𦊚皮
+𠄼𨑮侍女蹺掑蹎𢬣
+𠄩𨑮񣐯㐌旦𣈗
+各官調񣅧迻𣦍𠖈船
+月娥倍遣金蓮
+𨖲侍親父𠖈船疎戈
+公浪胣㐌㤕車
+昆仃嘆哭麻吒添愁
+娥浪𡽫渃高溇
+自񣐯隔别坤侯𧡊吒
+身昆𧗱渃烏戈
+㐌仃𠬠浽爫蹺坦𠊚
+𠄩边南北賖񠁎
+畧嗔𠳚吏𠬠𠳒爫鏡
+囂又𩙌𠺙𦰟𣘃
+𧘇񠒻𩲉𥘷𧗱񣐯探Ɗ
+矯公紇淚乳沙
+各官埃乃𧡊麻調傷
+񠟝戈役於君王
+朱𢧚父子𠄩塘隔饒
+矯񣚇船㐌𦋦潙
+各官迻迍嵬又𨅸񣟘
+𨒒㝵𣃣細隘同
+冥又波𢌌洞又㳥滈
+𣋚񣐯񠟝別𣋚񠆒
+䏾𦝄沕又񠠟񢷍麻又
+𨕭𡗶吝理如詞
+月娥𢖵浽𩄲絲񠟝𧷺
+嘆浪箕渃奴𡽫
+景𥆾如񣅐𠊚群𠫾񠶀
+軍侯調𥄭㐌𥹰
+陳𦋦񠈜筆񠡊欧𠬠𨉓
+咏𠊚固俸𦝄清
+𤾓𠄼嗔𠳚悴情吏低
+雲仙払唉固咍
+妾願𠬠񣠨𢚸𣦍買払
+嘆耒𥙩像񠓿񣜡
+𥄮𣳔渃沚倍鐄񣡰𣦍
+金連式曳買咍
+共軍侍女𠬠排調卢
+共饒調񠟝敢呼
+啿筭謀計񠟝朱露情
+役尼񠒻役朝廷
+督官咍特乙𨉓托冤
+悶朱謹慎𤾓塘
+金蓮񠣛𥙩爫娘月娥
+詐婚𧗱渃烏戈
+埃麻拍𦲿埃麻尋蝼
+併它衝社斫牟
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+交朱步卒扶娘𧗱畨
+埃咍񠒻妸金連
+邒爫皇后渃畨於𠁀
+娥𨉓𠖈𡧲潙
+㳥神𢴿拖𠓨񣐯𣺽尼
+俸𦝄𣃣細桧𣘃
+月娥𩲉唉制񠊉陰宮
+掣包霜雪𣈘冬
+𨉓𦣰𡧲񣖔冷㳥埃咍
+񠠣音傷几討𦖑
+񠟅屍娘吏情񠊉園花
+胤𩲉娘矯月娥
+尋尼𢭗𢭸朱戈𣎃㝵
+堆𠀧𠄼女𧵆低
+𡟱񣗏𡢐拱森𡆫𠬠尼
+月娥𦀊丿醒唏
+体񠡊曳𢪀񠋱𠳒占包
+𢧚虚渚別爫牢
+悲除別劍尼񠆒投𨉓
+
+𠬠𨉓𨻫仍氷傾
+丿񠶀𡗶㐌񠊛𤑍彙東
+埃探䀡幅像夫
+𣃣枚吏﨤裴公𨄹園
+公浪娘於何方
+񠡡之麻細𡧲園花些
+踈浪陣𩙌񠊛戈
+沉船𢧚浽𨉓𦋦񠣛尼
+最沁呂𨀈細低
+嗔𠊚𤐝񢾖情尼𣦍奸
+裴公𨅸𥄮相娘
+񠟝荘臺阁拱行簮纓
+頭𡳪娘呵訴情
+月娥𥙩寔傳𨉓疎戈
+裴公𢜠逴𠓨茄
+台裙𨒻袄餒麻爫昆
+些低拱固𠬠昆
+𠸜񠒻裴儉奴群於京
+冲茄空𡛔後生
+埋麻吏﨤蜞蛉𡧲𡗶
+月娥於㐌安尼
+店又𢪀量𠬠𠁀㤕車
+𠬠卢爲渃烏戈
+𠲖𤤰扒罪吒񠓐托冤
+𠄩卢爲𡛔紅顔
+𠲖𠊚保养防筭浽夷
+月娥𨻫仍胡񠡳
+丿񠶀裴儉𠬠欺𧗱茄
+㝵又䀡𧡊月娥
+情𥢆傕仍想它𢚸春
+𧡊娘蜍幅像人
+儉䀡氏思吝懇𠳨連
+像尼牢𠏳雲仙
+񠋱𥹰蜍固灵千調夷
+娘浪爫分女兒
+𠬠勾節行沛𥱬𠓨𢚸
+𤾓񣚑朱論𡦂從
+𤯩牢托丕𠬠񣗏麻傕
+儉浪娘呐差耒
+埃曾半得麻񠡊񠆙猪
+񠮚𠊚冲癸𩙌湄
+𦉱𨑮񠋱񠙮񠢥𠸗鄧񠆒
+主東𠸗於園桃
+蜂戈𧊉吏別包饒吝
+主東𦋦塊園春
+花残蘂񠋾񠒻棱補荒
+於𠁀埃𢚁𢀭𢀨
+花春麻歇𠦳鐄坤摸
+咍之仍娓於厨
+𠬠旬񣉼禁𦊚務冷星
+冷汀𠬠隻船情
+𨑮𠄩𣷷渃迻𨉓𠓨񠶀
+埃曾默袄空袍
+咹粓空𥮊咹蔞空槁
+娘牢񠟝𢪀畧𡢐
+底揞幅像闭𥹰舌𨉓
+娘浪𠸗斈史經
+爫身昆𡛔𡦂貞爫頭
+񠟝於𠺙渃郑񠶀
+現𠊚細񠙑񠟅妯私情
+儉浪㐌斈史經
+牢空𤐝察底𨉓𦣰空
+胡陽𠸗買化񣗏
+唉群顔色宋公񠒻𣃣
+夏姬結裕課𠸗
+񠊛迻尹父最𧗱徐君
+漢初呂后當春
+񣌿񠡱髙祖册群𥱬底
+唐𠸗武后寔之
+二夭吏𥙩三思緣񠓐
+拠冲册史呐𦋦
+𠬠𠁀盃暢拱戈𠬠𠁀
+正專񠟜敢対移
+淡仙課畧歇𠁀𦋦魔
+𠊚些񠟜悶𠊚些
+拠揞幅像𩈘花守鐄
+強𥆾強絆𢚸娘
+斈隊如世񠘈払文君
+月娥別𠁂小人
+爫声筭斫脱身塊妄
+裴翁唁𣲍濁冲
+悶浪朱鄧𤯭拱昆些
+娘仃𢪀񣇐𧵆賖
+良緣解逅意񠒻緣天
+細低緣㐌𤊰緣
+𦝄清𩙌沫㩒船待埃
+𢖵句春不再來
+𧡊񠅪花𦬑𠲖埋花残
+爫之舌分紅顔
+𠄼更񣆲鳳𧜖鵉冷㳥
+望夫𠸗仍蒙񣗏
+眉𣛟悶痗𦟐紅配波
+傕又娘渚咀𦋦
+𡆫共昆老𠬠茄朱盃
+月娥車𧺀𢜠盃
+踈浪𠊚㐌恩餒闭迡
+昆񠶀敢𠳚𠳒尼
+唉嗔踸又仕𡆫姻緣
+碎𠓨𥛉像雲仙
+斎𡊨񣠫𩛷朱全始終
+吒昆𦖑呐𢜠𢚸
+𢮪茄所駐動房朱吹
+詔花񣆲躡𦊚皮
+古圖八宝慢𧗱蒸𦋦
+侈𣃣典𣅶更𠀧
+月娥𥙩筆題񠒻排詩
+粘𨖲𨕭壁𠬠詞
+񠓿芒幅像𠬠除𦋦𠫾
+詩浪
+英雄𠬠丿﨤婵娟
+責񠋱化工窖倒顛
+鐄𥒥共払它懇咘
+柳蒲分妾𨻫流連
+𧊉蜂戈𨄹默埃佐
+船栢冷汀沕𢚸專
+指𡶀誓滝񠆒固透
+𠬠念鉄𥒥付皇天
+𠄩边坡𡏧𥯓𥯌
+𣈘𣅘咏𢽙𠰃欺𦝄񣡄
+񣟘澄塘詫񠞌爲
+固昆񡄑又𤍎徐𠫾蹺
+戈滝耒吏𨖲岧
+𧍝吟吲唯蟡呌荣同
+苔𥑥蹅𥗐𤈘衝
+𣃣枚𡗶㐌𤎜𤑍彙東
+月娥𠫾㐌旦耒
+﨤尼盤石暫񠡊𢪀蹎
+𠊚𣦍𡗶坦拱񠂌
+老妑𢶢梞冲棱𠫾𦋦
+𠳨浪娘沛月娥
+呵須亘強𧗱茄񠡱些
+欺𣈘𦣰𧡊佛񠝫
+𠊛它覔保𢧚񣃹典低
+月娥半信半񠡳
+打料𥄮񣀟蹺𠫾𧗱茄
+𨀈𠓨𧡊仍弹妑
+爫藝綆𦀻񣃇񠒒麻催
+月娥停胣於耒
+自低買歇細𨆢准񠆒
+𠳨𠽄𦋦𡶀烏巢
+同񠡔񠋱淡𠫾𠓨細尼
+</poem>
+|
+<poem>
+{{số|1265}}{{khác|Thứ|Đoạn}} này {{khác|tới|đến}} thứ Nguyệt Nga,
+Hà-khê phủ ấy theo cha học hành.
+Kiều công lên chức thái khanh,
+{{khác|Sai ra ngồi quận|Chỉ sai ra huyện}} Đông-thành {{khác|trị|chăn}} dân<ref>''Chăn dân'': trị dân, cho dân yên ổn làm ăn</ref>.
+Ra tờ {{khác|đòi khắp bốn phương|khắp hết xa gần}},
+{{số|1270}}Hỏi thăm họ Lục {{khác|nguồn cơn ở đời|tìm lần đến nơi}}.
+{{khác|Dạy|Khiến}} quân đem bức thư mời,
+Lục {{khác|công vâng lệnh|ông vưng lịnh}} tới nơi dinh tiền.
+Kiều công hỏi {{khác|truyện|chuyện}} Vân Tiên,
+Lục {{khác|công nhớ tới|ông thấy hỏi}} bỗng liền khóc than.
+{{số|1275}}{{khác|Bấy lâu nghe|Thưa rằng: Nghe}} tiếng đồn vang,
+Con tôi nhuốm {{khác|bệnh|bịnh}} giữa đàng bỏ thây.
+Biệt tin từ ấy {{khác|đến|nhẫn}} nay<ref>''Nhẫn nay'': đến nay, tới bây giờ</ref>,
+Phút nghe {{khác|lời nói ngày rày lại thương|người hỏi dạ này xốn xang}}!"
+Kiều công trong dạ {{khác|thảm thương|bàng hoàng}},
+{{số|1280}}Trở vào nói {{khác|chuyện cùng|lại với}} nàng Nguyệt Nga:
+{{khác 2|"''Lục ông nói lại cùng cha.
+''Duyên con rày đã trôi hoa giạt bèo.
+''Riêng than chút phận tơ điều<ref>''Tơ điều'': tơ đỏ xe duyên</ref>,
+''Hán-giang chưa gặp Ô-kiều lại rơi''<ref>Nguyệt Nga chưa nên nghĩa vợ chồng với Vân Tiên, cũng như Chức nữ, Ngưu lang chưa kịp gặp nhau trên sông Ngân mà nhịp cầu Ô đã rơi mất, không bao giờ gặp lại được nữa</ref>".|Bản Nôm 1916 không có 4 câu này}}
+{{số|1285}}{{khác|Nga|Nàng}} rằng: "{{khác|Nhỡ lúc đường xa|Phải thiệt như lời}},
+Xin {{khác|mời họ Lục đem ra dịch đường|cha sai kẻ mời người vào trong}}".
+{{khác 2|Kiều rằng: "E sợ tiếng nàng",
+Lục ông vào chốn dịch đường ngồi xong.|Bản Quốc ngữ của Nguyễn Thạch Giang không có 2 câu này}}
+Nguyệt Nga đứng dựa bên phòng,
+Tay ôm bức tượng khóc ròng như mưa.
+Công rằng: "{{khác|Bức tượng người|Nào bức tượng}} xưa,
+{{số|1290}}Nguyệt Nga con {{khác|há|khá}} đem đưa người nhìn".
+{{khác 2|''Lục ông một buổi ngồi nhìn,
+''Tay chơn mặt mũi giống in con mình.''|Bản Nôm 1916 không có 2 câu này}}
+{{khác|Kiều công các việc nên in|Chuyện trò sau trước phân minh}},
+Lục {{khác|công|ông}} khi ấy {{khác|mới tin sự tình|sự tình mới hay}}:
+{{số|1295}}{{khác 2|''"Thương con phận bạc lắm thay,
+''Nguyền xưa còn đó con rày đi đâu?"
+''Nguyệt Nga chi xiết nỗi sầu,
+''Lục ông thấy vậy thêm đau gan vàng.
+''Kiếm lời khuyên giải với nàng:
+{{số|1300}}''"Giải cơn phiền não kẻo mang lấy sầu.
+''Người đời như bóng phù du<ref>''Phù du'': con vờ</ref>,
+''Sớm còn tối mất công phu lỡ làng<ref>''Công phu lỡ làng'': bỏ sức ra làm dang dở</ref>.
+''Cũng chưa đồng tịch đồng sàng<ref>''Đồng tịch đồng sàng'': cùng giường cùng chiếu</ref>,
+''Cũng chưa nên nghĩa tào khang đâu mà!
+{{số|1305}}''Cũng như cửa sổ ngựa qua,
+''Nghĩ nào mà ủ mặt hoa cho phiền".
+''Nàng rằng: "Trước đã trọn nguyền,
+''Dẫu thay mái tóc phải nhìn mối tơ".''|Bản Nôm 1916 không có 14 câu này}}
+Công rằng: {{khác|Việc cũ ninh ninh|Chút nặng tình xưa}},
+{{khác 2|Nhớ quên hai chữ ân tình thuở xưa.
+Bạc vàng lễ mọn xin đưa,|Bản Quốc ngữ của Nguyễn Thạch Giang không có 2 câu này}}
+{{số|1210}}{{khác|Của này làm nghĩa đền xưa ơn chàng|Bèn đem tiền bạc tạ đưa cho người}}.
+Lục {{khác|rằng: "Ơn ấy ngỡ ngàng,|ông cáo tạ xin lui:}}
+"Tôi đâu {{khác|giám|dám}} chịu {{khác|bạc vàng|của người}} làm chi?
+Ngỡ là con trẻ mất đi,
+Hay đâu {{khác|quản|cốt}} cách còn ghi tượng này.
+{{số|1215}}{{khác|Nay đà thấy được con|Bây giờ con lại thấy}} đây,
+Tấm lòng thương nhớ {{khác|cùng khuya được rồi.|dễ khuây đặng nào?}}
+{{khác 2|Ngửa trông đất rộng trời cao,
+Tre còn măng mất lẽ nào cho cân!"|Bản Nôm 1916 không có 2 câu này}}
+Lục ông từ tạ lui chân,
+{{số|1320}}Kiều Công sai kẻ {{khác|đưa hồi của cho|gia thần đưa sang}}.
+Nguyệt Nga nhuốm {{khác|bệnh nằm co|bịnh thở than}},
+{{khác 2|''Năm canh lụy ngọc xốn xang lòng vàng:
+''"Nhớ khi thề thốt giữa đàng,''|Bản Nôm 1916 không có 2 câu này}}
+{{khác|Trong mình trăm mối đã lo lại|Chưa nguôi nỗi thảm lại vương lấy}} sầu.
+{{số|1325}}{{khác|Tôi|Công}} đà chờ {{khác|được|đợi}} bấy lâu,
+{{khác|Đã|Thà}} không cho gặp buổi đầu {{khác|thì|thời}} thôi.
+Biết nhau chưa {{khác|được|đặng}} mấy hồi,
+Kẻ còn người mất trời ôi {{khác|hỡi|là}} trời.
+{{khác|Thuở|Thề}} xưa {{khác|chưa giả mấy|tạc dạ ghi}} lời,
+{{số|1330}}{{khác|Khá khen|Thương người}} quân tử biết đời nào phai.
+{{khác|Thương vì người|Tiếc thay một}} đấng anh tài,
+{{khác|Nghề|Việc}} văn {{khác|nghiệp|việc}} võ nào ai {{khác|sánh cùng|dám bì}}?
+Thương vì đèn sách {{khác|có công|lòng ghi}},
+{{khác|Bốn phương chưa được tang bồng một câu|Uổng công nào thấy tiếng gì là đâu}}!
+{{số|1335}}Thương vì hai tám tuổi đầu,
+Người đời như bóng phù du lỡ làng.
+Thương vì {{khác|chưa được|chẳng đặng}} hiển {{khác|vinh|vang}},
+{{khác|Trôi|Nước}} trôi {{khác|hoa dạt sớm|sự nghiệp hoa}} tàn công danh.
+Thương vì đôi lứa chưa thành,
+{{số|1340}}{{khác|Trữ|Vùa}} hương bát nước<ref>''Vùa hương bát nước'': bát hương và chén nước thờ</ref> {{khác|hãy|ai}} dành ngày sau.
+Năm canh chẳng ngớt {{khác|hạt|giọt}} châu,
+{{khác|Thoắt|Mặt}} nhìn bức tượng ruột đau như dần.
+{{khác|Than rằng: "Chưa được mấy hồi|Dương gian nay chẳng đặng gần}},
+{{khác|Ngày sau|Âm cung}} biết có {{khác|gặp đôi|thành thân}} chăng là?"
+{{số|1345}}Kiều công {{khác|trong trướng|thức dậy}} bước ra,
+Nghe con than {{khác|thở|khóc}} xót xa lòng vàng.
+Khuyên {{khác|con: "Thì|rằng: Con}} chớ {{khác|đa|cưu}} mang,
+Gẫm {{khác|bì|trong}} còn mất là {{khác|thường|đàng}} xưa nay.
+{{khác|Ân tình càng tưởng càng đầy|Đờn cầm ai nỡ dứt dây}},
+{{số|1350}}Chẳng qua {{khác|máy|con}} tạo đổi {{khác|xoay chẳng|xây không}} thường"
+{{khác|Nga|Nàng}} rằng: "Khôn xiết nỗi thương,
+Khi không {{khác|gẫy|gãy}} gánh giữa đường {{khác|nào|chẳng}} hay.
+Nay {{khác|đà|đã}} loan phụng {{khác|lạc|lẽ}} bầy,
+{{khác|Niêm|Nệm}} nghiêng gối {{khác|chiếc|chích}} phận này đã {{khác|ưng|cam}}.
+{{số|1355}}{{khác|Biết bao nhiêu nỗi phong trần|Trăm năm thề chẳng lòng phàm}},
+Sông {{khác|Tương|Ngân}} đưa bạn cầu {{khác|Ngân đưa|Lam rước}} người<ref>Vừa đưa chồng về lại bên kia sông Ngân, thì đã lại đến Cầu Lam rước người tình khác. Ý nói mất chồng này tìm chồng khác</ref>.
+Thân con còn đứng giữa trời,
+Xin thờ bức tượng trọn đời {{khác|thì|thời}} thôi".
+Kiều công {{khác|lòng rất|trong dạ}} chẳng vui:
+{{số|1360}}"Con {{khác|đà thủ|đành giữ}} tiết {{khác|còn xui lẽ nào|trọn đời hay sao}}?"
+Có người {{khác|chức|sang}} cả ngôi cao,
+Thái sư chức {{khác|chịu|trọng}} trong {{khác|triều|trào}} sắc phong.
+Nghe đồn con gái Kiều công,
+{{khác|Mới|Nay}} mười {{khác|bốn|sáu}} tuổi {{khác|chỉ|tơ}} hồng chưa {{khác|toan|vương}}.
+{{số|1365}}Thái sư dùng lễ vật sang,
+Mượn {{khác|mụ dung nói|người mai chước}}<ref>''Mai chước'': người làm mối</ref> kết {{khác|đường thông|đàng sui}} gia.
+Kiều công khôn ép Nguyệt Nga,
+Lễ {{khác|đưa lỡ|nghi đưa}} lại về nhà thái sư.
+Thái sư chẳng biết rộng suy,
+{{số|1370}}Đem điều oán {{khác|giận lại|hận sớm}} ghi vào lòng.
+{{khác|Phút|Xảy}} đâu {{khác|Phiên quốc giao phong|giặc mọi hành hung}},
+Ô-qua<ref>''Ô Qua'': tên ngầm chỉ giặc Qua Oa ở bể vào cướp phá miền Châu Đốc, Hà Tiên</ref> {{khác|nước ấy|quốc hiệu}} binh nhung dấy loàn.
+Đánh vào tới ải Đồng-quan,
+Sở vương {{khác|lòng sợ hỏi han|phán hỏi lưỡng ban}} quần thần:
+{{số|1375}}"Sao cho {{khác|an|vững}} nước an dân,
+{{khác|Triều trung|Các quan}} ai {{khác|có phép|biết mưu}} thần {{khác|tâu qua|bày ra}}?"
+Thái sư {{khác|nhân|nhớ}} việc {{khác|ở|cừu}} nhà,
+Vội vàng quì {{khác|gối|xuống}} tâu qua {{khác|mọi lời|ngai vàng}}:
+"{{khác|Vì|Thuở}} xưa giặc {{khác|nổi bời bời|mọi dấy loàn}},
+{{số|1380}}{{khác|Cũng vì tham sắc ở đời|Vì ham sắc tốt phá tàn}} Trung-hoa.
+Muốn {{khác|nay|cho}} khỏi {{khác|dậy can}} giặc Ô-qua,
+Đưa con gái tốt giao hòa {{khác|thì|thời}} xong.
+Nguyệt Nga là gái Kiều công,
+{{khác|Mới mười bốn tuổi|Tuổi vừa hai tám}} má hồng đương {{khác|xanh|xinh}}.
+{{số|1385}}Nàng {{khác|thêm quốc|đà có}} sắc khuynh thành,
+Lại thêm {{khác|hai chữ|rất bực}} tài {{khác|lành rất ngoan|tình hào hoa}}.
+{{khác|Trong triều có một mình nàng|Đưa nàng về nước Ô-qua}},
+{{khác|Gả cho Phiên quốc|Phiên vương ưng dạ}} ắt {{khác|an mọi đường|là bãi binh}}".
+Sở vương nghe {{khác|đẹp lòng vàng|tấu thuận tình}},
+{{số|1390}}Châu phê {{khác|khiển|dạy}} sứ {{khác|đem sang|ra dinh}} Đông-thành.
+Sắc {{khác|sai họ Kiều|phong Kiều lão}} thái khanh:
+"Việc trong nhà nước đã {{khác|dành cho|đành cậy}} ngươi,
+Nguyệt Nga nàng ấy nên người,
+{{khác|Tuyển|Lựa}} ngày tháng chín hai mươi cống Hồ".
+{{số|1395}}Kiều công vâng {{khác|chỉ cống Hồ|lịnh nhà vua}},
+{{khác|Lòng nghe nào|Lẽ nào mà}} dám nói {{khác|co lẽ|phô điều}} nào.
+Nguyệt Nga trong dạ như bào,
+Canh {{khác|chày|chầy}} chẳng ngủ những thao thức hoài.
+Thất tình {{khác|tình cũng biến cùng|trâm nọ biếng cài}},
+{{số|1400}}Dựa {{khác|màn thở ngắn thở|mình bỏ xả tóc}} dài ngồi lo:
+"Chiêu Quân xưa cũng cống Hồ,
+Bởi {{khác|ngươi|người}} Diên Thọ họa đồ {{khác|cho Phiên|gây nên}}<ref>Chiêu Quân thời Hán Nguyên Đế bị tuyển làm cung nữ. Nàng không chịu đút lót cho Mao Diên Thọ nên bị y vẽ xấu đi, vua không vời đến. Về sau bị chọn tiến vua Hung Nô</ref>.
+Hạnh {{khác|Nguyên|Ngươn}}<ref>''Hạnh Ngươn'': nhân vật truyện ''Nhị độ mai''</ref> xưa cũng {{khác|cống Hồ|chẳng yên}},
+Bởi {{khác|người|chưng}} Lư {{khác|Khởi|Kỉ}} cựu {{khác|thù|hiềm}} còn ghi.
+{{số|1405}}Hai nàng {{khác|trước|chẳng}} đã phải đi,
+Một vì ngay chúa {{khác|hai|một}} vì thảo cha.
+Chiêu Quân nhảy xuống giang hà,
+Thương {{khác|lòng nước Hán phải ra liều mình|vua nhà Hớn nàng đà quyên sinh}}.
+Hạnh {{khác|Nguyên|Ngươn}} nhảy xuống Trì-linh,
+{{số|1410}}Thương người Lương Ngọc {{khác|trọn mình được tha|duyên lành phôi pha}}.
+Tới nay {{khác|bạc phận|phận bạc}} là ta,
+Nguyện cùng bức tượng {{khác|tiếng|trót}} đà chung thân.
+Tình phu phụ nghĩa quân thần,
+{{khác|Tình mà chẳng|Nghĩa xa cũng}} trọn {{khác|cho trần chữ|ơn gần cũng}} nên.
+{{số|1415}}{{khác|Hai bên xử|Nghĩa tình nặng}} cả hai bên,
+{{khác|Muốn|Nếu}} ngay cùng chúa {{khác|nỡ|lại}} quên ơn {{khác|thành|chồng}}.
+{{khác|Sa cơ|Sao sao}}<ref>''Sao sao'': dù thế nào đi nữa</ref> một {{khác|chút thì|thác thời}} xong,
+Lấy mình {{khác|giúp|báo}} chúa lấy {{khác|lòng thờ vua|mình sự phu}}".
+Kiều công nương gối đang {{khác|sầu|lo}},
+{{số|1420}}Nghe con {{khác|thở khóc|than thở}} mấy câu thêm phiền.
+Kêu vào ngồi dựa trướng tiền,
+Lấy lời dạy {{khác|phỏng|dỗ}} cho tuyền thân danh<ref>''Thân danh'': thân mình và danh dự</ref>:
+"Chẳng qua là việc triều đình,
+Nào cha có muốn ép tình chi con".
+{{số|1425}}Nàng rằng: "Con {{khác|sá|kể}} chi con,
+Bơ vơ {{khác|lánh|chút}} phận mất còn quản bao.
+Thương cha tuổi {{khác|hạc|tác}} đã cao,
+E khi ấm lạnh {{khác|lúc|buổi}} nào biết đâu.
+{{khác|Nào trong thì vận thêm sầu|Tuổi già bóng xế nhành dâu}},
+{{số|1430}}Sớm {{khác|lầm|xem}} tối {{khác|vắng|xét}} ai hầu {{khác|cùng|cho}} cha?"
+Công rằng: "Chẳng {{khác|nghĩ|sá}} việc nhà,
+Hãy an dạ trẻ mà qua nước người.
+{{khác|Tối|Hôm}} nay đã tới {{khác|mùng|mồng}} mười,
+{{khác|Phải|Khá}} toan sắm sửa hai mươi {{khác|xuất|tống}} hành".
+{{số|1435}}Nàng rằng: "Việc ấy đã đành,
+Còn lo hai chữ ân tình chưa xong.
+Con xin {{khác|qua|sang}} lạy Lục ông,
+Làm chay bảy bữa trọn cùng Vân Tiên.
+{{khác|Xin|Ngõ}} cho ơn {{khác|nghĩa|ngãi}} vẹn {{khác|toàn|tuyền}},
+{{số|1440}}Phòng {{khác|khi|sau}} xuống chốn {{khác|hoàng|huỳnh}} tuyền gặp nhau".
+Kiều công biết nghĩ trước sau,
+{{khác|Ban|Dạy}} cho tiền bạc cấp hầu đưa đi.
+Lục ông ra rước một khi,
+Nguyệt Nga vào đặt lễ nghi sẵn sàng.
+{{số|1445}}Ngày lành {{khác|tắm gội lên|giờ ngọ đăng}} đàn,
+Ăn {{khác|về lìa|chay nằm}} đất cho chàng Vân Tiên.
+Mở ra bức tượng treo lên,
+Trong nhà cho tới {{khác|xóm làng|láng giềng}} đều thương.
+Nguyệt Nga {{khác|bôn|cất}} tiếng khóc {{khác|chàng|than}}:
+{{số|1450}}"Vân Tiên {{khác|chàng ở|anh hỡi}} suối vàng có hay!"
+Bảy ngày rồi việc làm chay,
+Lại đem tiền bạc {{khác|thảo|tạ}} rày Lục {{khác|công|ông}}:
+"Trông chồng mà chẳng {{khác|gặp|thấy}} chồng,
+Đã đành một {{khác|phận thị|nỗi má}} hồng vô duyên.
+{{số|1455}}{{khác|Từ rày lệnh gả|Rày vua gả thiếp}} về Phiên,
+Quyết lòng xuống chốn {{khác|hoàng|cửu}} tuyền {{khác|gặp|thấy}} nhau.
+Chẳng chi cũng gọi {{khác|tiếng|là}} dâu,
+Muốn lo việc nước phải âu {{khác|việc|đạo}} nhà.
+Một ngày một {{khác|cách|bước}} một xa,
+{{số|1460}}Của này để lại cho cha dưỡng già".
+Lạy rồi nước mắt nhỏ sa,
+Ngùi ngùi {{khác|từ|lạy}} tạ bước ra trở về.
+Các quan {{khác|xa|xe}} giá {{khác|bốn|bộn}} bề,
+Năm mươi {{khác|thị|thể}} nữ {{khác|theo|hầu}} kề {{khác|chân|chơn}} tay.
+{{số|1465}}Hai mươi nay đã đến ngày,
+Các quan {{khác|đều|bảo}} hộ đưa ngay xuống thuyền.
+Nguyệt Nga vội khiến Kim Liên,
+Lên {{khác|thị|mời}} thân phụ xuống thuyền {{khác|thưa|xem}} qua.
+Công rằng: "{{khác|Dạ đã|Thật dạ}} xót xa,
+{{số|1470}}Con đừng {{khác|than khóc mà|bịn rịn cho}} cha {{khác|thêm|thảm}} sầu".
+{{khác|Nga|Nàng}} rằng: "Non nước cao sâu,
+Từ {{khác|nay cách biệt|đây xa cách}} khôn hầu thấy cha.
+Thân con về nước Ô-qua,
+Đã đành một nỗi làm {{khác|theo|ma}} đất người.
+{{số|1475}}Hai {{khác|bên|phương}} nam bắc {{khác|xa|cách}} vời,
+{{khác|Trước|Chút}} xin {{khác|gửi|gởi}} lại một lời làm {{khác|gương|khuây}}.
+Hiu hiu gió thổi ngọn cây,
+Ấy là hồn trẻ về {{khác|nay|rày}} thăm {{khác|già|cha}}".
+Kiều công {{khác|hạt lệ|lụy ngọc}} nhỏ sa,
+{{số|1480}}Các quan ai nấy {{khác|thấy mà|cũng là}} đều thương.
+Chẳng qua việc ở quân vương,
+Cho nên phụ tử hai đường {{khác|cách nhau|xa xuôi}}.
+{{khác|Kiều buồm|Buồm trương}} thuyền {{khác|đã ra|vội tách}} vời,
+Các quan đưa đón ngùi ngùi đứng trông.
+{{số|1485}}Mười ngày {{khác|vừa|đã}} tới ải Đồng,
+Mênh mông {{khác|bể|biển}} rộng đùng đùng sóng xao.
+{{khác|Hôm|Đêm}} nay chẳng biết {{khác|hôm|đêm}} nào,
+Bóng trăng {{khác|vắt vắt|vằng vặc}} bóng sao mờ mờ.
+Trên trời lặng lẽ như tờ,
+{{số|1490}}Nguyệt Nga nhớ nỗi {{khác|mây|tóc}} tơ chẳng tròn.
+Than rằng: "{{khác|Kia|Nọ}} nước {{khác|nọ|kìa}} non,
+{{khác|Cảnh nhìn như cũ|Kiểng thời thấy đó}} người còn {{khác|đi|về}} đâu?"
+Quân hầu đều ngủ đã lâu,
+{{khác|Trần|Lén}} ra {{khác|dở bút ngồi âu|mở bức rèm châu}} một mình:
+{{số|1495}}"Vắng người có bóng trăng thanh,
+Trăm năm xin {{khác|gửi|gởi}} chút tình lại đây.
+Vân Tiên {{khác|chàng|anh}} hỡi có hay?
+Thiếp nguyền một tấm lòng ngay với chàng".
+Than rồi lấy tượng vai mang,
+{{số|1500}}Nhắm dòng nước chảy vội vàng nhảy ngay.
+Kim Liên thức dậy mới hay,
+Cùng quân {{khác|thị|thể}} nữ một bầy đều lo.
+Cùng nhau {{khác|đều|lặng}} chẳng dám hô,
+Thầm toan mưu kế chẳng cho {{khác|lộ|lậu}} tình:
+{{số|1505}}"Việc này là việc triều đình,
+Đốc quan hay {{khác|được|đặng}} ắt mình thác oan.
+Muốn cho cẩn {{khác|thận|nhiệm}} trăm {{khác|đường|đàng}},
+Kim Liên thế lấy làm nàng Nguyệt Nga.
+Trá hôn về nước Ô-qua,
+{{số|1510}}Ai mà vạch lá ai mà tìm sâu?"
+Tính {{khác|đà|rồi}} xong {{khác|xã|xả}} chước mầu,
+{{khác 2|''Phút nghe thuyền đã đến đầu ải quan.
+''Đốc quan xe giá sửa sang,''|Bản Nôm 1916 không có 2 câu này}}
+{{khác|Giao cho bộ tốt phù|Kiệu trương lọng phụng rước}} nàng về Phiên.
+{{số|1515}}{{khác|Ai|Nào}} hay {{khác|là ả|tì tất}} Kim Liên,
+Đặng làm hoàng hậu nước Phiên {{khác|ở|một}} đời.
+Nguyệt Nga {{khác|mình|nhảy}} xuống giữa vời,
+Sóng thần {{khác|dìu|đưa}} đẩy vào {{khác|nay|nơi}} bãi {{khác|này|rày}}.
+Bóng trăng vừa {{khác|tới|khuất}} ngọn cây,
+{{số|1520}}Nguyệt Nga hồn hãy chơi rày âm cung.
+Xiết bao sương tuyết đêm đông,
+Mình nằm giữa bãi lạnh lùng ai hay?
+Quan-âm thương {{khác|kẻ|đấng}} thảo ngay,
+{{khác|Đem thây|Bèn đem}} nàng lại {{khác|tình|bỏ}} rày vườn hoa.
+{{số|1525}}Dặn {{khác|hồn|rằng}}: "Nàng {{khác|Kiều|hỡi}} Nguyệt Nga!
+Tìm nơi nương {{khác|tựa|náu}} cho qua tháng ngày.
+Đôi ba năm nữa gần đây,
+Vợ chồng {{khác|sau|sao}} cũng sum vầy một nơi".
+Nguyệt Nga giây phút tỉnh hơi,
+{{số|1530}}{{khác|Thể ngồi dậy|Định hồn mới}} nghĩ mấy lời chiêm bao.
+Nên hư chưa biết làm sao,
+Bây giờ biết kiếm {{khác|nơi nao đầu mình|chốn nào dung thân}}?
+
+Một mình luống những bâng khuâng,
+Phút đâu trời đã {{khác|sớm|rạng}} hừng vừng đông.
+{{số|1535}}{{khác|Ai thăm xem|Một mình mang}} bức tượng chồng,
+{{khác|Vừa may|Xảy đâu}} lại gặp Bùi {{khác|công|ông}} dạo vườn.
+{{khác|Công|Ông}} rằng: "Nàng ở hà phương,
+Việc chi mà tới {{khác|giữa|trong}} vườn hoa ta?"
+{{khác|Thưa|Nàng}} rằng: "Trận gió hôm qua,
+{{số|1540}}Chìm thuyền {{khác|nên|đến}} nỗi mình ra thế này.
+Tối tăm {{khác|lỡ|sẩy}} bước tới đây,
+Xin {{khác|người soi xét tình này ngay gian|soi xét tới thơ ngây lạc đàng}}".
+Bùi {{khác|công|ông}} đứng nhắm tướng nàng,
+Chẳng trang đài các cũng hàng trâm anh.
+{{số|1545}}Đầu đuôi {{khác|nàng há tỏ|han hỏi sự}} tình,
+{{khác|Nguyệt Nga lấy thực chuyện|Nàng bèn lời thiệt việc}} mình {{khác|thưa|bày}} qua.
+Bùi {{khác|công|ông}} mừng rước {{khác|vào|về}} nhà,
+Thay {{khác|quần|xiêm}} đổi áo nuôi mà làm con.
+{{khác|"Ta đây cũng có một con|Rằng: Ta sanh đặng chồi non}},
+{{số|1550}}Tên là Bùi Kiệm {{khác|nó|hãy}} còn ở kinh.
+Trong nhà không gái hậu sinh,
+{{khác|May mà lại|Ngày nay đặng}} gặp {{khác|kì|minh}} linh {{khác|giữa|phước}} trời".
+Nguyệt Nga ở đã an nơi,
+Đêm đêm nghĩ lượng {{khác|một|việc}} đời {{khác|xót|gần}} xa.
+{{số|1555}}Một lo {{khác|vì|về}} nước Ô-qua,
+E vua bắt tội cha già {{khác|thác|rất}} oan.
+Hai lo {{khác|vì|phận}} gái hồng nhan,
+{{khác|E người|Sợ khi}} bảo dưỡng {{khác|phòng|mưu}} toan {{khác|nỗi|lẽ}} gì<ref>E rằng người che chở và nuôi nấng mình có mưu toan gì?</ref>:
+Nguyệt Nga luống những {{khác|hồ nghi|sầu bi}},
+{{số|1560}}{{khác|Phút|Xảy}} đâu Bùi Kiệm {{khác|một|tới}} khi về nhà.
+{{khác|Ngày|Từ}} ngày {{khác|xem thấy|thấy mặt}} Nguyệt Nga,
+{{khác|Tình riêng thôi những tưởng đà lòng xuân|Đêm đêm trằn trọc phòng hoa mấy lần}}.
+Thấy nàng thờ bức tượng nhân,
+{{khác|Kiệm xem thị tứ lần khân|Nghiệm trong tình ý dần lân}}<ref>''Dần lân'': lân la dần dần</ref> hỏi liền:
+{{số|1565}}"Tượng này sao giống Vân Tiên?
+{{khác|Mấy|Bấy}} lâu thờ có linh thiêng {{khác|điều|đều}} gì?"
+Nàng rằng: "Làm phận nữ nhi,
+Một câu {{khác|tiết hạnh|chánh tiết}}<ref>''Chánh tiết'': trinh tiết, ngay thẳng</ref> phải ghi vào lòng.
+Trăm năm cho {{khác|trọn chữ|vẹn đạo}} tòng,
+{{số|1570}}Sống sao thác vậy một chồng mà thôi".
+Kiệm rằng: "Nàng nói sai rồi,
+Ai từng bán {{khác|được|đắt}} mà ngồi chợ trưa?
+Làm người trong cõi gió mưa,
+Bảy mươi mấy mặt {{khác|trải|người}} xưa {{khác|đặng|thấy}} nào.
+{{số|1575}}Chúa {{khác|đông xưa|xuân còn}} ở vườn đào,
+Ong qua bướm lại biết bao nhiêu lần.
+Chúa đông ra khỏi vườn xuân,
+Hoa tàn nhụy rữa {{khác|là|như}} rừng bỏ hoang.
+Ở đời ai cậy giàu sang,
+{{số|1580}}{{khác|Hoa|Ba}} xuân<ref>''Ba xuân'': ba tháng xuân, tuổi xuân</ref> {{khác|mà|mòn}} hết, ngàn vàng khôn mua.
+Hay chi {{khác|những|như}} vãi ở chùa,
+Một {{khác|tuần|căn}} cửa {{khác|cấm|khép}} bốn mùa lạnh tanh.
+{{khác|Lênh đênh|Linh đinh}} một chiếc thuyền tình,
+Mười hai bến nước {{khác|đưa|biết}} mình vào đâu?
+{{số|1585}}Ai từng mặc áo không {{khác|bào|bâu}}<ref>''Bâu'': cổ áo</ref>,
+Ăn cơm không đũa ăn trầu không cau?
+Nàng sao chẳng nghĩ trước sau,
+{{khác|Để|Giữ}} ôm bức tượng bấy lâu thiệt mình".
+Nàng rằng: "Xưa học sử kinh,
+{{số|1590}}Làm thân con gái chữ trinh làm đầu.
+Chẳng {{khác|ưa|phen}} thói nước Trịnh đâu<ref>''Chẳng phen'': chẳng bắt chước. ''Thói nước Trịnh'': thói tà dâm như trai gái nước Trịnh trèo tường đón ngõ rủ rê nhau ra nơi đồng nội để thỏa lòng dục</ref>,
+Hẹn người tới {{khác|cửa đem|giữa vườn}} dâu {{khác|tư|tự}} tình".
+Kiệm rằng: "Đã {{khác|học|biết}} sử kinh,
+Sao không soi xét để mình {{khác|nằm|ngồi}} không.
+{{số|1695}}Hồ-dương xưa mới góa chồng,
+{{khác|Hãy còn|Còn mơ}} nhan sắc Tống công {{khác|là|cũng}} vừa<ref>Công chúa Hồ Dương chồng chết, phải lòng Tống Hoằng</ref>.
+Hạ Cơ<ref>''Hạ Cơ'': con gái Trịnh Mục Công, xinh đẹp, lẳng lơ, có chồng mà vẫn một lúc ngoại tình với nhiều người</ref> {{khác|kết dụ thuở xưa|lớn nhỏ đều ưa}},
+Sớm đưa Doãn Phủ, tối {{khác|về Từ|ngừa Trần}} quân.
+{{khác|Hán|Hớn}} xưa Lữ hậu {{khác|đương|thanh}} xuân,
+{{số|1600}}{{khác|Sánh cùng|Còn vừa}} Cao tổ {{khác|sách còn ghi đây|mấy đành Dị Ki}}<ref>[[w:Lã Hậu|Lữ Hậu]]: vợ [[w:Hán Cao Tổ|Hán Cao Tổ]]. Cao Tổ mất, Lữ Hậu tư thông với Dị Ki (Thẩm Tự Cơ) cho Tự Cơ làm tả thừa tướng để tiện bề chung chạ</ref>.
+Đường xưa Võ Hậu thiệt {{khác|chi|gì}},
+{{khác|Nhị Yêu lại lấy|Di Tôn khi trẻ}} Tam Tư {{khác|duyên|lúc}} già<ref>[[w:Võ Tắc Thiên|Võ Hậu]] thông tình với hai anh em Trương Xương Tông và Trương Dịch Chi (tức Di Tôn, Tam Tư)</ref>.
+Cứ trong sách {{khác|sử|vở}} nói ra,
+Một đời {{khác|vui|sung}} sướng cũng qua một đời.
+{{số|1605}}{{khác|Chính chuyên chẳng dám đổi dời|Ai ai cũng ở trong trời}},
+{{khác|Đạm Tiên thuở trước|Chính chuyên trắc nết}}<ref>''Chính chuyên'': một bề tiết hạnh. ''Trắc nết'': mất hết</ref> {{khác|hết đời ra|chết thời cũng}} ma.
+Người ta chẳng {{khác|muốn|lấy}} người ta,
+{{khác|Cứ ôm bức tượng mặt hoa thủ vàng,|Người ta đâu lấy những là tượng nhân?}}
+{{khác|Càng nhìn càng bện lòng nàng|Cho nên tiếc phận hồng nhan}},
+{{số|1610}}Học {{khác|đòi|đời}} Như {{khác|Thế|Ý}} vẽ chàng Văn Quân<ref>Nàng Như Ý sau khi cứu Văn Quân thoát nạn, đem lòng yêu chàng, vẽ hình chàng. Sau hai người lấy nhau (tuồng cổ)</ref>".
+Nguyệt Nga biết đứa tiểu nhân,
+Làm thinh toan chước thoát thân {{khác|khỏi vòng|cho rồi}}.
+Bùi ông ngon ngọt {{khác|đục trong|trau dồi}},
+Muốn {{khác|rằng|nàng}} cho đặng sánh {{khác|cùng|đôi}} con {{khác|ta|mình}}:
+{{số|1615}}"{{khác|Nàng đành nghĩ ngợi|Làm người chấp nhứt}}<ref>''Chấp nhứt'': câu nệ về một lẽ</ref> {{khác|gần xa|sao đành}},
+{{khác|Lương duyên giải cấu ý là duyên thiên|Hễ là lịch sự có kinh có quyền}}<ref>Hễ là người trải đời thì phải biết cả chấp kinh (tuân thủ nguyên tắc) lẫn tòng quyền (vượt ngoài nguyên tắc)</ref>.
+Tới đây duyên đã bén duyên,
+Trăng thanh gió mát cắm thuyền đợi ai?
+Nhớ câu: Xuân bất tái lai,
+{{số|1620}}{{khác|Thấy|Ngày}} nay hoa nở e mai hoa tàn.
+Làm chi thiệt phận hồng nhan,
+Năm canh gối phụng {{khác|chăn|màn}} loan lạnh lùng.
+Vọng phu xưa {{khác|những mong|cũng trông}} chồng,
+{{khác|Mày|Ngày}} xanh mòn mỏi má hồng phôi pha.
+{{số|1625}}Thôi thôi {{khác|nàng|khuyên}} chớ thở ra,
+Vầy<ref>''Vầy'': sum họp</ref> cùng con lão một nhà cho {{khác|vui|xuôi}}".
+Nguyệt Nga {{khác|xa thắm|giả dạng}} mừng vui,
+Thưa rằng: "Người {{khác|đã ơn|có công}} nuôi bấy chầy.
+{{khác|Con đâu|Tôi xin}} dám {{khác|gửi|gởi}} lời này,
+{{số|1630}}Hãy {{khác|xin|tua}}<ref>''Tua'': nên phải</ref> {{khác|chậm|châm}} chậm sẽ vầy {{khác|nhân|nhơn}} duyên.
+Tôi {{khác|vào|xin}} lạy {{khác|tượng|tạ}} Vân Tiên,
+Chay đàn bảy bữa cho tuyền {{khác|thủy|thỉ}} chung".
+Cha con {{khác|nghe|thấy}} nói mừng lòng,
+Dọn nhà sửa {{khác|trú|chỗ}} động phòng cho xuê.
+{{số|1635}}Chiếu hoa gối {{khác|niếp bốn|sách bộn}} bề,
+{{khác|Cổ|Cỗ}} đồ bát {{khác|bảo|bửu}} {{khác|mượn về|chỉnh tề}} chưng ra<ref>''Gối sách'': gối gấp nhiều lớp, có thể chồng lên nhau mà ngồi dựa. ''Bát bửu'': tám vật quý là gươm, giáo, búa... bằng đồng hay bạc để bày cho thêm sang trọng</ref>.
+{{khác|Xẩy|Xảy}} vừa {{khác|đến|tới}} lúc canh ba,
+Nguyệt Nga lấy bút đề {{khác|là bài|và câu}} thơ.
+{{khác|Niêm lên trên vách|Dán trong vách phấn}} một tờ,
+{{số|1640}}Vai mang bức tượng {{khác|một|kịp}} giờ ra đi.
+{{khác 2|Thơ rằng:
+"''Anh hùng một phút gặp thuyền quyên,
+''Trách mấy hóa công khéo đảo điên,
+''Vàng đá cùng chàng đà gắn bó,
+''Liễu bồ phận thiếp luống lưu liên,
+''Bướm ong qua dạo mặc ai tá,
+''Thuyền bách lênh đênh vẫn lòng chuyên,
+''Chỉ núi thề sông nào có thấu,
+''Một niềm sắt đá phó hoàng thiên''".|Bản Quốc ngữ của Nguyễn Thạch Giang không có bài thơ này}}
+Hai bên bờ bụi rậm rì,
+Đêm khuya vắng vẻ {{khác|nhầm|gặp}} khi trăng lờ.
+{{khác|Trông|Lạ}} chừng đường sá bơ vơ,
+Có {{khác|con đom đóm|bầy đôm đốm}} sáng {{khác|chờ|nhờ}} đi theo.
+{{số|1645}}Qua {{khác|sông|truông}} rồi lại lên đèo,
+Dế {{khác|ngâm giăng|kêu giắng}} giỏi {{khác|ve kêu vang đồng|sương gieo lạnh lùng}}.
+{{khác|Đầy|Giày}} sành đạp sỏi<ref>Giầy xéo lên sành, đạp lên sỏi</ref> {{khác|liệt|thẳng}} xông,
+Vừa may trời đã {{khác|rạng hừng vầng đông|vừng đông lố đầu}}.
+Nguyệt Nga đi {{khác|đã đến rồi|đặng hồi lâu}},
+{{số|1650}}{{khác|Gặp|Tìm}} nơi bàn thạch {{khác|tạm ngồi|ngỏ hầu}} nghỉ {{khác|chân|chưn}}.
+Người ngay trời {{khác|đất|phật}} cũng {{khác|vâng|vưng}},
+Lão bà chống gậy trong rừng {{khác|đi|bước}} ra.
+Hỏi rằng: "Nàng phải Nguyệt Nga,
+Khá tua<ref>''Khá tua'': phải nên</ref> gắng gượng về nhà cùng ta.
+{{số|1655}}Khi {{khác|đêm|khuya}} nằm thấy Phật bà,
+Người đà mách bảo nên già {{khác|đến|tới}} đây".
+Nguyệt Nga bán tín bán nghi,
+Đành liều nhắm mắt theo đi về nhà.
+Bước vào thấy những đàn bà,
+{{số|1660}}Làm nghề {{khác|canh cửi|bô vải}} lụa là mà thôi.
+Nguyệt Nga đành dạ ở rồi,
+Từ đây mới {{khác|hết tới lui|biết nổi trôi}} chốn nào.
+Hỏi thăm ra {{khác|núi|chốn}} Ô-sào,
+{{khác|Đồng-quan|Quan san}} mấy dặm đi vào tới nơi<ref>Nguyệt Nga đã trôi dạt tới chốn cửa ải và núi non, xa xôi cách trở</ref>!
+</poem>
+|}
+
+{{chú thích cuối trang}}
+
+[[Thể loại:Lục bát]]
+
+##### Lục Vân Tiên (bản Nôm 1916)/IV (bản sửa 78259, 2019-11-27T15:50:18Z)
+{{Chất lượng vk|100%}}{{đầu đề
+ | tựa đề     = [[../]]
+ | tác giả    = Nguyễn Đình Chiểu
+ | dịch giả   = 
+ | năm        = 
+ | phần       = IV
+ | trước      = [[../III|III]]
+ | sau        = 
+ | ghi chú    = 
+}}
+
+{| align="center"
+! Chữ Nôm
+! Tiếng Việt
+|- valign="top"
+|
+<poem>
+次尼細次𦋦𠁀
+云仙課畧於尼厨廛
+姅𣈘𦣰𧡊翁仙
+񠟅朱񣕇茦񣀟連𤎜𦋦
+計自染病塘賖
+典񣐯計吏啐它𦊚𠄼
+歳吒񣐯㐌𠄼𠄻
+郑𢚸𢖵旦潭又淚沙
+雲仙阻吏圭茄
+漢明迻塊𠄼𠀧淡塘
+仙浪些吏故鄕
+恩饒𡢐﨤科塲仕咍
+明浪񣐯本񠟝埋
+㝵𠸗莫沛案苔遁𠫾
+敢񠶀排𩈘𦋦詩
+㐌仃𠄩𡦂歸依厨尼
+仙浪志鄧傘𩄲
+㝵𡢐拱併森𡆫買饒
+𦊚𢆥噷唿醬蒌
+苦񣛦群𦬑𢀨𢀭𦬑񠂚
+𣅶虚拱固𣅶𢧚
+勸𤽗񣘋胣朱𥾽討𣦍
+漢明於吏奄𩄲
+雲仙𧗱𠬠𣎃迡細尼
+六翁渃񣀟𣻆淶
+埃咍昆𤯩𨕭𠁀共吒
+𥯎廊注博𧵆賖
+調𢜠𧼋細秩茄𠳨𠽄
+翁浪啐㐌𦊚𢆥
+昆芒疾病咹𦣰尼񠆒
+仙浪患񠝦掣包
+媄碎墳墓尼񠆒㐌安
+達𦋦礼物産床
+讀排文祭畧盘銘生
+𣷮鐄𩲉媄固灵
+証朱昆𥘷𢚸誠㝵񣐯
+想皮源渃桧核
+功高𠦳丈恩苔𠃩𦝄
+推𠊚𦣰這哭𣒣
+𠄩𨑮𦊚討񠟝朋𠁀𠸗
+雲仙渃񣀟如湄
+祭耒吏𠳨񠡡𠸗於茄
+翁浪固矯月娥
+泊鐄񠟅𢩾񣊀茄鄧吹
+洳娘𢧚買𦋦皮
+񠟝之苦𩛜於圭虚耒
+雲仙𦖑呐唉喂
+蠲情𢪀吏𠬠囬𦀊𥹰
+𠳨浪娘𧘇於񠶀
+朱碎細妬答句恩情
+六翁哙񠡡朝廷
+頭𡳪𡀯񡄋訴情񠡱仙
+矯公𣈙於西川
+拱爲縸佞񠁖權𧻐𦋦
+仙浪感񠓃月娥
+碎吀戈妬𠽄吒娘共
+西川買淡𣦎衝
+細尼𦋦񣀟矯公哭連
+娘群扵准渃畨
+別牢﨤特云仙𣇜尼
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+矯公遣於吏低
+𣋚埋𧡊񠙮朱虧񣠨𢚸
+雲仙於𠬠𢆥𣳔
+温潤經史底防񠒾詩
+侈𦖑𣈙㐌典期
+雲仙𠓨񠐛嗔𠫾應場
+𧗱茄辝謝嚴堂
+京師𠦳淡𠬠塘𣦎񠒾
+雲仙中状元科
+𢪀񠒾𢆥子寔񠒻𢆥񣐯
+課𠸗柴呐叱咍
+北方﨤𤝞񠒾𣈙𢧚名
+雲仙𠓨謝朝廷
+令頒帶帽朱荣皈𣈙
+侈𦖑信賊畨西
+兵𡆫外隘㐌苔兎山
+楚王判畧凱鐄
+状元񠒾飭擛乱朱衝
+状元跪畧陛𧏵
+嗔朱𠬠將饒񠡱提兵
+固𠊚户漢𠸜明
+飭当項羽孟鯨張飛
+㝵𠸗縸案苔𠫾
+񣐯𧗱於𡶀翠微隐𠇮
+楚王判畧朝廷
+𠰺𦋦他罪漢明隊𧗱
+先鋒𠄩𡦂旗題
+漢明𣈙特預掑雲仙
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+調񠟅兵馬𠫾連
+衝霜蹅雪細沔隘関
+边畨𠄩將堂又
+𠬠払火虎𠬠払水竜
+吏添骨突元戎
+񣀟韜𩅘񣇩相凶𨔍𨓡
+漢明񠒾飭先鋒
+打񠡱火虎水竜𠬠回
+漢明𢭄𠖈雷霆
+𠄩払調沛𠬠辰𠇮亡
+元戎骨突浽衝
+𠄩𤽗񠈒鈽打񠡱漢明
+漢񠒾飭孟敵鯨
+𧡊払化法秩𠇮𧼋𨆢
+雲仙頭隊金魁
+𢬣扲超泊𠇮񠡊馭烏
+𠬠𠇮𥄮陣衝無
+񠡱𤽗骨突打朱最㝵
+倍横𢮿馭朋񣐯
+傳軍以𧖱題𣦍𦰟旗
+𠀧軍劍敎調抒
+火魔䀡𧡊𠬠除調散
+法񠒾骨突驚惶
+𤇊又浮陣打񠡱雲仙
+雲仙𨀈細陣前
+共𤽗骨突打連最㝵
+沙机𠬠丿𧼋𣦍
+状元逐馭及𣈙𢬭蹺
+񠢥戈𣃣鄧񣠫岧
+感傷骨突運𠨪奈包
+𧼋昂戈𡶀烏巢
+<!--thiếu 1 câu-->
+状元鉆骨突耒
+頭撩古馭𪔠回收軍
+諸軍𦊚費調㖫
+𡗶它最񣞿別澄𧵆賖
+冲𨉓㐌𩛜㤕𢚷
+𠬠𨉓冲𡶀別𦋦𡉦񠆒
+𡏦𨒺冲𡶀烏巢
+姅店盘論塘𠓨𡉦𦋦
+
+次尼細次月娥
+於低併它欣𠀧𢆥耒
+𣈘𣈗炵𦰟畑𡎢
+񠟝咍冲胣徘徊𡀯之
+񠠣音𢈱畧群𥱬
+吹𢧚胣妾喓𠻗待𢙇
+㐌停𥒥񠠤鐄派
+㐌仃𠖈准泉񠊀﨤饒
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+月娥渚掣浽愁
+侈𦖑岳馭於񠶀細茄
+呌浪埃於冲茄
+塘𧗱񠡔隘指𦋦朱𨉓
+月娥𡎢𢜝爫清
+状元𠖈馭𢬣[?] 𢭹𠓨
+老妑曳𠳨𠊚񠆒
+店𣅘𨔍𩈘敢𠓨茄些
+浪碎國状楚家
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+爲蹺擛賊烏戈落塘
+老妑𦖑呐驚惶
+尖蒌渃倍鐄񠂌𦋦
+状元𡎢𥄮月娥
+兑𥆾幅像𢚸它生񠡳
+𠳨浪像𧘇像之
+𠰙埃窖𡳒容񠀩񡄌𨉓
+頭𡳪渚訴事情
+老妑呵呐姓名朱詳
+老妑񠟝敢呐奸
+像尼本寔񣗏娘𡎢低
+状浪娘𨁯吏低
+呐冲𠸜户像尼些𦖑
+月娥胣唉胡񠡳
+𥆁𥆾從񠙮吏𠲖𨔍𠊚
+𡎢枝𢬣袄虎𤽗
+状元䀡𧡊𠲶唭𠬠欺
+爫牢娘񠟝呐𠫾
+買𢈱些𠳨񠤼夷񠟝𦋦
+月娥𧡊𠳨疎戈
+𠊚冲幅像𠸜񠒻雲仙
+払它𧗱准九泉
+妾爲傷𢖵另沔𩙌𦝄
+状元欺𧘇𠳨㕫
+񣗏񠒻𠸜𧘇𡞕񠒻𠸜之
+月娥訴事𠬠欺
+状元倍𡲤𠖈跪𥿺𢬣
+疎浪񣐯﨤娘低
+嗔迻𦊚񠐛仕排源干
+񠋱𠳒誓海盟山
+芒恩畧沛謝恩朱耒
+雲仙本寔𠸜碎
+﨤饒񣐯㐌匪囬約񢀏
+月娥榜浪巴񠁎
+姅𢜠姅𢜝姅疑浪畨
+疎浪払沛雲仙
+呐𦋦𣅶畧根源仍񠒻
+状元呐昔𠸗𦋦
+月娥欺意哭和如湄
+恩情強計強唹
+当群盘泊𡗶𣃣𤎜𦋦
+侈𦖑軍喝񠢃移
+𦊚皮坡𦹷調𡆫干戈
+状元連馭阻𦋦
+𦰟旗題𡦂𠸜񠒻漢明
+漢明欺𧘇仃兵
+英㛪𢜠𠴊訴情񠡱饒
+明浪良嫂於񠶀
+朱㛪𦋦񣀟姉妯񠣛񠆒
+状元񠟅漢明𠓨
+月娥𨅸曳𠰘嘲貴員
+明浪想姉於畨
+决񠟅兵馬細沔烏戈
+񣐯它森合𠬠茄
+擛它安賊欧񠠥囬朝
+状浪娘併爫牢
+娘浪英唉囬朝奏𨖲
+仰񣟘量𢌌皮𨕭
+嗔他罪畧買𢧚仍񠒻
+状元辝謝老妑
+吲𠻀𠳚吏月娥𣈜񠊉
+些辰𥙩幅像尼
+奏戈塊罪逴𣦍𧗱茄
+仙明𠄩馭阻𦋦
+񠟅兵阻吏朝񠠥𠬠皮
+楚王𦖑状元𧗱
+朱官𦋦逴𠓨掑边凱
+楚王𨀈𠖈金階
+𢬣񠂌񣕇𨢇賞才状元
+判浪朕𢜝渃畨
+固𤽗骨突法仙𨔍𨓡
+񣐯麻除骨突衝
+寔𡗶生状𢩾冲渃茄
+񠂎油畧固状𦋦
+爫之典浽月娥貢胡
+令傳待宴朝都
+咹𢜠񠊉㐌西烏擛耒
+状元跪奏𠬠囬
+月娥各傳頭𡳪𤑟𤉜
+楚王𦖑奏根原
+判浪朕想娘群於畨
+񠟝񠡳娘貝状元
+񠡱饒課畧泣縁𣅶頭
+太師畧陛連奏
+西畨曳賊閉𥹰拱爲
+詐婚怨񣅐群𥱬
+月娥娘意罪欺㐌仃
+太師温奏朝廷
+񠆒根原畧事情仍之
+状元𦋦畧陛跪
+𤼸𨖲幅像𠬠欺爫憑
+楚王䀡像判浪
+月娥貞節共朋𠊚𠸗
+於𠁀牢񠟝別馭
+少之昆𡛔麻迻細娘
+油朱日月𤑟𤉜
+坤𤐝𡊱挹拱芒㗂𠁀
+𠖈𡗶埃敢改𡗶
+񠡡尼爲朕𦖑𠳒太師
+状元奏事太師
+爫碎񠟝鄧吏私怨񠢀
+加添浽񡄍郑歆
+郑歆課畧謀񠢀害碎
+񣐯㐌𤑟񠙮佞耒
+仰𥉩量圣栽培񠣛񠆒
+楚王陳判冲朝
+<!--Bản Nôm 1916 không có-->
+<!--Bản Nôm 1916 không có-->
+太師悶併理񠆒㝵𡢐
+咍񠒻董卓謀溇
+餒񣟘吕布防欧漢權
+咍񠒻元載謀𥢆
+餒񠾈雀彦蒙專茄唐
+咍񠒻安石𠺙奸
+餒񠾈秦卞防筭宋朝
+𠁀𠸗碎佞別包
+太師㐱固恪񠆒曹喂
+筭專倚𡄎嵬𡗶
+𧡊𠊚忠正劍𢈱񠖚坡
+典񣐯買訴正邪
+拱爲課畧在些𨇒用
+傕匕些拱𢌌容
+太師拮聀𧗱共民間
+郑歆񠒻񣁏暴残
+交朱囯状默筭法刑
+月娥񠒻𡛔忠貞
+敕封郡主顕荣朱娘
+矯公復聀太卿
+吏封巡撫東城治民
+状元寔等良臣
+敕封相囯畧行公卿
+
+漢明封聀縂兵
+英㛪𢜠謝丹庭調𨆢
+户王户漢户裴
+共饒㕵𨢇調盃調唭
+状浪嗔𠳨𠬠𠳒
+郑歆罪畧各𠊚併牢
+左刀引郑歆𠓨
+񠙮𥆾𧡊伴𠲶嘲浪英
+明浪埃曼呌英
+畧它񠟅𠺙񠟝苓辰傕
+引𦋦鉆郭朱耒
+底之𣘃񣀟苦𡎢錦肝
+񠏑浪英渚呐昂
+折𧋆埃用鎌鐄爫之
+𠸗񣐯񠋱𠁂񠠬񠀩
+油朱奴𤯩爫之成身
+歆浪洳量大人
+本碎買曳𠬠吝嗔容
+状浪些𨅸英雄
+񠆒埃固𣩁𠁂񠡱爫之
+傕又些拱𢌌推
+傳軍񣉽𨴦𨒻𠫾朱耒
+郑歆塊𣩂𢜠盃
+倍鐄跪𥛉嗔𨆢𦋦𧗱
+群𤽗裴儉񣆬羝
+虎𤽗告病嗔𧗱矯𥹰
+漢明子񠏑𠓨奏
+嗔迻國状及朝荣歸
+𠬠𤽗裴儉񠟝𠫾
+冲𢚸它𢢆拱爲虎台
+状元車駕倍鐄
+差軍户𧗱逴娘月娥
+泊鐄񠟅謝老妑
+逴娘迻細𣦎戈東城
+網條梇񣇩𦆆𣛟
+状元子񠏑漢明𨕭塘
+郑歆𧗱細寒江
+㳥神浽曳船払沉𦖑
+郑歆沛񠢙𠽆屍
+寔𡗶果报理尼叱㕰
+爫𠊚񠟝𢪀畧𡢐
+謀溇吏默莫祸溇񠟝迡
+小童畧𡨹墓尼
+㝵戈𣎃論㐌苔𠀧𢆥
+碎𠫾勸教買𢆥
+併񠟅骸骨𧗱𠽄主茄
+嫌爲񠟝固𠊚些
+唉群疎矧𠓨𦋦渚𧗱
+状元𣃣細大堤
+傳軍𩂏壙祭兮童𠸗
+想情師弟過唹
+拱爲户郑課𠸗謀񠢀
+讀文配動冲𢚸
+𠄩行渃񣀟𣳔又如湄
+侈񠶀𡗶坦窖迻
+小童𧼋細𨅸𣃣𠬠边
+𥄭𠓨牌位𧡊𠸜
+郑𢚸童買哭𨕭闭除
+状元𥄭吏承唹
+姅信浪伵姅񠡳浪麻
+𢬣捞渃񣀟𨀈𦋦
+小童𡥵於񠶀麻細低
+辰昆呵呐񠡱柴
+根由渚𤑟故尼爫牢
+小童達񣡯奏𠓨
+闭𥹰𨻫𠹾音耗汜油
+排𠳒叙事𡳪頭
+𠀧𢆥𨻫𠹾惨愁細񣐯
+悲除伵㐌﨤柴
+荣花𠬠課森[?]干牟
+状元車駕𠖰連
+丿񠶀㐌細𧵆沔秦江
+武公自𠖈𣷮鐄
+彩鵉񠡱媒瓊荘𤴬愁
+媄昆仍莽卢欧
+𦖑雲仙𤯩﨤朝公名
+浪些初拱恩情
+沛𦋦迍逴払荣皈񠊉
+鵉浪𨉓於񠟝񣓘
+𠲖𠊚群𢖵仍㝵冲𡎟
+荘浪昆固紅顔
+朱払𧡊񠙮辰払乙唹
+񠂎油固𢖵跡𠸗
+媄昆些吏杜承武公
+񠡱饒盘論㐌衝
+𤐝𠻁打蠟𦟐紅逴縁
+񣐯㐌細𣅶状元
+寒江𧗱細侈連埬軍
+泊鐄珠玉襖裙
+状元񠟅細𡊰恩魚樵
+漁樵񠊉㐌名標
+恩𦋦𠬠貝𧵑𡗉𤾓車
+状元辝謝𦋦𧗱
+𧡊瓊荘細𡎢掑捉軍
+彩鵉畧駕欽傳
+媄昆碎細𦋦侯状元
+父親㐌𠖈黄泉
+嗔傷𥙩妾婵娟分尼
+状浪挷鉢渃苔
+覩𣦍𠖈坦㧾񠊉朱衝
+寃家女畧呂衝
+少之𢧚浽麻蒙細隊
+漢明子񠏑調𥋳
+𠽋唭花窖爫𠿃嘹蜂
+񠂌朱𢚸񠟝𢢆𢚸
+群芒񠙮細㧼蓬爫之
+明浪牢񠟝於𠫾
+𧗱朱嫂嫂拖欺捇𨃐
+媄昆𨅸時春台
+調卞辝謝疎񠊉𨀈𦋦
+阻𧗱渚及細茄
+𧡊𠄩翁𤜯𧼋𦋦迍塘
+汰調扒媄昆娘
+񠟅𧗱吏補冲𡎟蒼松
+𦊚皮𥒥泣莂蓬
+媄昆嘆哭坤񣟘𨅸𡎢
+𠁀𠸗呂女񠋱回
+惜台񣟸粉點味闭𥹰
+唉𠊚爫𡢼𠊚𡢐
+﨤欺患񠝦񠡱饒񣞊𧷺
+仃群抔斫媄昆
+托它𠅍刧㗂群碑名
+{{ba sao}}
+状元𧗱細東成
+六公񣐯㐌𡏦营於廊
+排𦋦六礼産床
+各官𠫾户𡠣娘月娥
+𡢽爺㐌称𡢽爺
+񠊉𢜠𠄩户𠬠茄成身
+𤾓𢆥誰𤎜精神
+生昆特񠣨𨃴璘𠁀匕
+嫌爲格阻堆尼
+𢧚之沛寫𢁍𠳒吟哦
+底麻除待儒家
+沛修節行買𦋦歷𠊚
+仃群悲𢪀事𠁀
+根由自意𠳨𡗶麻傕
+</poem>
+|
+<poem>
+{{số|1665}}{{khác|Thứ|Đoạn}} này tới thứ ra đời<ref>''Ra đời'': ra hoạt động, giúp đời</ref>,
+Vân Tiên thuở {{khác|trước|ấy}} ở nơi chùa chiền.
+Nửa đêm nằm thấy ông tiên,
+Đem cho chén thuốc mắt liền sáng ra.
+Kể từ {{khác|nhiễm bệnh|nhuốm bịnh}} đường xa,
+{{số|1670}}{{khác|Đến nay kể lại trót|Tháng ngày thấm thoát kể}} đà {{khác|bốn|sáu}} năm.
+Tuổi cha {{khác|nay|rày}} đã năm lăm,
+Chạnh lòng nhớ {{khác|đến|tới}} đầm đầm {{khác|lệ|lụy}} sa.
+Vân Tiên {{khác|trở lại quê|tính trở lại}} nhà,
+Hớn Minh đưa khỏi năm ba dặm đường.
+{{số|1675}}Tiên rằng: "Ta lại {{khác|cố|hồi}} hương,
+Ơn nhau sau gặp khoa trường sẽ hay".
+Minh rằng: "{{khác|Nay|Tôi}} vốn chẳng may,
+Ngày xưa mắc phải án đày trốn đi.
+Dám đâu bày mặt ra thi,
+{{số|1680}}Đã đành hai chữ quy y<ref>''Quy y'': đi tu</ref> chùa này".
+Tiên rằng: "{{khác|Chí đặng tán mây|Phước gặp khoa này}},
+{{khác|Ngày sau|Sao sao}} cũng tính sum vầy {{khác|với|cùng}} nhau.
+{{khác|Bốn|Mấy}} năm hẩm hút tương rau<ref>''Hẩm hút tương rau'': cảnh nghèo</ref>,
+Khó {{khác|hèn còn nợ|nghèo nỡ phụ}} sang giàu {{khác|nỡ|đâu}} quên.
+{{số|1685}}Lúc hư {{khác|cũng|còn}} có lúc nên,
+Khuyên {{khác|ngươi|người}} giữ dạ cho bền thảo ngay".
+Hớn Minh {{khác|ở|trở}} lại am mây,
+Vân Tiên về một tháng chầy tới nơi.
+Lục ông nước mắt tuôn rơi,
+{{số|1690}}Ai {{khác|hay|dè}} con sống trên đời {{khác|cùng|thấy}} cha.
+Xóm {{khác|làng chú|giềng cô}} bác gần xa,
+Đều mừng chạy tới chật nhà hỏi thăm.
+Ông rằng: "{{khác|Trót|Kể}} đã {{khác|bốn|mấy}} năm,
+Con mang tật {{khác|bệnh|bịnh}} ăn nằm nơi nao?"
+{{số|1695}}{{khác|Tiên|Thưa}} rằng: "Hoạn nạn xiết bao,
+Mẹ tôi phần mộ nơi nào {{khác|đã|viếng}} an?"
+Đặt {{khác|ra|bày}} lễ vật {{khác|sẵn sàng|nghiêm trang}},
+Đọc bài văn tế trước bàn minh sinh<ref>''Minh sinh'': mảnh lụa, vải hay giấy dài ghi tên họ, chức tước người chết để cúng</ref>:
+"Suối vàng hồn mẹ có linh,
+{{số|1700}}Chứng cho con trẻ lòng thành ngày nay.
+Tưởng bề nguồn nước cội cây<ref>Người ta có tổ tiên cha mẹ như nước có nguồn cây có gốc</ref>,
+Công cao ngàn trượng {{khác|ơn đầy|ngãi dày}} chín trăng<ref>''Chín trăng'': chín tháng (mẹ mang thai con chín tháng)</ref>.
+Suy {{khác|người|trang}} nằm giá khóc măng<ref>''Nằm giá'': nằm trên băng giá. Sổ Liêu xưa nằm trên băng để băng tan, bắt được cá chép về cho mẹ ăn chữa bệnh. ''Khóc măng'': Mạnh Tông thương mẹ vốn thích ăn măng. Mùa đông ông vào rừng kiếm măng không được, ôm trúc mà khóc, tự nhiên măng mọc</ref>,
+Hai mươi bốn thảo<ref>Nhị thập tứ hiếu: 24 gương hiếu xưa</ref> chẳng bằng {{khác|đời|người}} xưa".
+{{số|1705}}Vân Tiên nước mắt như mưa,
+Tế rồi {{khác|lại hỏi việc|hỏi việc khi}} xưa ở nhà.
+Ông rằng: "Có {{khác|Kiều|nàng}} Nguyệt Nga,
+Bạc {{khác|vàng|tiền}} đem giúp cửa nhà {{khác|đặng|mới}} xuê.
+Nhờ nàng nên mới ra bề<ref>''Ra bề'': ra bề thế</ref>,
+{{số|1710}}Chẳng {{khác|chi|thì}} khó đói {{khác|ở|bỏ}} quê {{khác|hư|đi}} rồi".
+Vân Tiên nghe nói hỡi {{khác|ơi|ôi}}!
+{{khác|Quyên tình|Chạnh lòng}} nghĩ lại một hồi giây lâu.
+Hỏi rằng: "Nàng ấy ở đâu?
+{{khác|Cho tôi tới|Đặng con đến}} đó đáp câu ân tình".
+{{số|1715}}Lục ông {{khác|gọi|thuật}} việc triều đình,
+Đầu đuôi chuyện vãn tỏ tình cùng Tiên.
+"Kiều công rày ở Tây-xuyên,
+Cũng vì mắc nịnh {{khác|cướp|biếm}} quyền<ref>''Biếm quyền'': giáng chức quan</ref> đuổi ra".
+Tiên rằng: "{{khác|Cảm|Cám}} nghĩa Nguyệt Nga
+{{số|1720}}Tôi xin qua đó thăm cha nàng cùng".
+Tây-xuyên {{khác|mấy|ngàn}} dặm thẳng xông,
+{{khác|Tới|Đến}} nơi ra mắt Kiều công khóc liền:
+"{{khác|Nàng còn ở chốn|Nguyệt Nga rày ở}} nước Phiên,
+Biết sao {{khác|gặp được Vân Tiên buổi này|cho đặng đoàn viên cùng chàng}}.
+{{số|1725}}{{khác 2|''Mấy thu Hồ Việt đôi phang<ref>Hồ phương Bắc, Việt phương Nam</ref>,
+''Cũng vì máy tạo én nhàn rẽ nhau.
+''Thấy chàng dạ lại thêm đau,
+''Đất trời bao nỡ chia bâu<ref>''Chia bâu'': chia li</ref> cho đành?
+''Hẹp hòi đặng chút nữ sanh,
+{{số|1730}}''Trông cho chồi quế trổ nhành mẫu đơn<ref>Kiều công mong cho Nguyệt Nga sẽ thành gia thất và sinh được con hay</ref>".
+''Nói rồi lụy nhỏ đôi cơn,
+''"Cũng vì một sự oán hờn nên gây.|Bản Nôm 1916 không có 8 câu này}}
+{{khác|Kiều công khiến ở lại đây|Thôi con ở lại bên này}},
+Hôm mai thấy mặt cho khuây {{khác|tấm lòng|lòng già}}".
+{{số|1735}}Vân Tiên {{khác|ở một năm ròng|từ ấy lân la}},
+Ôn nhuần kinh sử {{khác|đề phòng ra thi|chờ khoa ứng kì}},
+{{khác|Đứa nghe rày đã đến kì|Năm sau lịnh mở khoa thi}},
+Vân Tiên vào {{khác|lạy|tạ}} xin đi {{khác|ứng|tựu}} trường.
+{{khác|Về nhà từ tạ nghiêm|Trở về thưa với xuân}} đường,
+{{số|1740}}Kinh sư<ref>''Kinh sư'': kinh đô</ref> ngàn dặm một đường thẳng ra.
+Vân Tiên {{khác|trúng Trạng nguyên|dự trúng khôi}} khoa<ref>''Khôi khoa'': đỗ đầu (trạng nguyên)</ref>,
+{{khác|Nghĩ ra năm|Đương trong nhâm}} tý {{khác|thực|thiệt}} là năm nay.
+{{khác|Thuở xưa|Nhớ lời}} thầy nói {{khác|rất|thật}} hay,
+Bắc phương gặp chuột {{khác|ra|hẳn}} rày nên danh.
+{{số|1745}}Vân Tiên vào tạ triều đình,
+Lệnh ban {{khác|đai mạo cho|y mão hiển}} vinh {{khác|quy rày|về nhà}}.
+{{khác|Xẩy|Xảy}} nghe tin giặc {{khác|Phiên-tây|Ô-qua}},
+{{khác|Binh|Phủ}} vây {{khác|ngoài|quan}} ải {{khác|đã đầy thỏ sơn|binh ba bốn ngàn}}.
+Sở Vương phán trước ngai vàng,
+{{số|1750}}{{khác|Trạng nguyên ra sức|Chỉ sai quốc trạng}} dẹp loàn {{khác|cho xong|bầy ong}}<ref>''Chỉ'': lệnh vua. ''Quốc trạng'': trạng nguyên của cả nước. ''Dẹp loàn'': dẹp loạn</ref>.
+Trạng nguyên {{khác|quỳ|tâu}} trước bệ rồng:
+"Xin {{khác|cho|dâng}} một tướng {{khác|nhau cùng|anh hùng}} đề binh<ref>''Đề binh'': đem binh đi đánh giặc</ref>.
+Có người họ Hớn tên Minh,
+Sức đương Hạng {{khác|Vũ|Võ}} mạnh kình Trương Phi.
+{{số|1755}}Ngày xưa mắc án {{khác|đầy|trốn}} đi,
+{{khác|Nay|Phải}} về {{khác|ở núi Thúy Vi|nương náu từ bi}} ẩn mình".
+Sở Vương phán trước triều đình,
+{{khác|Dạy ra|Chỉ sai}} tha tội Hớn Minh đòi về.
+{{khác|Tiên phong hai chữ cờ đề|Sắc phong phó tướng bình di}}<ref>''Bình di'': dẹp giặc</ref>,
+{{số|1760}}{{khác|Hớn|Tiên}} Minh {{khác|rày được|tương hội}}<ref>''Tương hội'': cùng hội họp với nhau</ref> {{khác|dựa kề Vân Tiên|xiết gì mừng vui}}.
+{{khác 2|''Nhứt thinh phấn phát oai lôi<ref>Một tiếng truyền lệnh, oai hùng như sấm làm mọi người phấn khởi</ref>,
+''Tiên phuông hậu tập<ref>''Tiên phong'': quân xông trận mặt trước. ''Hậu tập'': quân đánh bọc mặt sau</ref> trống hồi tấn binh.
+''Quan sơn ngàn dặm đăng trình,
+''Lãnh cờ bình tặc<ref>''Bình tặc'': dẹp yên giặc</ref> phá thành Ô-qua.
+{{số|1765}}''Làm trai ơn nước nợ nhà,
+''Thảo cha ngay chúa mới là tài danh.|Bản Nôm 1916 không có 6 câu này}}
+{{khác|Đều đem binh mã đi liền|Phút đâu binh đáo quan thành}}<ref>''Binh đáo quan thành'': quân đến trước cửa thành</ref>,
+{{khác|Xông sương đạp tuyết tới miền ải quan|Ô-qua xem thấy xuất hành cự đang}}<ref>Ra quân, chống trả</ref>.
+{{khác|Bên|Tướng}} Phiên hai {{khác|tướng|gã}} đường đường,
+{{số|1770}}Một chàng Hỏa Hổ một chàng {{khác|Thủy|Thần}} Long.
+Lại thêm Cốt Đột nguyên nhung,
+Mắt {{khác|thao tóc|hùm râu}} đỏ tướng hung lạ lùng.
+Hớn Minh ra sức tiên phong,
+Đánh cùng Hỏa Hổ {{khác|Thủy|Thần}} Long một hồi.
+{{số|1775}}Hớn Minh {{khác|gậy xuống lôi đình|chùy giáng dường lôi}}<ref>''Dường lôi'': như sấm sét đánh</ref>,
+Hai chàng đều {{khác|phải|bị}} một {{khác|thời|hồi}} mạng vong.
+Nguyên nhung Cốt Đột nổi xung,
+Hai {{khác|ngươi|tay}} xách búa đánh cùng Hớn Minh.
+Hớn {{khác|ra|Minh}} sức {{khác|mạnh địch|chẳng dám}} kình,
+{{số|1780}}Thấy chàng hóa phép {{khác|giật|thoát}} mình {{khác|chạy|trở}} lui.
+Vân Tiên đầu đội kim khôi,
+Tay cầm siêu bạc mình ngồi ngựa ô<ref>''Siêu'': binh khí có lưỡi dài. ''Ngựa ô'': ngựa lông đen</ref>.
+Một mình {{khác|nhằm|lướt}} trận xông vô,
+{{khác|Cùng ngươi|Thấy người}} Cốt Đột {{khác|đánh cho tối ngày|biến hô yêu tà}}.
+{{số|1785}}Vội vàng {{khác|quày|trở}} ngựa {{khác|bằng nay|lui ra}},
+Truyền {{khác|quân lấy máu đề ngay|đem máu chó đều thoa}} ngọn cờ.
+Ba quân gươm giáo đều {{khác|giơ|dơ}},
+{{khác|Hỏa|Yêu}} ma xem thấy một giờ {{khác|đều|vỡ}} tan.
+Phép {{khác|ra|tà}} Cốt Đột {{khác|kinh hoàng|hết phang}},
+{{số|1790}}{{khác|Bừng bừng|Phừng phừng}} nổi {{khác|trận|giận}} đánh {{khác|cùng|chàng}} Vân Tiên.
+{{khác|Vân Tiên bước tới trận tiền|Trung tiên tả hữu lưỡng biên}},
+{{khác|Cùng ngươi|Trạng nguyên}} Cốt Đột đánh liên tối ngày.
+Sa cơ {{khác|một phút|Cốt Đột}} chạy ngay,
+{{khác|Trạng nguyên|Vân Tiên}} giục ngựa kịp rày đuổi theo.
+{{số|1795}}{{khác|Trải|Đuổi}} qua {{khác|vừa|mới}} đặng bảy đèo,
+{{khác|Cảm|Khá}} thương Cốt Đột vận nghèo nài bao<ref>Không quản hiểm nghèo</ref>.
+Chạy ngang qua núi Ô-sào,
+Phút đâu con ngựa sa hào thương ôi!
+{{khác|Trạng nguyên|Vân Tiên}} chém Cốt Đột rồi,
+{{số|1800}}Đầu treo cổ ngựa {{khác|trống|phản}} hồi {{khác|thu|bổn}} quân.
+{{khác|Chư quân|Ôi thôi}} bốn phía đều {{khác|lăng|rừng}},
+Trời đà tối mịt {{khác|biết|lạc}} chừng gần xa.
+{{khác|Trong|Một}} mình {{khác|đã đói xót xa|lạc nẻo vào ra}},
+{{khác|Một mình trong|Lần theo đường}} núi {{khác|biết ra ngõ nào|phút đà tam canh}}<ref>''Tam canh'': canh ba</ref>.
+{{số|1805}}{{khác|Xoay quanh|Một mình}} trong {{khác|núi Ô Sào|chốn non xanh}},
+{{khác|Nửa đêm bàn luận đường vào ngõ|Không ai mà hỏi lộ trình trở}} ra.
+
+{{khác|Thứ|Đoạn}} này tới thứ Nguyệt Nga,
+Ở đây tính đã hơn ba năm rồi.
+Đêm {{khác|ngày|khuya}} chong ngọn đèn ngồi,
+{{số|1810}}Chẳng hay trong dạ bồi hồi {{khác|chuyện|việc}} chi:
+"Quan-âm {{khác|lời|thuở}} trước {{khác|còn ghi|nói chi}},
+{{khác|Xuy nên dạ|Éo le phỉnh}} thiếp {{khác|éo le giãi|lòng ghi nhớ}} hoài.
+Đã đành đá nát vàng phai,
+{{khác|Đã|Đà}} đành xuống chốn {{khác|tuyền|dạ}} đài gặp nhau.
+{{số|1815}}{{khác 2|''Khôn trông mồng bảy đêm thu,
+''Khôn trông bầy quạ đội cầu đưa sao<ref>Nguyệt Nga không mong gặp được Vân Tiên như Chức Nữ gặp Ngưu Lang</ref>.
+''Phải chi hỏi đặng Nam Tào,
+''Đêm nay cho đến đêm nào gặp nhau".''|Bản Nôm 1916 không có 4 câu này}}
+Nguyệt Nga {{khác|chưa xiết nỗi|gượng giải cơn}} sầu,
+{{số|1820}}{{khác|Xẩy|Xảy}} nghe {{khác|nhạc|lạc}} ngựa ở đâu tới nhà.
+Kêu rằng: "Ai ở trong nhà,
+Đường về quan ải chỉ ra cho {{khác|mình|cùng}}".
+Nguyệt Nga ngồi sợ {{khác|làm thinh|hãi hùng}},
+{{khác|Trạng nguyên|Vân Tiên}} xuống ngựa {{khác|tay|thẳng}} xông {{khác|lần|bước}} vào.
+{{số|1825}}Lão bà {{khác|dậy hỏi người nao|lật đật hỏi chào}}:
+"{{khác|Đêm khuya lạ mặt dám vào nhà ta|Ở đâu mà tới rừng cao một mình}}?"
+{{khác|Rằng: "Tôi quốc trạng Sở gia,|Vân Tiên mới nói sự tình:}}
+{{khác 2|''"Tôi là quốc trạng trào đình sai ra.
+''Đem binh dẹp giặc Ô-qua,''|Bản Nôm 1916 không có 2 câu này}}
+{{số|1830}}{{khác|Vì theo dẹp giặc Ô-qua lạc đường|Lạc đường đến hỏi thăm nhà bà đây}}".
+Lão bà nghe nói {{khác|kinh hoàng|sợ thay}}:
+{{khác|Tiêm trầu quật nước vội vàng bưng ra|Xin ông chớ chấp tôi nay mụ già}}.
+{{khác|Trạng nguyên|Vân Tiên}} ngồi {{khác|nhắm|ngắm}} Nguyệt Nga,
+{{khác|Thoạt nhìn|Lại xem}} bức tượng lòng đà {{khác|sinh|sanh}} nghi.
+{{số|1835}}Hỏi rằng: "{{khác|Tượng|Bức}} ấy tượng chi,
+Khen ai khéo vẽ dung nghi giống mình.
+Đầu đuôi chưa {{khác|tỏ|rõ}} sự tình,
+Lão bà {{khác|há|khá}} nói {{khác|tính|tánh}} danh cho tường".
+Lão bà chẳng dám {{khác|nói|lời}} gian:
+{{số|1840}}"Tượng này vốn thiệt chồng nàng ngồi đây".
+{{khác|Trạng|Tiên}} rằng: "Nàng {{khác|xích|xách}} lại đây,
+Nói trong tên họ tượng này ta nghe".
+Nguyệt Nga {{khác|dạ hãy hồ nghi|lòng rất kiêng dè}},
+{{khác|Liếc nhìn tòng|Mặt thời giống}} mặt {{khác|lại|còn}} e lạ người.
+{{số|1845}}Ngồi che tay áo hổ ngươi,
+{{khác|Trạng nguyên xem thấy|Vân Tiên thấy vậy}} mỉm cười một khi.
+{{khác|"Làm sao|Rằng: Sao}} nàng chẳng nói đi,
+{{khác|Mấy lời|Hay là}} ta hỏi {{khác|giống gì chẳng ra|động chi chăng là}}?"
+Nguyệt Nga {{khác|thấy hỏi|khép nép}} thưa qua:
+{{số|1850}}"Người trong bức tượng tên là Vân Tiên.
+Chàng đà về chốn cửu tuyền,
+Thiếp {{khác|vì thương nhớ|lăm trọn đạo}} lánh miền gió trăng".
+{{khác|Trạng nguyên khi ấy|Vân Tiên nghe nói}} hỏi phăn:
+"Chồng là tên ấy vợ {{khác|là|rằng}} tên chi?"
+{{số|1855}}{{khác|Nguyệt Nga|Nàng bèn}} tỏ {{khác|sự|thiệt}} một khi,
+{{khác|Trạng nguyên|Vân Tiên}} vội vã xuống quì vòng tay.
+Thưa rằng: "{{khác|Nay|May}} gặp nàng đây,
+Xin {{khác|đưa bốn|đền ba}} lạy sẽ bày nguồn cơn.
+{{khác|Mấy|Để}} lời thệ hải minh sơn<ref>Thề bể hẹn non, bền chặt</ref>,
+{{số|1860}}Mang ơn trước phải {{khác|tạ|đền}} ơn cho rồi.
+Vân Tiên vốn thiệt {{khác|tên|là}} tôi,
+Gặp nhau nay đã phỉ {{khác|hồi|rồi}} ước {{khác|ao|mơ}}".
+Nguyệt Nga bảng lảng bơ {{khác|vơ|lơ}}<ref>''Bảng lảng bơ lơ'': kinh ngạc ngẩn người</ref>,
+Nửa {{khác|mừng nửa sợ|tin rằng bạn}} nửa ngờ rằng {{khác|Phiên|ai}}.
+{{số|1865}}Thưa rằng: "{{khác|Chàng phải Vân Tiên|Đã thiệt tên ngài}}.
+{{khác|Nói ra|Khúc nôi}}<ref>''Khúc nôi'': nỗi niềm, sự tình</ref> {{khác|lúc trước căn nguyên những là|xin cứ đầu bài phân qua}}".
+{{khác|Trạng nguyên nói|Vân Tiên dẫn}} tích xưa ra,
+Nguyệt Nga khi ấy khóc {{khác|hòa|òa}} như mưa
+Ân tình càng kể càng ưa,
+{{số|1870}}{{khác|Đương|Mảng}} còn {{khác|bàn bạc|bịn rịn}} trời vừa sáng {{khác|ra|ngay}}.
+{{khác|Xẩy|Xảy}} nghe quân {{khác|hét|ó}} vang {{khác|dời|dầy}},
+Bốn bề {{khác|bờ|rừng}} bụi {{khác|đều vầy|khắp bày}} can qua.
+{{khác|Trạng nguyên|Vân Tiên}} lên ngựa trở ra,
+{{khác|Ngọn|Thấy}} cờ đề chữ {{khác|tên|hiệu}} là Hớn Minh.
+{{số|1875}}Hớn Minh khi ấy dừng binh,
+Anh em mừng rỡ tỏ tình cùng nhau.
+Minh rằng: "{{khác|Lương|Tẩu}} tẩu<ref>''Tẩu tẩu'': chị dâu</ref> ở đâu,
+Cho em ra mắt chị dâu {{khác|thế|thể}} nào?"
+{{khác|Trạng nguyên|Vân Tiên}} đem Hớn Minh vào,
+{{số|1880}}Nguyệt Nga đứng dậy miệng chào {{khác|quý viên|có duyên}}.
+Minh rằng: "Tưởng chị ở Phiên,
+Quyết đem binh mã {{khác|tới|sang}} miền Ô-qua.
+{{khác|Nay đà|May đâu}} sum {{khác|họp|hiệp}} một nhà,
+Giặc đà an giặc {{khác|âu|khải}} ca hồi {{khác|triều|trào}}".
+{{số|1885}}{{khác|Trạng|Tiên}} rằng: "Nàng tính {{khác|làm sao|thể nào}}?"
+Nàng rằng: "Anh hãy {{khác|hồi triều|về trào}} tâu lên.
+Ngỏ {{khác|trông|nhờ}} lượng {{khác|rộng|cả}} bề trên,
+{{khác|Xin|Lịnh}} tha tội trước mới nên {{khác|những là|về nhà}}".
+Trạng nguyên từ {{khác|tạ|giã}} lão bà,
+{{số|1890}}Dặn dò {{khác|gửi|gởi}} lại Nguyệt Nga {{khác|ngày rày|ít ngày}}:
+"{{khác|Ta thì lấy|Tôi về đem}} bức tượng này,
+Tâu {{khác|qua|cho}} khỏi tội rước ngay về nhà".
+Tiên Minh {{khác|hai|trở}} ngựa {{khác|trở|đều}} ra,
+Đem binh trở lại {{khác|triều|trào}} ca {{khác|một bề|đề huề}}<ref>''Triều ca'': buổi thiết triều. ''Đề huề'': dắt tay nhau cùng đi</ref>.
+{{số|1895}}Sở Vương nghe trạng nguyên về,
+{{khác|Cho quan ra|Sai quân tiếp}} rước vào kề bên ngai.
+Sở Vương bước xuống kim giai,
+Tay bưng chén rượu thưởng tài trạng nguyên.
+Phán rằng: "Trẫm sợ nước Phiên,
+{{số|1900}}Có người Cốt Đột phép tiên lạ lùng.
+Nay {{khác|mà|đà}} trừ Cốt Đột xong,
+{{khác|Thực|Thiệt}} trời {{khác|sinh|sanh}} trạng giúp trong nước nhà.
+{{khác|Ví dầu|Phải chi}} trước có trạng ra,
+Làm chi {{khác|đến|nên}} nỗi Nguyệt Nga cống Hồ".
+{{số|1905}}Lệnh truyền {{khác|đãi|mở}} yến {{khác|triều|trào}} đô,
+{{khác|Ăn|Rày}} mừng {{khác|rày đã Tây|trừ đặng giặc}} Ô {{khác|dẹp|qua}} rồi.
+Trạng nguyên quì tấu một hồi,
+Nguyệt Nga các {{khác|chuyện đầu đuôi|việc khúc nôi}} rõ ràng.
+Sở vương nghe tấu {{khác|căn nguyên|ngỡ ngàng}},
+{{số|1910}}Phán rằng: "Trẫm tưởng {{khác|nàng còn|rằng nàng}} ở Phiên.
+Chẳng ngờ nàng với trạng nguyên,
+Cùng nhau {{khác|thuở trước khóc|trước có nhân}} duyên {{khác|lúc|thuở}} đầu".
+Thái sư trước bệ {{khác|liền|quì}} tâu:
+"{{khác|Tây-phiên|Ô-qua}} dấy {{khác|giặc bấy lâu|động qua mâu}}<ref>''Qua mâu'': binh khí thời xưa</ref> cũng vì
+{{số|1915}}Trá hôn oán {{khác|cựu còn ghi|ấy nên gây}},
+Nguyệt Nga nàng {{khác|ấy|thiệt}} tội {{khác|khi đã đành|thì khi quân}}".
+{{khác 2|Thái sư ôn tấu triều đình,
+Nào căn nguyên trước sự tình những chi.|Bản Quốc ngữ của Nguyễn Thạch Giang không có 2 câu này}}
+Trạng nguyên {{khác|ra trước bệ quỳ|mặt đỏ phừng phừng}},
+{{khác|Dâng lên|Bèn đem}} bức tượng {{khác|một khi|quì dâng}} làm bằng.
+Sở vương xem tượng phán rằng:
+{{số|1920}}"Nguyệt Nga trinh tiết {{khác|cũng|ví}} bằng người xưa,
+{{khác|Ở đời sao|Thái sư trước}} chẳng {{khác|biết|lo}} lừa,
+Thiếu chi {{khác|con gái mà|dân thứ phải}} đưa tới nàng.
+Dầu cho {{khác|nhật|nhựt}} nguyệt rõ ràng,
+Khôn soi chậu úp<ref>''Chậu úp'': nói nơi tối tăm, ánh sáng không lọt tới, trong ngoài không thông nhau, ví nỗi oan không cách giải tỏ</ref> cũng mang tiếng đời.
+{{số|1925}}{{khác|Xuống trời ai dám cãi|Ngay gian sao cũng có}} trời,
+Việc này vì trẫm nghe lời {{khác|Thái sư|nên oan}}".
+Trạng nguyên {{khác|tấu sự Thái sư|tâu trước trào đàng}}:
+"{{khác|Làm tôi chẳng đặng lại tư oán thầm|Thái sư trữ dưỡng tôi gian trong nhà}}.
+{{khác|Gia thêm nỗi gã Trịnh Hâm|Trịnh Hâm là đứa gian tà}},
+{{số|1930}}{{khác|Trịnh Hâm thuở|Hại tôi buổi}} trước {{khác|mưu thầm hại tôi|cũng đà ghê phen}}<ref>''Ghê phen'': nhiều phen</ref>.
+{{khác 2|Nay đà rõ mặt nịnh rồi,
+Ngưỡng trông lượng thánh tài bồi thế nao?"|Bản Quốc ngữ của Nguyễn Thạch Giang không có 2 câu này}}
+Sở Vương {{khác|trần phán trong triều|phán trước bệ tiền}}:
+{{khác 2|''"Những ngờ tướng ngỏ tôi hiền<ref>''Tướng ngỏ tôi hiền'': khanh tướng và bầy tôi hiền</ref> mà thôi.
+''Vậy cũng đạo chúa nghĩa tôi,''|Bản Nôm 1916 không có 2 câu này}}
+Thái sư {{khác|muốn tính lý nào ngày sau|ý muốn cướp ngôi chín trùng}}<ref>''Chín trùng'': vua</ref>.
+{{số|1935}}{{khác|Hay là Đổng Trác mưu sâu|Hớn xưa có gã Đổng công}}<ref>''Đổng công'': tức [[w:Đổng Trác|Đổng Trác]]</ref>,
+Nuôi {{khác|trông|thằng}} Lữ Bố {{khác|phòng âu Hán quyền|cướp dòng nhà Lưu}}.
+{{khác 2|Hay là Nguyên Tải mưu riêng,
+Nuôi thằng Tước Ngạn mong chuyên nhà Đường.
+Hay là An Thạch thói gian,
+Nuôi thằng Tần Biện phòng toan Tống triều.|Bản Quốc ngữ của Nguyễn Thạch Giang không có 4 câu này}}
+Đời xưa tôi nịnh biết bao,
+Thái sư {{khác|chỉn|nay}} có khác nào {{khác|Tào ôi|người xưa}}.
+{{khác|Toan chuyên ngẫm ỷ ngôi trời|Thấy người trung chánh chẳng ưa}},
+{{số|1940}}{{khác|Thấy người trung chính kiếm lời sàm pha|Rắp ranh kế độc lập lừa mưu sâu}}.
+{{khác|Đến nay mới tỏ chính tà|Trịnh Hâm tội đáng chém đầu}},
+{{khác|Cũng vì thuở trước tại ta lỗi dùng|Ấy là mới hết người sau gian tà}}".
+{{khác|Thôi thôi ta cũng rộng dung|Sở vương phán trước trào ca}}:
+"Thái sư cách chức về {{khác|cùng dân gian|nhà làm dân}}.
+{{số|1945}}Trịnh Hâm là {{khác|trẻ|đứa}} bạo {{khác|tàn|thần}},
+Giao cho quốc trạng {{khác|mặc toan phép|xử phân pháp}} hình.
+Nguyệt Nga là gái {{khác|trung|tiết}} trinh,
+Sắc phong quận chúa hiển vinh {{khác|cho nàng|rỡ ràng}}.
+Kiều công {{khác|phục chức Thái-khanh|xưa mắc tội oan}},
+{{số|1950}}{{khác|Lại phong tuần phủ Đông-thành trị dân|Trẫm cho phục chức làm quan Đông-thành}}.
+Trạng nguyên {{khác|thực đấng lương thần|dẹp giặc đã bình}},
+{{khác|Sắc phong Tướng quốc trước hàng công khanh|Kiệu vàng tán bạc hiển vinh về nhà}}".
+
+{{khác|Hớn Minh phong chức tổng binh|Bãi chầu chư tướng trở ra}},
+{{khác|Anh em mừng tạ đan đình đều lui|Trạng nguyên mời hết đều qua dinh ngồi}}.
+{{số|1955}}Họ Vương họ Hớn họ Bùi,
+Cùng nhau uống rượu đều vui đều cười.
+Trạng {{khác|rằng: "Xin|nguyên mới}} hỏi một lời:
+"Trịnh Hâm tội {{khác|trước|ấy}} các người tính sao?"
+{{khác|Tả đao|Truyền quân}} dẫn Trịnh Hâm vào,
+{{số|1960}}Mặt nhìn {{khác|thấy bạn|khắp hết}} miệng chào {{khác|rằng|các}} anh.
+Minh rằng: "Ai mượn kêu anh?
+Trước đà đem thói chẳng lành {{khác|thì|thời}} thôi.
+{{khác|Dẫn|Kéo}} ra chém quách cho rồi,
+Để chi gai mắt {{khác|khó|đứng}} ngồi {{khác|cẩm|căm}} gan".
+{{số|1965}}Trực rằng: "{{khác|Anh chớ|Minh nóng}} nói ngang,
+Giết ruồi ai dụng gươm vàng làm chi.
+Xưa nay mấy đứa vô nghì,
+Dầu cho {{khác|nó|có}} sống làm gì {{khác|thành|nên}} thân?"
+Hâm rằng: "Nhờ lượng {{khác|đại|cố}} nhân,
+{{số|1970}}Vốn {{khác|tôi|em}} mới dại một lần xin dung".
+Trạng rằng: "{{khác|Ta|Hễ}} đấng anh hùng,
+Nào ai có giết đứa cùng làm chi.
+Thôi thôi ta cũng rộng suy,
+Truyền quân mở {{khác|cửa|trói}} đuổi đi cho rồi".
+{{số|1975}}Trịnh Hâm khỏi {{khác|chết mừng|giết rất}} vui,
+Vội vàng {{khác|quỳ|cúi}} lạy {{khác|xin|chơn}} lui ra về.
+Còn {{khác|ngươi|người}} Bùi Kiệm máu dê,
+{{khác|Hổ ngươi cáo bệnh xin về kẻo lâu|Ngồi chai bề mặt như sề thịt trâu}}.
+Hớn Minh Tử Trực vào tâu,
+{{số|1980}}Xin đưa quốc trạng kịp chầu vinh qui.
+Một người Bùi Kiệm chẳng đi,
+Trong lòng {{khác|đà|hổ}} thẹn cũng vì {{khác|hổ thay|máu dê}}.
+Trạng nguyên {{khác|xa|xe}} giá {{khác|vội vàng|chỉnh tề}},
+Sai quân hộ vệ rước {{khác|nàng|về}} Nguyệt Nga.
+{{số|1985}}Bạc vàng đem tạ lão bà,
+{{khác|Rước nàng đưa tới|Nguyệt Nga từ tạ}} thẳng qua Đông-thành.
+Võng điều {{khác|lộng đỏ rèm|gươm bạc lọng}} xanh,
+Trạng nguyên Tử Trực Hớn Minh lên {{khác|đường|đàng}}.
+Trịnh Hâm về tới Hàn-giang,
+{{số|1990}}Sóng thần nổi dậy thuyền chàng chìm ngay.
+Trịnh Hâm {{khác|phải|bị}} cá nuốt {{khác|thây|rày}},
+{{khác|Thực|Thiệt}} trời {{khác|quả báo|báo ứng}} lẽ này rất {{khác|mau|ưng}}.
+{{khác|Làm người chẳng nghĩ trước sau|Thấy vầy nên dửng dừng dưng}}<ref>Ý nói thản nhiên như không</ref>,
+{{khác|Mưu sâu lại mắc họa sâu chẳng chầy|Làm người ai nấy thì đừng bất nhân}}.
+{{số|1995}}Tiểu đồng trước giữ mộ {{khác|này|phần}}.
+Ngày qua tháng {{khác|chọn|lại}} đã {{khác|đầy|gần}} ba năm.
+{{khác|Tôi|Của}} đi khuyên giáo mấy năm,
+Tính đem hài cốt về thăm {{khác|chủ|quê}} nhà.
+Hiềm {{khác|vì chẳng có|chưa thuê đặng}} người ta,
+{{số|2000}}{{khác|Hãy còn|Còn đương}} thơ thẩn vào ra {{khác|chưa về|Đại-đề}}.
+Trạng nguyên {{khác|vừa tới Đại-đề|khi ấy đi về}},
+Truyền quân {{khác|che lộng tế hề đồng xưa|bày tiệc lo bề tế riêng}}:
+"{{khác|Tưởng tình sư đệ quá ưa|Tiểu đồng hồn bậu có thiêng}},
+{{khác|Cũng vì họ Trịnh thuở xưa mưu thầm|Thỏa tình thầy tớ lòng thiềng ngày nay}}?"
+{{số|2005}}Đọc văn {{khác|phối động trong lòng|nhớ tới châu mày}},
+{{khác|Hai|Đôi}} hàng {{khác|nước mắt ròng ròng như mưa|lụy ngọc tuôn ngay ròng ròng}}.
+{{khác|Xẩy đâu|Người ngay}} trời {{khác|đất khéo đưa|phật động lòng}},
+{{khác|Tiểu đồng chạy tới đứng vừa một bên|Phút đâu ngó thấy tiểu đồng đến coi}}.
+{{khác|Ngó vào bài vị thấy tên|Trạng nguyên còn hãy sụt sùi}},
+{{số|2010}}{{khác|Trạnh lòng đồng mới|Ngó lên bài vị}}<ref>''Bài vị'': miếng gỗ hay mảnh giấy cứng, mặt có ghi tên người chết để thờ</ref> {{khác|khóc lên bấy giờ|lại xui lòng phiền}}.
+{{khác|Trạng nguyên ngó lại thờ ơ,|Tiểu đồng nhắm ngửa nhìn nghiêng:}}
+{{khác|Nửa tin rằng tớ nửa ngờ rằng ma.|Ông này sao giống Vân Tiên cũng kì?}}
+{{khác|Tay lau nước mắt bước ra|Ông nào mất xuống âm ti}},
+{{khác|"Tiểu đồng con ở đâu mà tới đây|Ông nào còn sống nay thì làm quan}}?"
+{{số|2015}}{{khác|Thì con há nói cùng thầy,|Trạng nguyên khi ấy hỏi chàng:}}
+"{{khác|Căn do chưa rõ cớ này làm sao|Phải người đồng tử mắc nàn chốn ni}}?"
+{{khác|Tiểu đồng đặt gối tâu vào|Mấy năm tớ mới gặp thầy}},
+{{khác|Bấy lâu luống chịu âm hao rãi rầu|Cùng nhau kể nỗi đắng cay từ ngằn}}<ref>Các thứ lớp từ trước đến nay</ref>.
+{{khác|Bài lời tự sự đuôi đầu|Ai dè còn thấy bổn quan}}<ref>Chỉ Vân Tiên</ref>,
+{{số|2020}}Ba năm {{khác|luống chịu thảm sầu tới nay|gìn giữ mồ hoang đã rồi}}.
+{{khác|Bây giờ tớ đã gặp thầy|Trạng nguyên khi ấy mừng vui}},
+{{khác|Vinh hoa một thuở xum [?] cơn mầu|Tớ thầy sum hiệp tại nơi Đại-đề}}.
+{{khác|Trạng nguyên xa|Đoạn thôi xe}} giá {{khác|rẽ lên|ra về}},
+{{khác|Phút đâu|Tuần dư}}<ref>''Tuần dư'': hơn mười ngày</ref> {{khác|đã tới|phút đã}} gần {{khác|miền Tần|kề Hàn}}-giang.
+{{số|2025}}Võ công từ xuống suối vàng,
+Thể Loan cùng mụ Quỳnh Trang {{khác|đau|đeo}} sầu.
+Mẹ con những mảng lo âu;
+"Nghe Vân Tiên sống gặp {{khác|triều|chầu}} công danh.
+{{khác|Rằng|Cùng}} ta xưa {{khác|cũng|có}} ân tình,
+{{số|2030}}Phải ra đón rước {{khác|chàng vinh quy rày|lộ trình họa may}}".
+Loan rằng: "Mình ở chẳng hay,
+E người còn nhớ những ngày trong hang".
+Trang rằng: "Con có hồng nhan,
+Cho chàng thấy mặt {{khác|thì|thời}} chàng ắt ưa.
+{{số|2035}}{{khác|Ví dầu có|Dầu người còn}} nhớ tích xưa,
+Mẹ con ta lại đổ thừa Võ công".
+Cùng nhau bàn luận đã xong,
+Soi gương đánh {{khác|sáp má hồng|phấn ra phòng}}<ref>''Phòng'': hóng chờ</ref> rước duyên.
+Nay đà tới {{khác|lúc|thứ}} trạng nguyên,
+{{số|2040}}Hàn-giang {{khác|về|đã}} tới {{khác|xẩy|bỗng}} liền đóng quân.
+Bạc vàng châu {{khác|ngọc|báu}} áo quần,
+Trạng nguyên đem {{khác|tới đền ơn|tạ đáp ân}} ngư tiều,
+Ngư tiều {{khác|rày đã|nay đặng}} danh {{khác|tiêu|biêu}}<ref>''Biêu'': nêu lên cho mọi người biết</ref>,
+Ơn ra một buổi của nhiều trăm xe.
+{{số|2045}}Trạng nguyên {{khác|từ tạ ra|chưa kịp trở}} về,
+Thấy Quỳnh Trang {{khác|tới ngồi|đã đứng}} kề {{khác|tróc|trong}} quân.
+{{khác|Thể Loan trước giá khâm truyền|Trang rằng: Tưởng chữ hôn nhân}},
+Mẹ con tôi {{khác|tới ra hầu|đến lễ mừng}} trạng nguyên.
+{{khác|Phụ thân|Võ công}} đã xuống {{khác|hoàng|huỳnh}} tuyền,
+{{số|2050}}Xin thương lấy {{khác|thiếp|chút}} thuyền quyên phận này".
+Trạng rằng: "Bưng bát nước đầy.
+Đổ ngay xuống đất hốt rày {{khác|cho|sao}} xong.
+Oan gia nợ {{khác|trước lỡ|ấy trả}} xong,
+Thiếu chi nên nỗi mà mong tới đòi<ref>Ý câu: Vân Tiên bị xem là kẻ oán thù với nhà Thể Loan, thì Vân Tiên đã bị nhà Thể Loan hãm hại, tức là Vân Tiên trả xong nợ rồi</ref>".
+{{số|2055}}Hớn Minh Tử Trực {{khác|đều|đứng}} coi,
+{{khác|Nực cười|Cười rằng}}: "Hoa khéo làm mồi trêu ong.
+{{khác|Vâng|Khen}} cho lòng chẳng thẹn lòng,
+Còn mang mặt {{khác|tới biểu|đến đèo}} bòng {{khác|làm|nỗi}} chi?
+{{khác|Minh rằng: "Sao|Ca ca sao}} chẳng {{khác|ở|chịu}} đi<ref>''Ca ca'': anh. ''Chịu đi'': ưng thuận đi</ref>,
+{{số|2060}}Về cho tẩu tẩu {{khác|tha|để}} khi xách giày".
+Mẹ con đứng {{khác|thì xuân|thẹn thùng}} thay,
+{{khác|Đều bèn từ tạ thưa|Vội vàng cúi lạy chơn}} rày {{khác|bước|trở}} ra.
+Trở về chưa kịp tới nhà,
+Thấy hai {{khác|ông|con}} cọp chạy ra đón {{khác|đường|đàng}}.
+{{số|2065}}Thảy đều bắt mẹ con nàng,
+Đem {{khác|về|vào}} lại bỏ trong hang Thương-{{khác|tùng|tòng}}.
+Bốn bề đá lấp bịt bùng,
+Mẹ con than khóc khôn trông {{khác|đứng ngồi|ra rồi}}.
+{{khác|Đời xưa lỡ nỡ|Trời kia quả báo}} mấy hồi,
+{{số|2070}}Tiếc {{khác|thay|công}} son {{khác|phấn điểm mùi|điểm phấn dồi}} bấy lâu.
+{{khác|Hỡi|Làm}} người {{khác|làm vợ người sau|cho biết ngãi sâu}},
+Gặp {{khác|khi|cơn}} hoạn nạn cùng nhau {{khác|vuông|cho}} tròn.
+Đừng {{khác|còn bắt chước|đừng theo thói}} mẹ con,
+Thác đà mất kiếp tiếng còn bia danh.
+{{ba sao}}
+{{số|2075}}Trạng nguyên về tới Đông-thành
+Lục {{khác|công nay|ông trước}} đã xây dinh ở làng.
+Bày ra {{khác|lục|sáu}} lễ<ref>''Sáu lễ'': sáu lễ trong việc cưới hỏi thời xưa</ref> sẵn sàng,
+Các quan đi {{khác|hộ|họ}} cưới nàng Nguyệt Nga.
+Sui gia đã xứng sui gia,
+{{số|2080}}Rày mừng hai họ một nhà thành thân.
+Trăm năm {{khác|thùy rạng|biết mấy}} tinh thần,
+{{khác|Sinh|Sanh}} con {{khác|được|sau}} nối gót lân<ref>''Gót lân'': chỉ con cháu có tài đức</ref> đời đời.
+{{khác 2|Hiềm vì cách trở đôi nơi,
+Nên chi phải tả vài lời ngâm nga.
+Để mà chờ đãi nho gia,
+Phải tu tiết hạnh mới ra lịch người.
+Đành còn bày nghĩ sự đời,
+Căn do từ ấy hỏi trời mà thôi.|Bản Quốc ngữ của Nguyễn Thạch Giang không có 6 câu này}}
+</poem>
+|}
+
+{{chú thích cuối trang}}
+
+[[Thể loại:Lục bát]]

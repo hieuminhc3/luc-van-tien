@@ -1,0 +1,28 @@
+{
+  "name": "phim-ke-chuyen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phim kể chuyện",
+  "scripts": {
+    "chuan-bi": "node cong-cu/chuan-bi.mjs",
+    "can-gio": "node cong-cu/can-gio.mjs",
+    "am-thanh": "node cong-cu/tao-am-thanh.mjs",
+    "kiem-tra": "tsc --noEmit && node cong-cu/kiem-tra.mjs",
+    "xem": "node cong-cu/chuan-bi.mjs && remotion studio",
+    "anh-thu": "node cong-cu/anh-thu.mjs"
+  },
+  "dependencies": {
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/playball": "^5.3.1",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/fonts": "^4.0.551",
+    "@remotion/media": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,5 @@
+# Tư liệu tham khảo cỡ lớn, chỉ giữ trên máy
+tham-khao/*.mp4
+
+__pycache__/
+*.pyc

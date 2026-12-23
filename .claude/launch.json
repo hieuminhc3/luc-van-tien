@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "remotion",
+      "runtimeExecutable": "npm",
+      "port": 3000,
+      "runtimeArgs": [
+        "--prefix",
+        "D:/Youtube/luc-van-tien/remotion",
+        "run",
+        "xem",
+        "--",
+        "--port=3000",
+        "--no-open"
+      ]
+    }
+  ]
+}
